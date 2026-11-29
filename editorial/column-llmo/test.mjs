@@ -1,0 +1,78 @@
+// node --test editorial/column-llmo/test.mjs
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parseFacts, checkDocuments, verifyFacts, changeLogRow, parseFrontmatter } from './columnLlmo.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const facts = parseFacts(fs.readFileSync(path.join(ROOT, 'docs/operations/facts.md'), 'utf8'));
+const article = (over = {}) => ({
+  title: '運動不足の方へ。新大宮でボクシングを始める最初の一歩', slug: 'test-new-article',
+  description: '体力に自信がない方が、最初に確かめたいこと。', keywords: [], body_markdown: '構え方から始めます。', ...over
+});
+const run = (over, history = [], updating = '') => checkDocuments([{ name: 'ARTICLE.json', data: article(over) }], { facts, history, updating });
+
+test('facts.md の確認済みの値はサイトに実在する', () => {
+  assert.deepEqual(verifyFacts(facts, (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8')), []);
+});
+
+test('差し込みで値が入り、合格する', () => {
+  const r = run({ body_markdown: '初回体験は{{fact:trial.price}}、ボクシングは{{fact:trial.boxing_minutes}}です。{{fact:cancel.deadline}}にご連絡ください。' });
+  assert.equal(r.pass, true, r.errors.join('\n'));
+  assert.match(r.rendered[0].data.body_markdown, /3,300円（税込）.*50分.*前日の23:59まで/);
+});
+
+test('店の事実の手書きは不合格', () => {
+  for (const body of ['初回体験は3,300円です。', '初回体験は50分です。', 'キャンセルは前日の23:59までです。', '法華寺町126-1にあります。', 'THE REVでは丁寧に見ます。']) {
+    assert.equal(run({ body_markdown: body }).checks.llmo_facts_match, false, body);
+  }
+});
+
+test('GBP投稿の手書きも不合格', () => {
+  const r = checkDocuments([{ name: 'ARTICLE.json', data: article() }, { name: 'GBP.json', data: { body: '体験は3,300円です。' } }], { facts, history: [] });
+  assert.equal(r.checks.llmo_facts_match, false);
+});
+
+test('未確認と存在しないIDは差し込めない', () => {
+  assert.equal(run({ body_markdown: '指導は{{fact:boxing.session_minutes}}です。' }).pass, false);
+  assert.equal(run({ body_markdown: '{{fact:no.such}}' }).pass, false);
+});
+
+test('一般の健康記事の時間表現は不合格にしない', () => {
+  const r = run({ body_markdown: '30分に1回は立ち上がります。夜遅くまで残業した日は、軽い内容にします。' });
+  assert.equal(r.pass, true, r.errors.join('\n'));
+});
+
+test('営業時間と矛盾する訴求は不合格', () => {
+  for (const body of ['THE REV.は夜遅くまで通えます。', '当店は年中無休です。', '月曜日も予約できます。', '当ジムは21時まで利用できます。']) {
+    assert.equal(run({ body_markdown: body }).checks.llmo_no_hours_contradiction, false, body);
+  }
+  assert.equal(run({ body_markdown: '当ジムは深夜の営業はしていません。' }).checks.llmo_no_hours_contradiction, true);
+});
+
+test('地域×悩み×サービスが同じ記事は重複。更新指定なら本人を除外', () => {
+  const past = { slug: 'old', title: '奈良で運動不足を感じたら。ボクシングという選び方の前に', description: '' };
+  const candidate = { title: '新大宮のボクシング、運動不足の方が選ぶなら', description: '' };
+  const r = run(candidate, [past]);
+  assert.equal(r.checks.llmo_no_duplicate_theme, false);
+  assert.equal(run({ ...candidate, slug: 'old' }, [past], 'old').checks.llmo_no_duplicate_theme, true);
+});
+
+test('既存slugは更新指定が無ければ不合格', () => {
+  assert.equal(run({}, [{ slug: 'test-new-article', title: '別の題', description: '' }]).pass, false);
+});
+
+test('frontmatter の読み取り', () => {
+  const f = parseFrontmatter('---\ntitle: "題"\nkeywords:\n  - "a"\n  - "b"\nfeatured: false\n---\n本文');
+  assert.equal(f.title, '題');
+  assert.deepEqual(f.keywords, ['a', 'b']);
+});
+
+test('変更ログは日付・種類・根拠が必須', () => {
+  const row = { date: '2026-11-29', kind: '記事公開', target: 'slug', summary: '公開', basis: '仮説' };
+  assert.match(changeLogRow(row), /^\| 2026-11-29 \| 記事公開 \|/);
+  assert.throws(() => changeLogRow({ ...row, basis: '' }));
+  assert.throws(() => changeLogRow({ ...row, kind: 'その他' }));
+});
