@@ -1,9 +1,10 @@
 // コラムのLLMO追加チェック（事実の差し込み・事実の一致・同テーマの重複・営業時間との矛盾）。
 // 既存の品質チェックと公開Gateは変えない。追加の検査だけを行う。
 import { evaluateArticleOverlap } from '../../lib/editorialArticleOverlap.mjs';
+import { checkEvidence } from './evidence.mjs';
 
 export const TEXT_FIELDS = ['title', 'description', 'body_markdown', 'body', 'image_headline_short', 'gbp_body'];
-const PLACEHOLDER = /\{\{fact:([a-z0-9_.]+)\}\}/g;
+export const PLACEHOLDER = /\{\{fact:([a-z0-9_.]+)\}\}/g;
 
 // ---------- 事実の正本 ----------
 export function parseFacts(markdown) {
@@ -33,13 +34,15 @@ export function renderFacts(text, facts) {
   return { text: rendered, errors, used };
 }
 
-const sentences = (text) => String(text).split(/(?<=[。！？!?])|\n/).map((s) => s.trim()).filter(Boolean);
+export const sentences = (text) => String(text).split(/(?<=[。！？!?])|\n/).map((s) => s.trim()).filter(Boolean);
 const narrow = (s) => String(s).normalize('NFKC');
 
 // 店の事実を述べている文かどうか
 const STORE_FACT_CONTEXT = /THE REV|当店|当ジム|当館|初回|体験|入会|回数券|予約|キャンセル|営業|定休|新大宮|法華寺|ご来店|料金/i;
 
 const HANDWRITTEN = [
+  { name: '確認前の実績の数字', re: /[\d,]{4,}\s*セッション|(プロ|通算)[^。\n]{0,8}\d+\s*戦/, always: true },
+  { name: '確認前の酸素ルームの仕組み', re: /酸素(を)?濃縮|濃縮(した)?酸素/, always: true },
   { name: '住所', re: /法華寺町\s*\d|FKビル/, always: true },
   { name: '電話番号', re: /0742-?\d{2}-?\d{4}/, always: true },
   { name: '駅からの時間', re: /駅[^。\n]{0,8}徒歩約?\s*\d+\s*分/, always: true },
@@ -86,8 +89,8 @@ export function findHoursContradictions(rendered, { storeField = false } = {}) {
       else warnings.push(`営業時間の表現を確認（${h}）: ${s}`);
     }
   }
-  if (/仕事帰り/.test(rendered) && !/19:00|19時/.test(narrow(rendered))) {
-    warnings.push('「仕事帰り」を使う場合は、営業が19時まで（土日は18時まで）の範囲で読めることを確認する。');
+  for (const s of sentences(rendered)) {
+    if (/仕事帰り/.test(s)) errors.push(`営業時間との矛盾（「仕事帰り」は使わない。営業は夕方まで）: ${s}`);
   }
   return { errors, warnings };
 }
@@ -164,7 +167,7 @@ export function parseFrontmatter(markdown) {
 
 // ---------- まとめ ----------
 // documents: [{ name, data }]。data はJSONの原稿。title と slug を持つものを記事本体とする。
-export function checkDocuments(documents, { facts, history, updating = '' }) {
+export function checkDocuments(documents, { facts, history, updating = '', memo, factsText = '' }) {
   const factErrors = [], hoursErrors = [], duplicateErrors = [], warnings = [], used = new Set();
   const rendered = documents.map(({ name, data }) => {
     const out = { ...data };
@@ -193,9 +196,12 @@ export function checkDocuments(documents, { facts, history, updating = '' }) {
     llmo_no_duplicate_theme: duplicateErrors.length === 0,
     llmo_no_hours_contradiction: hoursErrors.length === 0
   };
+  // memo を渡した場合は、根拠メモ・テーマの根拠・冒頭の回答も検査する（CLIでは必須）
+  const evidence = memo === undefined ? { checks: {}, errors: [] } : checkEvidence(documents, memo, { facts, factsText });
+  Object.assign(checks, evidence.checks);
   return {
     pass: Object.values(checks).every(Boolean), checks,
-    errors: [...factErrors, ...duplicateErrors, ...hoursErrors], warnings,
+    errors: [...factErrors, ...duplicateErrors, ...hoursErrors, ...evidence.errors], warnings,
     facts_used: [...used].sort(), rendered
   };
 }

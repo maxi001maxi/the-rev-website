@@ -1,4 +1,6 @@
-# THE REV. 事実の正本（facts.md）
+# 予備の写し（警告モードの間だけ。正本ではない）
+
+正本は非公開の `the-rev-ops/docs/llmo/facts.md`。正本を読めないときだけ、チェックがここを読む（手順書9.8）。ここは更新しない。停止モードに切り替えるときに値を消す。
 
 作成: 2026-11-29。コラム・GBP投稿・固定ページ下書きに書く店の事実は、このファイルから引く。
 根拠: `SPEC_LLMO_automation_addendum_20261129.md` B-4。
@@ -81,8 +83,8 @@
 | menu.followup_price | 2回目以降60分 16,500円（税込） | 確認済み | price.html | ¥16,500 |
 | menu.review_yearly | 定期見直し 年4回コース 60,500円（税込） | 確認済み | price.html | ¥60,500 |
 | trainer.name | 服部 真騎士 | 確認済み | trainer.html | 服部 真騎士 |
-| trainer.sessions | 代表トレーナー個人の指導実績 累計約5,000セッション | 確認済み | trainer.html | 累計約5,000セッション |
-| trainer.boxing_record | プロ通算10戦3勝（2KO/TKO）6敗1分 | 確認済み | trainer.html | 10戦 3勝（2KO/TKO）6敗1分 |
+| trainer.sessions | （要確認） | 未確認 | - | - |
+| trainer.boxing_record | （要確認） | 未確認 | - | - |
 | site.url | https://therev-lab.com/ | 確認済み | - | - |
 | site.instagram | https://www.instagram.com/the.rev.nara/ | 確認済み | index.html | https://www.instagram.com/the.rev.nara/ |
 | gbp.listing | （GBPの店名表記・カテゴリ・サービス・営業時間・説明文） | 未確認 | - | - |
