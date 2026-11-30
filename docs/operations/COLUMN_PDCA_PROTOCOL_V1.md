@@ -193,3 +193,51 @@ node editorial/column-llmo/cli.mjs check <ARTICLE.json> <GBP_DRAFT.json> --out <
   3. 読んだあと、動けない理由が1つ減るか
   4. 次にすることが1つ、無理のない形で示されているか
 - 見直し: 月1回、Search Console の数字と並べて確認する。因果は断定しない。
+
+## 9. 根拠つきの運用（2026-11-30）
+店長の指示による追加。文体・絵文字・題・画像・店名の扱い・自社サービスの書き方（3.6）・品質チェック・「最終公開は店長」は変えない。8章と違う所は、この章を使う。
+分析・仕様・調査は公開リポジトリに置かず、非公開の `maxi001maxi/the-rev-ops` の `docs/llmo/` に置く。
+
+### 9.1 始める前
+- `the-rev-ops` も取得する（`add_repo`、またはこのリポジトリの隣に clone）。**正本 `the-rev-ops/docs/llmo/facts.md` を読めない日は、記事を作らずに店長へ知らせる。**
+- 8章の `facts.md` はこの正本を指す。`docs/operations/` の古い写しは使わない。
+
+### 9.2 事実
+- 記事とGBP文の店の事実は、正本からだけ `{{fact:ID}}` で引く。無い事実、`未確認`（[要確認]）の事実は書かない。
+- 営業時間と矛盾する表現は使わない。「仕事帰り」は使わない（8.1の「お仕事の後（19時まで）」のように、時刻を示す書き方は可）。
+
+### 9.3 テーマの根拠
+- 候補には根拠欄を必ず付ける。材料は次の3つ。**根拠欄が空のテーマは採用しない。**
+  1. Drive「MUSE_週次リサーチ」の実際の質問（URL）。検証済みの文書があれば、そちらで確認する。
+  2. Search Console の実際の検索語。OpenSEO の `get_search_console_performance`（無料）が使えるときだけ取る。使えなければ「取得できず（理由）」と記録して飛ばす。
+  3. 月1回の固定質問の計測結果（`the-rev-ops/docs/llmo/MEASUREMENT.md`）。
+- 過去記事の伸び・店の利益・配分による選び方は残し、上の根拠は加点にする。
+- 主軸は悩みに答えるコラム。GBP投稿はこれまでどおり。単独ページ（トレーニング・ボクシング）は提案だけで、公開は店長の承認後。
+- 品質チェックに通ることが先。本数のために薄い記事を作らない。
+
+### 9.4 書き方
+- 本文の冒頭2〜3文で、読む人の悩みへの答えを書く。
+- 料金・営業時間・場所は、画像ではなく本文の文字で載せる（該当する記事で）。
+- 地域名（新大宮・奈良）は、不自然にならない範囲で本文に入れる。
+
+### 9.5 根拠メモ（記事ごとに必須）
+```
+node editorial/column-llmo/cli.mjs verify-facts
+node editorial/column-llmo/cli.mjs memo-init <ARTICLE.json> <GBP_DRAFT.json> --out <制作フォルダ>/EVIDENCE.json
+node editorial/column-llmo/cli.mjs check <ARTICLE.json> <GBP_DRAFT.json> --memo <制作フォルダ>/EVIDENCE.json --out <差し込み後の出力先> [--update <slug>] [--history <下書き一覧.json>]
+```
+- すべての文に由来を書く: `[facts.md] ID` / `[店長談 YYYY-MM-DD]` / `[一次情報URL] URL` / `[近隣競合 YYYY-MM-DD] URL`。事実を含まない文（呼びかけ・考え方）は `[事実なし]`。
+- **Museの質問・質問サイトは、テーマの根拠欄にだけ使う。本文の事実の根拠にしない。** 由来を書けない文は本文から外す。
+- 事実を含む文を `[事実なし]` にしない。機械は数字しか見抜けないので、担当AIが読んで確認する。
+- `EVIDENCE.json` は制作フォルダに残す。このリポジトリは公開なので、店長との会話の中身や戦略の分析は書かない。
+
+### 9.6 店長への質問
+- テーマに必要で正本に無い事実があるときだけ、**最大3問**（5.6の「1問だけ」はこの章で置き換える）。店長にしか分からないことに限る。
+- 通知は、店長しか知らない事実を聞くときだけLINE。それ以外はチャットで返す。
+- 答えは正本に `[店長談 YYYY-MM-DD]` で追記し（本文と表の両方）、同じことを二度聞かない。
+- 公開予定の時刻までに答えが無ければ、答えが要らない別のテーマに切り替える。推測で埋めない。
+
+### 9.7 追加の合否項目と記録
+- `llmo_facts_match` / `llmo_no_duplicate_theme` / `llmo_no_hours_contradiction` / `llmo_theme_has_basis` / `llmo_evidence_complete` / `llmo_answers_in_lead`。1つでも不合格なら下書きを入れない。結果は `TEXT_QC_EVIDENCE.json` の `checks` と `LLMO_CHECK.json` に残す。
+- 変更ログは `the-rev-ops/docs/llmo/CHANGELOG.md` に、日付・内容・根拠で残す（`cli.mjs log`）。
+- 方針の変更は、実データや事実の比較があるときだけ。根拠が出せないものは「仮説」と書き、現状維持にする。

@@ -1,15 +1,16 @@
-// 使い方（リポジトリ直下で実行）:
-//   node editorial/column-llmo/cli.mjs check <原稿.json> [GBP.json] --out <出力先> [--update <slug>] [--history <下書き一覧.json>]
+// 使い方（リポジトリ直下で実行）。事実の正本は非公開の the-rev-ops/docs/llmo/facts.md。
+// 場所は --facts か環境変数 THEREV_FACTS。省略時は隣のフォルダ ../the-rev-ops を読む。読めなければ止まる。
+//   node editorial/column-llmo/cli.mjs memo-init <原稿.json> [GBP.json] --out <根拠メモ.json>
+//   node editorial/column-llmo/cli.mjs check <原稿.json> [GBP.json] --memo <根拠メモ.json> --out <出力先> [--update <slug>] [--history <下書き一覧.json>]
 //   node editorial/column-llmo/cli.mjs verify-facts
 //   node editorial/column-llmo/cli.mjs log --kind 記事公開 --target <対象> --summary <内容> --basis <根拠 or 仮説> [--date YYYY-MM-DD]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseFacts, parseFrontmatter, checkDocuments, verifyFacts, changeLogRow } from './columnLlmo.mjs';
+import { initEvidence } from './evidence.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const FACTS = path.join(ROOT, 'docs/operations/facts.md');
-const LOG = path.join(ROOT, 'docs/operations/COLUMN_CHANGE_LOG.md');
 const [command, ...args] = process.argv.slice(2);
 const options = {}, files = [];
 for (let i = 0; i < args.length; i++) {
@@ -17,7 +18,13 @@ for (let i = 0; i < args.length; i++) {
   else files.push(args[i]);
 }
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
-const facts = () => parseFacts(fs.readFileSync(FACTS, 'utf8'));
+const factsPath = () => {
+  const p = path.resolve(options.facts || process.env.THEREV_FACTS || path.join(ROOT, '../the-rev-ops/docs/llmo/facts.md'));
+  if (!fs.existsSync(p)) throw new Error(`事実の正本が読めません: ${p}\nthe-rev-ops を取得して --facts で指定します。正本なしで記事を作らないでください。`);
+  return p;
+};
+const factsText = () => fs.readFileSync(factsPath(), 'utf8');
+const facts = () => parseFacts(factsText());
 
 function publishedHistory() {
   const dir = path.join(ROOT, 'content/blog');
@@ -26,13 +33,19 @@ function publishedHistory() {
 }
 
 try {
-  if (command === 'check') {
+  if (command === 'memo-init') {
     if (!files.length || !options.out) throw new Error('原稿ファイルと --out が必要です。');
+    if (fs.existsSync(options.out)) throw new Error('根拠メモがすでにあります（上書きしません）。');
+    const memo = initEvidence(files.map((f) => ({ name: path.basename(f), data: readJson(f) })));
+    fs.writeFileSync(options.out, `${JSON.stringify(memo, null, 2)}\n`);
+    console.log(`根拠メモのひな形を作りました（${memo.claims.length}文）。空欄をすべて埋めてください。`);
+  } else if (command === 'check') {
+    if (!files.length || !options.out || !options.memo) throw new Error('原稿ファイルと --memo と --out が必要です。');
     const out = path.resolve(options.out);
     if (files.some((f) => path.dirname(path.resolve(f)) === out)) throw new Error('--out は原稿と別のフォルダにします（原稿の上書き防止）。');
     const history = publishedHistory();
     if (options.history) history.push(...readJson(options.history));
-    const report = checkDocuments(files.map((f) => ({ name: path.basename(f), data: readJson(f) })), { facts: facts(), history, updating: options.update || '' });
+    const report = checkDocuments(files.map((f) => ({ name: path.basename(f), data: readJson(f) })), { facts: facts(), factsText: factsText(), memo: readJson(options.memo), history, updating: options.update || '' });
     const { rendered, ...summary } = report;
     fs.mkdirSync(out, { recursive: true });
     fs.writeFileSync(path.join(out, 'LLMO_CHECK.json'), `${JSON.stringify({ checked_at: new Date().toISOString(), updating: options.update || null, ...summary }, null, 2)}\n`);
@@ -54,11 +67,12 @@ try {
   } else if (command === 'log') {
     const date = options.date || new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
     const row = changeLogRow({ ...options, date });
-    const before = fs.readFileSync(LOG, 'utf8').replace(/\s+$/, '');
-    fs.writeFileSync(LOG, `${before}\n${row}\n`);
+    const log = path.join(path.dirname(factsPath()), 'CHANGELOG.md');
+    const before = fs.readFileSync(log, 'utf8').replace(/\s+$/, '');
+    fs.writeFileSync(log, `${before}\n${row}\n`);
     console.log(row);
   } else {
-    throw new Error('コマンドは check / verify-facts / log のいずれかです。');
+    throw new Error('コマンドは memo-init / check / verify-facts / log のいずれかです。');
   }
 } catch (error) {
   console.error(error.message);
