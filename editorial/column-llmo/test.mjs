@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import os from 'node:os';
+import { spawnSync } from 'node:child_process';
 import { parseFacts, checkDocuments, verifyFacts, changeLogRow, parseFrontmatter } from './columnLlmo.mjs';
 import { initEvidence } from './evidence.mjs';
 
@@ -120,4 +122,52 @@ test('テーマの根拠が空・冒頭に答えが無いと不合格', () => {
 test('「仕事帰り」と確認前の実績は不合格', () => {
   assert.equal(run({ body_markdown: '仕事帰りに寄れます。' }).checks.llmo_no_hours_contradiction, false);
   assert.equal(run({ body_markdown: '累計約5,000セッションの経験があります。' }).checks.llmo_facts_match, false);
+});
+
+function cli(mode, args, draft = JSON.stringify(article({ body_markdown: '仕事帰りに寄れます。' }))) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'column-llmo-'));
+  fs.writeFileSync(path.join(dir, 'ARTICLE.json'), draft);
+  fs.writeFileSync(path.join(dir, 'mode.json'), JSON.stringify({ mode }));
+  const out = path.join(dir, 'out');
+  const r = spawnSync(process.execPath, [path.join(ROOT, 'editorial/column-llmo/cli.mjs'), 'check', path.join(dir, 'ARTICLE.json'), '--out', out, ...args],
+    { encoding: 'utf8', env: { ...process.env, THEREV_FACTS: '', COLUMN_LLMO_MODE_FILE: path.join(dir, 'mode.json') } });
+  const read = (name) => (fs.existsSync(path.join(out, name)) ? JSON.parse(fs.readFileSync(path.join(out, name), 'utf8')) : null);
+  const result = { status: r.status, stderr: r.stderr, report: read('LLMO_CHECK.json'), rendered: read('ARTICLE.json') };
+  fs.rmSync(dir, { recursive: true, force: true });
+  return result;
+}
+const PRIVATE = path.join(ROOT, 'editorial/column-llmo/fixtures/facts.md');
+const MISSING = path.join(ROOT, 'editorial/column-llmo/fixtures/none.md');
+
+test('警告モード: 正本が読めず不合格でも止めない', () => {
+  const r = cli('warn', ['--facts', MISSING, '--run', 'morning']);
+  assert.equal(r.status, 0, r.stderr);
+  assert.deepEqual([r.report.completed, r.report.pass, r.report.canon_source, r.report.run], [true, false, 'fallback', 'morning']);
+  assert.ok(r.rendered);
+  assert.match(r.stderr, /【警告】/);
+});
+
+test('警告モード: 検査が途中で失敗しても止めず、未完了と記録する', () => {
+  const r = cli('warn', ['--facts', PRIVATE], '{壊れた原稿');
+  assert.equal(r.status, 0, r.stderr);
+  assert.equal(r.report.completed, false);
+});
+
+test('警告モード: 差し込めない記号を報告する', () => {
+  const r = cli('warn', ['--facts', PRIVATE], JSON.stringify(article({ body_markdown: '{{fact:no.such}}' })));
+  assert.deepEqual(r.report.unresolved_placeholders, ['{{fact:no.such}}']);
+  assert.equal(r.report.canon_source, 'private');
+});
+
+test('停止モード: 正本が読めない・不合格は止まる', () => {
+  assert.equal(cli('stop', ['--facts', MISSING, '--memo', MISSING]).status, 2);
+  const memoMissing = cli('stop', ['--facts', PRIVATE]);
+  assert.equal(memoMissing.status, 2);
+  const failed = cli('stop', ['--facts', PRIVATE, '--memo', path.join(ROOT, 'editorial/column-llmo/mode.json')]);
+  assert.equal(failed.status, 1, failed.stderr);
+  assert.equal(failed.rendered, null);
+});
+
+test('リポジトリの設定は warn か stop', () => {
+  assert.match(JSON.parse(fs.readFileSync(path.join(ROOT, 'editorial/column-llmo/mode.json'), 'utf8')).mode, /^(warn|stop)$/);
 });

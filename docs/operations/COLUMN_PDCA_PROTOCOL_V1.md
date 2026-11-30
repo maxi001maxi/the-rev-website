@@ -199,8 +199,8 @@ node editorial/column-llmo/cli.mjs check <ARTICLE.json> <GBP_DRAFT.json> --out <
 分析・仕様・調査は公開リポジトリに置かず、非公開の `maxi001maxi/the-rev-ops` の `docs/llmo/` に置く。
 
 ### 9.1 始める前
-- `the-rev-ops` も取得する（`add_repo`、またはこのリポジトリの隣に clone）。**正本 `the-rev-ops/docs/llmo/facts.md` を読めない日は、記事を作らずに店長へ知らせる。**
-- 8章の `facts.md` はこの正本を指す。`docs/operations/` の古い写しは使わない。
+- `the-rev-ops` も取得する（`add_repo`、またはこのリポジトリの隣に clone）。正本は `the-rev-ops/docs/llmo/facts.md`。読めないときの扱いは 9.8 の動作モードに従う。
+- 8章の `facts.md` はこの正本を指す。`docs/operations/facts.md` は警告モード用の予備の写しで、正本ではない。
 
 ### 9.2 事実
 - 記事とGBP文の店の事実は、正本からだけ `{{fact:ID}}` で引く。無い事実、`未確認`（[要確認]）の事実は書かない。
@@ -224,8 +224,9 @@ node editorial/column-llmo/cli.mjs check <ARTICLE.json> <GBP_DRAFT.json> --out <
 ```
 node editorial/column-llmo/cli.mjs verify-facts
 node editorial/column-llmo/cli.mjs memo-init <ARTICLE.json> <GBP_DRAFT.json> --out <制作フォルダ>/EVIDENCE.json
-node editorial/column-llmo/cli.mjs check <ARTICLE.json> <GBP_DRAFT.json> --memo <制作フォルダ>/EVIDENCE.json --out <差し込み後の出力先> [--update <slug>] [--history <下書き一覧.json>]
+node editorial/column-llmo/cli.mjs check <ARTICLE.json> <GBP_DRAFT.json> --memo <制作フォルダ>/EVIDENCE.json --out <差し込み後の出力先> --run <morning|manual> [--update <slug>] [--history <下書き一覧.json>]
 ```
+- `--run morning` は定時の朝の自動実行だけ。手で依頼された実行は `manual`。
 - すべての文に由来を書く: `[facts.md] ID` / `[店長談 YYYY-MM-DD]` / `[一次情報URL] URL` / `[近隣競合 YYYY-MM-DD] URL`。事実を含まない文（呼びかけ・考え方）は `[事実なし]`。
 - **Museの質問・質問サイトは、テーマの根拠欄にだけ使う。本文の事実の根拠にしない。** 由来を書けない文は本文から外す。
 - 事実を含む文を `[事実なし]` にしない。機械は数字しか見抜けないので、担当AIが読んで確認する。
@@ -238,6 +239,35 @@ node editorial/column-llmo/cli.mjs check <ARTICLE.json> <GBP_DRAFT.json> --memo 
 - 公開予定の時刻までに答えが無ければ、答えが要らない別のテーマに切り替える。推測で埋めない。
 
 ### 9.7 追加の合否項目と記録
-- `llmo_facts_match` / `llmo_no_duplicate_theme` / `llmo_no_hours_contradiction` / `llmo_theme_has_basis` / `llmo_evidence_complete` / `llmo_answers_in_lead`。1つでも不合格なら下書きを入れない。結果は `TEXT_QC_EVIDENCE.json` の `checks` と `LLMO_CHECK.json` に残す。
+- `llmo_facts_match` / `llmo_no_duplicate_theme` / `llmo_no_hours_contradiction` / `llmo_theme_has_basis` / `llmo_evidence_complete` / `llmo_answers_in_lead`。不合格のときの扱いは 9.8 の動作モードに従う。結果は `TEXT_QC_EVIDENCE.json` の `checks` と `LLMO_CHECK.json` に残す。
 - 変更ログは `the-rev-ops/docs/llmo/CHANGELOG.md` に、日付・内容・根拠で残す（`cli.mjs log`）。
 - 方針の変更は、実データや事実の比較があるときだけ。根拠が出せないものは「仮説」と書き、現状維持にする。
+
+### 9.8 動作モード（警告 → 停止）
+今のモードは `editorial/column-llmo/mode.json` の `mode`。2026-11-30 時点は **`warn`（警告モード）**。
+
+**警告モードの間**（8.3・9.1〜9.7の「直す」「下書きを入れない」と食い違う所は、この節を優先する）
+- 正本が読めない、検査が不合格、検査が途中で失敗した、のどれでも **下書き作成は止めない。**
+- 警告は `LLMO_CHECK.json`（ログ）に残し、**店長への報告に毎回書く**（正本を読めたか／不合格の項目と件数／検査が最後まで動いたか）。
+- 書くルール（事実は正本から、未確認は書かない、「仕事帰り」は使わない等）は変わらない。指摘は直せる範囲で直す。
+- 正本が読めないときは、チェックが予備の写し（`docs/operations/facts.md`）で差し込む（`canon_source: fallback`）。
+- 差し込めない記号 `{{...}}` が残った文は、外してから下書きに入れる。記号が残った原稿は入れない。
+- チェックそのものが起動できない場合も、これまでの手順（8章の公開サイトで確認できる事実）で下書きを作り、報告に書く。
+- これまでの品質チェック、公開の流れ、「最終公開は店長」は警告モードでも止める条件のまま。
+
+**停止モードへ切り替える条件**（すべて満たす1回を確認できたら切り替える）
+1. 定時の朝の自動実行である（`run: "morning"`。手動の実行は数えない）。
+2. 非公開側の正本が読めた（`canon_source: "private"`）。
+3. チェックが最後まで動いた（`completed: true`）。**合否は問わない。**
+4. その `LLMO_CHECK.json` が制作フォルダに残り、GitHubで確認できる。
+
+2026-11-30 時点で、コラム用の定時の朝の実行は確認できていない。定時の実行が無い間は、条件を満たさない。
+
+**切り替えの手順**
+1. 上の4点を、そのファイルで確認する。不合格の項目と誤検出を一覧にし、店長に知らせる。
+2. `mode.json` の `mode` を `stop` にし、`since` をその日にする。`docs/operations/facts.md` は移動先の案内だけにする（値を消す）。
+3. `node --test editorial/column-llmo/test.mjs` を通してから `main` に反映する（サイトの自動公開の対象外のパスだけを変える）。
+4. `the-rev-ops/docs/llmo/CHANGELOG.md` に、日付・内容・根拠（確認したファイル）を追記する。
+5. `main` を読み戻し、`mode` が `stop` になったことを店長に報告する。
+
+停止モードでは、正本が読めない日は記事を作らず、9.7の項目が1つでも不合格なら下書きを入れない。
