@@ -9,25 +9,25 @@
   "layout_template_id": "rev-column-v24-fixed-overlay-v1",
   "design_revision": "editorial-thumbnail-v2.6-human-first",
   "layout_variant": "human-first-v1",
-  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-lobby-sp-20260927\",\"source_sha256\":\"ca64249d26efba5cf664c955ce7e00e9280e72c29bfb148e74ba59296e408662\",\"scene_type\":\"before_start\",\"location_type\":\"reception\",\"human_action\":\"prepare\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"checking_readiness\",\"article_intent\":\"facility_selection\",\"required_equipment\":[],\"subject_zone\":\"reception\",\"article_specific_directive\":\"\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.8333333333333334,\"matches\":[{\"slug\":\"oxygen-room-denba-combined-rest\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"human_action\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-slow-repetition-tempo\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-between-sets\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"post-workout-recovery-methods-evidence\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"boxing-vs-strength-training-for-diet\",\"score\":0.3333333333333333,\"equal\":[\"location_type\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"muscle-soreness-should-i-train\",\"score\":0.5,\"equal\":[\"scene_type\",\"visual_role\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"workout-after-meal-timing\",\"score\":0.8333333333333334,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"visual_role\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-capsule-vs-room\",\"score\":0.16666666666666666,\"equal\":[\"human_action\"],\"hard_exclusion\":false},{\"slug\":\"personal-gym-posture-check\",\"score\":0.6666666666666666,\"equal\":[\"scene_type\",\"human_action\",\"visual_role\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"24-hour-gym-workout-menu-consultation\",\"score\":0.5,\"equal\":[\"location_type\",\"composition_type\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"denba-health-effects-research-evidence\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-exercise-order-first-exercise\",\"score\":0,\"equal\":[],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"ca64249d26efba5cf664c955ce7e00e9280e72c29bfb148e74ba59296e408662\",\"primary_location\":\"reception\",\"subject_zone\":\"reception\",\"visible_equipment\":[{\"object\":\"training_rack\",\"zone\":\"rear_training_area\"},{\"object\":\"weight_plates\",\"zone\":\"rear_training_area\"},{\"object\":\"training_bench\",\"zone\":\"rear_training_area\"}],\"allowed_generated_actions\":[\"enter\",\"prepare\",\"rest\",\"compare_notes\",\"review_paper\",\"observe_facility\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"facility_selection\",\"health_before_start\",\"readiness\",\"training_start\"],\"verification\":{\"method\":\"source image visual inspection + canonical scoped registry\",\"verified_at\":\"2026-10-14\",\"note\":\"Correction based on independent 2026-10-14 image-operator source recognition of verified actual AI_SOURCE_photo-lobby-sp_20260927.jpg: rack, weight_plates and training_bench are all visible ONLY in rear_training_area, behind reception. Exact photo/source_sha256 unchanged. The prior registry accidentally omitted the plate and bench; do not relocate any item or reinterpret room geometry. The operator continues to enforce independent visual QC.\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be prepare in reception; visual role checking_readiness.\nFor compare_notes: one seated customer considering a small blank personal checklist/phone, calm thoughtful expression; no equipment touching. For observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
+  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-floor-rack-window-20261119\",\"source_sha256\":\"7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db\",\"scene_type\":\"equipment_orientation\",\"location_type\":\"training_area\",\"human_action\":\"observing_real_equipment\",\"composition_type\":\"medium_side_portrait\",\"visual_role\":\"safe_first_step\",\"article_intent\":\"facility_selection\",\"required_equipment\":[],\"subject_zone\":\"training_area\",\"article_specific_directive\":\"\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.3333333333333333,\"matches\":[{\"slug\":\"oxygen-room-denba-combined-rest\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-slow-repetition-tempo\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-between-sets\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"post-workout-recovery-methods-evidence\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"boxing-vs-strength-training-for-diet\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"muscle-soreness-should-i-train\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"workout-after-meal-timing\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"oxygen-capsule-vs-room\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"personal-gym-posture-check\",\"score\":0.3333333333333333,\"equal\":[\"location_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"24-hour-gym-workout-menu-consultation\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"denba-health-effects-research-evidence\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"strength-training-exercise-order-first-exercise\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db\",\"primary_location\":\"training_area\",\"subject_zone\":\"training_area\",\"visible_equipment\":[{\"object\":\"training_rack\",\"zone\":\"training_area\"},{\"object\":\"cable_machine\",\"zone\":\"training_area\"},{\"object\":\"barbell\",\"zone\":\"training_area\"},{\"object\":\"weight_plates\",\"zone\":\"training_area\"},{\"object\":\"training_bench\",\"zone\":\"training_area\"}],\"allowed_generated_actions\":[\"prepare\",\"rest\",\"observing_real_equipment\",\"rack_adjustment\",\"cable_operation\",\"barbell_operation\",\"strength_exercise\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"facility_selection\",\"health_before_start\",\"readiness\",\"training_start\",\"training_execution\",\"training_progress\",\"recovery\"],\"verification\":{\"method\":\"owner-supplied JPEG of Drive HEIC + visual inspection by Claude\",\"verified_at\":\"2026-11-19\",\"note\":\"店長が撮影したIMG_1311（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be observing_real_equipment in training_area; visual role safe_first_step.\nFor compare_notes: one seated customer considering a small blank personal checklist/phone, calm thoughtful expression; no equipment touching. For observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
   "generated_customer_count": 1,
   "customer_presentation": "female",
-  "generated_scene_path": "assets/images/editorial-generated/nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3-scene.png",
+  "generated_scene_path": "assets/images/editorial-generated/nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558-scene.png",
   "style_references": [
     "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
     "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
   ],
   "render_version": "rev-column-reference-v2.3-hybrid",
   "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
-  "asset_version": "reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3",
-  "thumbnail": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3.jpg",
-  "og_image": "assets/images/blog/og/og-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3.jpg",
-  "gbp_image": "assets/images/gbp/gbp-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3.jpg",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-window-202611-389bb558",
+  "thumbnail": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558.jpg",
+  "og_image": "assets/images/blog/og/og-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558.jpg",
+  "gbp_image": "assets/images/gbp/gbp-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558.jpg",
   "gbp_image_required": true,
   "gbp_image_width": 1200,
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
-  "qa_report_path": "editorial/image-qa/nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3.json",
+  "qa_report_path": "editorial/image-qa/nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558.json",
   "generation_model": "gpt-image-hybrid",
   "qa_model": "gpt-5.6-sol-visual-qc",
   "publish_requires_human_approval": true,
@@ -65,42 +65,41 @@
     "scene_plausibility_version": "the-rev-scene-plausibility-v1"
   },
   "background_source": {
-    "drive_file_id": "1JvOA5-mmAV8atXtB_8p0hqwSKZOZeDYM",
+    "drive_file_id": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
     "cached_frame_drive_file_id": "",
     "origin_video_file_id": "",
-    "origin_video_file_name": "AI_SOURCE_photo-lobby-sp_20260927.jpg",
+    "origin_video_file_name": "IMG_1311.HEIC",
     "frame_position_ratio": null,
-    "selection_reason": "初心者の見学・来店前後に適した実受付写真。奥のラックは背景のみで、受付前景での器具操作には使用しない。",
+    "selection_reason": "ラック全体とベンチを明るい窓際から見る実景。筋トレの入口や器具選びの記事に向く。",
     "treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed"
   },
   "scene_plausibility_version": "the-rev-scene-plausibility-v1",
   "scene_grounding_version": "the-rev-source-scene-v1",
   "scene_plan": {
     "version": "the-rev-source-scene-v1",
-    "source_id": "the-rev-lobby-sp-20260927",
-    "source_sha256": "ca64249d26efba5cf664c955ce7e00e9280e72c29bfb148e74ba59296e408662",
-    "scene_type": "before_start",
-    "location_type": "reception",
-    "human_action": "prepare",
-    "composition_type": "medium_three_quarter_portrait",
-    "visual_role": "checking_readiness",
+    "source_id": "the-rev-floor-rack-window-20261119",
+    "source_sha256": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
+    "scene_type": "equipment_orientation",
+    "location_type": "training_area",
+    "human_action": "observing_real_equipment",
+    "composition_type": "medium_side_portrait",
+    "visual_role": "safe_first_step",
     "article_intent": "facility_selection",
     "required_equipment": [],
-    "subject_zone": "reception",
+    "subject_zone": "training_area",
     "article_specific_directive": "",
     "similarity": {
       "pass": true,
       "window": 12,
       "compared": 12,
       "unknown_count": 0,
-      "penalty": 0.8333333333333334,
+      "penalty": 0.3333333333333333,
       "matches": [
         {
           "slug": "oxygen-room-denba-combined-rest",
-          "score": 0.3333333333333333,
+          "score": 0.16666666666666666,
           "equal": [
-            "scene_type",
-            "human_action"
+            "composition_type"
           ],
           "hard_exclusion": false
         },
@@ -108,89 +107,12 @@
           "slug": "strength-training-slow-repetition-tempo",
           "score": 0.16666666666666666,
           "equal": [
-            "composition_type"
+            "location_type"
           ],
           "hard_exclusion": false
         },
         {
           "slug": "strength-training-rest-between-sets",
-          "score": 0.3333333333333333,
-          "equal": [
-            "scene_type",
-            "visual_role"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "post-workout-recovery-methods-evidence",
-          "score": 0.16666666666666666,
-          "equal": [
-            "composition_type"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "boxing-vs-strength-training-for-diet",
-          "score": 0.3333333333333333,
-          "equal": [
-            "location_type",
-            "article_intent"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "muscle-soreness-should-i-train",
-          "score": 0.5,
-          "equal": [
-            "scene_type",
-            "visual_role",
-            "article_intent"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "workout-after-meal-timing",
-          "score": 0.8333333333333334,
-          "equal": [
-            "scene_type",
-            "location_type",
-            "human_action",
-            "visual_role",
-            "article_intent"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "oxygen-capsule-vs-room",
-          "score": 0.16666666666666666,
-          "equal": [
-            "human_action"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "personal-gym-posture-check",
-          "score": 0.6666666666666666,
-          "equal": [
-            "scene_type",
-            "human_action",
-            "visual_role",
-            "article_intent"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "24-hour-gym-workout-menu-consultation",
-          "score": 0.5,
-          "equal": [
-            "location_type",
-            "composition_type",
-            "article_intent"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "denba-health-effects-research-evidence",
           "score": 0.16666666666666666,
           "equal": [
             "location_type"
@@ -198,9 +120,67 @@
           "hard_exclusion": false
         },
         {
-          "slug": "strength-training-exercise-order-first-exercise",
+          "slug": "post-workout-recovery-methods-evidence",
           "score": 0,
           "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "boxing-vs-strength-training-for-diet",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "muscle-soreness-should-i-train",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "workout-after-meal-timing",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "oxygen-capsule-vs-room",
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-gym-posture-check",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "24-hour-gym-workout-menu-consultation",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-effects-research-evidence",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-exercise-order-first-exercise",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
           "hard_exclusion": false
         }
       ]
@@ -208,30 +188,39 @@
   },
   "source_scene_inventory": {
     "version": "the-rev-source-scene-v1",
-    "source_sha256": "ca64249d26efba5cf664c955ce7e00e9280e72c29bfb148e74ba59296e408662",
-    "primary_location": "reception",
-    "subject_zone": "reception",
+    "source_sha256": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
+    "primary_location": "training_area",
+    "subject_zone": "training_area",
     "visible_equipment": [
       {
         "object": "training_rack",
-        "zone": "rear_training_area"
+        "zone": "training_area"
+      },
+      {
+        "object": "cable_machine",
+        "zone": "training_area"
+      },
+      {
+        "object": "barbell",
+        "zone": "training_area"
       },
       {
         "object": "weight_plates",
-        "zone": "rear_training_area"
+        "zone": "training_area"
       },
       {
         "object": "training_bench",
-        "zone": "rear_training_area"
+        "zone": "training_area"
       }
     ],
     "allowed_generated_actions": [
-      "enter",
       "prepare",
       "rest",
-      "compare_notes",
-      "review_paper",
-      "observe_facility"
+      "observing_real_equipment",
+      "rack_adjustment",
+      "cable_operation",
+      "barbell_operation",
+      "strength_exercise"
     ],
     "forbidden_generated_objects": [
       "medical_device",
@@ -241,12 +230,15 @@
       "facility_selection",
       "health_before_start",
       "readiness",
-      "training_start"
+      "training_start",
+      "training_execution",
+      "training_progress",
+      "recovery"
     ],
     "verification": {
-      "method": "source image visual inspection + canonical scoped registry",
-      "verified_at": "2026-10-14",
-      "note": "Correction based on independent 2026-10-14 image-operator source recognition of verified actual AI_SOURCE_photo-lobby-sp_20260927.jpg: rack, weight_plates and training_bench are all visible ONLY in rear_training_area, behind reception. Exact photo/source_sha256 unchanged. The prior registry accidentally omitted the plate and bench; do not relocate any item or reinterpret room geometry. The operator continues to enforce independent visual QC."
+      "method": "owner-supplied JPEG of Drive HEIC + visual inspection by Claude",
+      "verified_at": "2026-11-19",
+      "note": "店長が撮影したIMG_1311（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。"
     }
   },
   "automation": {
@@ -255,8 +247,8 @@
     "production_recovery_version": "v0.8.2",
     "editorial_text_qc": null,
     "source_registry": "editorial/automated-image-sources.json",
-    "selected_source_id": "the-rev-lobby-sp-20260927",
-    "source_repo_path": "assets/images/photo-lobby-sp.jpg",
+    "selected_source_id": "the-rev-floor-rack-window-20261119",
+    "source_repo_path": "assets/images/editorial-sources/floor-rack-window-IMG1311-20261119.jpg",
     "recent_similarity_window": 4,
     "recent_articles": [
       {
