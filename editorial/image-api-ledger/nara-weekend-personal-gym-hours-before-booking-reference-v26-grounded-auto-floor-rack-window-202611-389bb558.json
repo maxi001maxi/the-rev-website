@@ -271,6 +271,13 @@
       ],
       "completed_at": "2026-12-01T02:03:27.387Z",
       "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 6,
+      "kind": "qc",
+      "status": "STARTED",
+      "at": "2026-12-01T02:03:29.873Z",
+      "confirmed_cost": null
     }
   ],
   "confirmed_cost": null
