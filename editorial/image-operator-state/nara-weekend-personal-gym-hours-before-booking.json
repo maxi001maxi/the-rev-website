@@ -1,6 +1,6 @@
 {
   "slug": "nara-weekend-personal-gym-hours-before-booking",
-  "status": "READY_CANDIDATE",
+  "status": "OVERLAY_RERENDER_REQUESTED",
   "attempts_total": 2,
   "max_attempts": 3,
   "job_path": "editorial/hybrid-image-jobs/nara-weekend-personal-gym-hours-before-booking.json",
@@ -11,6 +11,6 @@
   "qa_report_path": "editorial/image-qa/nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3.json",
   "asset_version": "reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3",
   "updated_at": "2026-12-01T00:10:34.490Z",
-  "xserver_verified": true,
-  "xserver_verified_at": "2026-12-01T00:10:51Z"
+  "xserver_verified": false,
+  "publish_approved": false
 }
