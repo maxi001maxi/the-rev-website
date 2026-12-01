@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "nara-weekend-personal-gym-hours-before-booking",
+  "asset_version": "reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "休みの日の、",
+        "予約の前に。"
+      ],
+      "text_preserved": true,
+      "font_size": 66,
+      "font_size_at_320": 17.6,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.774378199853327,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        85.8085808580858,
+        66
+      ],
+      "focus_line": 0,
+      "focus_text": "休みの日の、",
+      "focus_scale": 1.3001300130013,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9916142260553148,
+      "block_area_ratio": 0.11968921432685711,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.0078125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 602,
+      "fade_end": 739,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 229,
+          "right": 579.3125,
+          "bottom": 353,
+          "width": 515.3125
+        },
+        {
+          "left": 64,
+          "top": 346.109375,
+          "right": 463.96875,
+          "bottom": 441.109375,
+          "width": 399.96875
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3.jpg",
+      "asset_sha256": "b1d5d47b9a6b2534a51a79cf5653e5af16385889f4c44754f884f383c843164e",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3-preview-320.jpg",
+          "sha256": "1015f4877a9e63034ebac56d4e9debb39eb5e26e32ece00678ecc77ac466b343"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3-preview-400.jpg",
+          "sha256": "f06b2d72656da0494f15b8b2d4a87ffa8830b155b2d822f40bcc8a2777eb2408"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "休みの日の、",
+        "予約の前に。"
+      ],
+      "text_preserved": true,
+      "font_size": 66,
+      "font_size_at_320": 17.6,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.774378199853327,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        85.8085808580858,
+        66
+      ],
+      "focus_line": 0,
+      "focus_text": "休みの日の、",
+      "focus_scale": 1.3001300130013,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9916142260553148,
+      "block_area_ratio": 0.1282384439216326,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.0078125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 602,
+      "fade_end": 739,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 207,
+          "right": 579.3125,
+          "bottom": 331,
+          "width": 515.3125
+        },
+        {
+          "left": 64,
+          "top": 324.109375,
+          "right": 463.96875,
+          "bottom": 419.109375,
+          "width": 399.96875
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3.jpg",
+      "asset_sha256": "056739f40f465338a10a174aff411078bdab7f228c27876be34c6de3bfe6008a",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3-preview-320.jpg",
+          "sha256": "dac0e867d340cb0c5622b05dc2f4cfcbfdc6eb66d682471ebc2ec09dd1bb2211"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3-preview-400.jpg",
+          "sha256": "6c814b228c8f6bdd6644c281d1cfaf4f7a2338ba0ba027d45e9418553681aa04"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "休みの日の、",
+        "予約の前に。"
+      ],
+      "text_preserved": true,
+      "font_size": 63,
+      "font_size_at_320": 16.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.7687179634357613,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        82.5082508250825,
+        63
+      ],
+      "focus_line": 0,
+      "focus_text": "休みの日の、",
+      "focus_scale": 1.3096547750013094,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9916506053559458,
+      "block_area_ratio": 0.0839933227583389,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432.4765625,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9215686274509803,
+      "fade_start": 578,
+      "fade_end": 697,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.356830663826178,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 327,
+          "right": 555.484375,
+          "bottom": 446,
+          "width": 495.484375
+        },
+        {
+          "left": 60,
+          "top": 442.40625,
+          "right": 441.78125,
+          "bottom": 533.40625,
+          "width": 381.78125
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3.jpg",
+      "asset_sha256": "a42603fa7fc7e0f1bf38333854d9274159f3213e9d524978027ba52074d3b76a",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3-preview-320.jpg",
+          "sha256": "f3d9d9f4c1ac01475c14d6d45ba50765dae4743e91cf22b36b06b7d045c50240"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-lobby-sp-20260927-5244c8f3-preview-400.jpg",
+          "sha256": "98cf86364c604862beec488fb65cd682d93d99991abdd54d4bd08885f27c213b"
+        }
+      }
+    }
+  }
+}
