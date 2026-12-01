@@ -123,9 +123,18 @@
     {
       "sequence": 1,
       "kind": "generation",
-      "status": "STARTED",
+      "status": "FAILED",
       "at": "2026-12-01T01:39:29.692Z",
-      "confirmed_cost": null
+      "confirmed_cost": null,
+      "http_status": 429,
+      "request_id": "req_02710b35b2ae4377b443f17e0d9d1d53",
+      "response_id": null,
+      "response_status": null,
+      "model": "gpt-5.6",
+      "usage": null,
+      "image_generation_calls": [],
+      "completed_at": "2026-12-01T01:39:32.988Z",
+      "estimated_cost_jpy": null
     }
   ],
   "confirmed_cost": null
