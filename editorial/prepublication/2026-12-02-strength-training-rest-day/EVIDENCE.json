@@ -58,12 +58,28 @@
       "source": "[事実なし]"
     },
     {
-      "text": "出発点は、筋トレを週2〜3日にして、残りの日は筋トレを休むこと。",
+      "text": "出発点は、筋トレを週2〜3日にして、残りの4〜5日は筋トレを休むこと。",
       "source": "[一次情報URL] https://kennet.mhlw.go.jp/information/information/exercise/s-00-005.html"
     },
     {
       "text": "休息日はサボりではなく、次のトレーニングに向けて予定に入れておく日です。",
       "source": "[事実なし]"
+    },
+    {
+      "text": "少し休むと、筋肉は落ちてしまう？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "若い男性14人が、週3日のベンチプレスを24週間行った研究があります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/23053130/"
+    },
+    {
+      "text": "途中で3週間の休みを2回はさんだグループも、休まず続けたグループと、筋肉の大きさと筋力の伸びは全体として同じくらいでした。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/23053130/"
+    },
+    {
+      "text": "少人数でベンチプレスに限った研究ですが、少しの休みを怖がりすぎなくてもよさそうです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/23053130/"
     },
     {
       "text": "国のガイドは筋トレ週2〜3日。",
@@ -82,12 +98,8 @@
       "source": "[一次情報URL] https://kennet.mhlw.go.jp/information/information/exercise/s-00-005.html"
     },
     {
-      "text": "同じシートには、筋トレの時間が長くなりすぎると逆効果となる可能性も示されていて、健康づくりが目的ならやりすぎに注意が必要、ともあります。",
+      "text": "健康づくりが目的なら、筋トレを長くやりすぎないことにも注意が必要とされています。",
       "source": "[一次情報URL] https://kennet.mhlw.go.jp/information/information/exercise/s-00-005.html"
-    },
-    {
-      "text": "やればやるほどよい、とは限りません。",
-      "source": "[事実なし]"
     },
     {
       "text": "休息日の置き方は、予定に合わせて",
@@ -142,7 +154,7 @@
       "source": "[事実なし]"
     },
     {
-      "text": "胸の痛み、動悸、めまいやふらつき、冷や汗、関節や筋肉の強い痛み、いつもと違う強い疲れがある。",
+      "text": "運動中に、胸の痛み、動悸、めまいやふらつき、強い空腹感やふるえ、冷や汗、関節や筋肉の強い痛み、いつもと違う強い疲れを感じる。",
       "source": "[一次情報URL] https://kennet.mhlw.go.jp/information/information/exercise/s-00-008.html"
     },
     {
@@ -190,6 +202,34 @@
       "source": "[事実なし]"
     },
     {
+      "text": "奈良・新大宮のTHE REV.では",
+      "source": "[facts.md] address.store, access.station"
+    },
+    {
+      "text": "当店では、初めての方も、セッションの前に必ず体調の聞き取りをします。",
+      "source": "[一次情報URL] https://therev-lab.com/blog/muscle-soreness-should-i-train/"
+    },
+    {
+      "text": "前回の疲れが残っている日は、その場で教えてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "予定回数だけにこだわらず、フォーム・挙げるテンポ・呼吸を見ながら、回数や重さを調整します。",
+      "source": "[一次情報URL] https://therev-lab.com/blog/strength-training-rest-between-sets/"
+    },
+    {
+      "text": "初めての方には、{{fact:trial.training_minutes}}のパーソナルトレーニングの初回体験があります。",
+      "source": "[facts.md] trial.training_minutes"
+    },
+    {
+      "text": "料金は{{fact:trial.price}}です。",
+      "source": "[facts.md] trial.price"
+    },
+    {
+      "text": "週に何回通い、どこで休むかも、そのときに相談してください。",
+      "source": "[事実なし]"
+    },
+    {
       "text": "静かに横になる、という休み方も",
       "source": "[事実なし]"
     },
@@ -202,11 +242,15 @@
       "source": "[facts.md] oxygen.pressure"
     },
     {
-      "text": "筋トレをしない日に、これだけを利用することもできます。",
+      "text": "当店でこの設備を置いている目的は、運動する時間だけでコンディショニングを終わらせないことです。",
+      "source": "[一次情報URL] https://therev-lab.com/blog/oxygen-room-how-to-spend-time/"
+    },
+    {
+      "text": "ジムへの入会や運動の契約なしで、リカバリーだけを利用できます。",
       "source": "[一次情報URL] https://therev-lab.com/blog/oxygen-room-denba-combined-rest/"
     },
     {
-      "text": "酸素ルームと{{fact:denba.name}}を一緒に使うリカバリーの初回体験は、{{fact:trial.recovery_minutes}}で{{fact:trial.price}}です（予約枠は{{fact:trial.slot_minutes}}）。",
+      "text": "酸素ルームと、微弱な電場をつくる機器{{fact:denba.name}}を一緒に使うリカバリーの初回体験は、{{fact:trial.recovery_minutes}}で{{fact:trial.price}}です（予約枠は{{fact:trial.slot_minutes}}）。",
       "source": "[facts.md] denba.name, trial.recovery_minutes, trial.price, trial.slot_minutes"
     },
     {
@@ -226,23 +270,11 @@
       "source": "[事実なし]"
     },
     {
-      "text": "奈良・新大宮のTHE REV.では",
-      "source": "[facts.md] address.store, access.station"
-    },
-    {
-      "text": "当店では、セッションの前に必ず体調の聞き取りをします。",
-      "source": "[一次情報URL] https://therev-lab.com/blog/muscle-soreness-should-i-train/"
-    },
-    {
-      "text": "予定回数だけでなく、フォーム・挙げるテンポ・呼吸を見て、その日の回数や重さを調整しています。",
-      "source": "[一次情報URL] https://therev-lab.com/blog/strength-training-rest-between-sets/"
-    },
-    {
-      "text": "疲れが残っている日も、その場で教えてください。",
+      "text": "次の筋トレの前に",
       "source": "[事実なし]"
     },
     {
-      "text": "次の筋トレの前に、一つだけやってみてください。",
+      "text": "一つだけやってみてください。",
       "source": "[事実なし]"
     },
     {
@@ -252,6 +284,14 @@
     {
       "text": "それだけで、休むか動くかを決めやすくなります🙂",
       "source": "[事実なし]"
+    },
+    {
+      "text": "そのメモは、セッションの前にも伝えてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:name.short}}では、その日の状態を見ながら、回数や重さを一緒に調整します。",
+      "source": "[facts.md] name.short"
     },
     {
       "text": "参考資料",
@@ -272,6 +312,10 @@
     {
       "text": "A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/30558493/)",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/30558493/"
+    },
+    {
+      "text": "Ogasawara R, et al. (2013). [Comparison of muscle hypertrophy following 6-month of continuous and periodic strength training](https://pubmed.ncbi.nlm.nih.gov/23053130/)",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/23053130/"
     },
     {
       "text": "厚生労働省. [身体活動・運動を安全に行うためのポイント](https://kennet.mhlw.go.jp/information/information/exercise/s-00-008.html)",
@@ -331,6 +375,8 @@
     }
   ],
   "claim_origin_notes": {
-    "revision": "2026-12-02 r2: 読者視点と出典視点の2名採点を受けて改稿。週2〜3日と休息日の注意は情報シート上の別の記述として書き分け、中止症状はs-00-008の一覧に合わせた。受診の勧めは店の注意。酸素ルームは公開記事の記載範囲。配置例（月・木、1日おき）は編集上の例。体調の聞き取りは公開記事muscle-soreness-should-i-trainの記載。今回の休息日についての店長の新しい発言ではない。"
+    "revision": "2026-12-02 r2: 読者視点と出典視点の2名採点を受けて改稿。週2〜3日と休息日の注意は情報シート上の別の記述として書き分け、中止症状はs-00-008の一覧に合わせた。受診の勧めは店の注意。酸素ルームは公開記事の記載範囲。配置例（月・木、1日おき）は編集上の例。体調の聞き取りは公開記事muscle-soreness-should-i-trainの記載。今回の休息日についての店長の新しい発言ではない。",
+    "brushup": "2026-12-02 r3: 24週研究(PMID 23053130、抄録を確認)を追加。「数日の休みを怖がりすぎなくてよさそう」は研究(3週間の休み)からの控えめな推論。初回体験の案内は正本の事実。「休み方もそのとき相談」は案内文で、店長の新しい発言ではない。",
+    "after_rescore": "2026-12-02 r4: 再採点(72/72)の指摘を反映。運動中の症状を出典の一覧どおりに、酸素ルームの利用条件と注意を公開記事の記載どおりに修正。「初めての方も」は「セッションの前に必ず」からの言い換え。"
   }
 }
