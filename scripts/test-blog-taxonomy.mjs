@@ -100,8 +100,13 @@ test('F-H. legacy migration stays correct while daily published articles may gro
 test('I-M,O. category pages are generated, exclusive and exhaustive', () => {
   const seen = new Map();
   for (const c of BLOG_CATEGORY_SLUGS) {
-    const html = read(`blog/category/${c}/index.html`);
-    const cards = [...html.matchAll(/data-article-slug="([^"]+)"/g)].map(m => m[1]);
+    // カテゴリページは12件ごとに /page/N/ へ分割される。全ページ分のカードを集める。
+    const pageRoot = path.join(ROOT, `blog/category/${c}/page`);
+    const pageFiles = fs.existsSync(pageRoot)
+      ? fs.readdirSync(pageRoot).filter(d => /^\d+$/.test(d)).map(d => `blog/category/${c}/page/${d}/index.html`)
+      : [];
+    const cards = [`blog/category/${c}/index.html`, ...pageFiles]
+      .flatMap(f => [...read(f).matchAll(/data-article-slug="([^"]+)"/g)].map(m => m[1]));
     const expected = published.filter(a => a.category === c).map(a => a.slug).sort();
     assert.deepEqual([...cards].sort(), expected, c);
     cards.forEach(s => seen.set(s, (seen.get(s) || 0) + 1));
