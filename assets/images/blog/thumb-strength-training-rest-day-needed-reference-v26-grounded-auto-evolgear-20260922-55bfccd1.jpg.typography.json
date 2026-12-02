@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "strength-training-rest-day-needed",
+  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-55bfccd1",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "休む日も、",
+        "筋トレのうち。"
+      ],
+      "text_preserved": true,
+      "font_size": 73,
+      "font_size_at_320": 19.466666666666665,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9930966224374196,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        102.97029702970298,
+        73
+      ],
+      "focus_line": 0,
+      "focus_text": "休む日も、",
+      "focus_scale": 1.4105520141055203,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9980043398180901,
+      "block_area_ratio": 0.13778928436136612,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.53125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8901960784313725,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.979150214640286,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 213,
+          "right": 582.5,
+          "bottom": 361,
+          "width": 518.5
+        },
+        {
+          "left": 64,
+          "top": 351.3125,
+          "right": 580.125,
+          "bottom": 456.3125,
+          "width": 516.125
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1.jpg",
+      "asset_sha256": "1197b871d5746579f5d3e0a1b2eb7e49fd5c8e27ea6d78f1fafb845d5985708e",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-preview-320.jpg",
+          "sha256": "cdaf385c67e27659649d02f79fd6d0004ef8b7fd1ac1549b998a5fd16ca1820a"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-preview-400.jpg",
+          "sha256": "b1dd0c8a33e5e874aee85e0d7da8aa59fd2460ab6ad213f9c2db40056ab72569"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "休む日も、",
+        "筋トレのうち。"
+      ],
+      "text_preserved": true,
+      "font_size": 73,
+      "font_size_at_320": 19.466666666666665,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9930966224374196,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        102.97029702970298,
+        73
+      ],
+      "focus_line": 0,
+      "focus_text": "休む日も、",
+      "focus_scale": 1.4105520141055203,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9980043398180901,
+      "block_area_ratio": 0.1476313761014637,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 314.53125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8901960784313725,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.979150214640286,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 190,
+          "right": 582.5,
+          "bottom": 338,
+          "width": 518.5
+        },
+        {
+          "left": 64,
+          "top": 328.3125,
+          "right": 580.125,
+          "bottom": 433.3125,
+          "width": 516.125
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1.jpg",
+      "asset_sha256": "5a805751dd54429bbaaf4a376e512906fb477fea9058a7f7ad73ee00c8ed1396",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-preview-320.jpg",
+          "sha256": "abc35e29a9feecf2fa040f19696962763002d22860cbaf8962d0db7995792ae1"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-preview-400.jpg",
+          "sha256": "da8509131b5d4a45fd354b56dc0c2fcd4b14a473fbf191cbff63178c1f2cb89b"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "休む日も、",
+        "筋トレのうち。"
+      ],
+      "text_preserved": true,
+      "font_size": 62,
+      "font_size_at_320": 16.533333333333335,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9970125256548474,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        87.12871287128714,
+        62
+      ],
+      "focus_line": 0,
+      "focus_text": "休む日も、",
+      "focus_scale": 1.4053018205046313,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9977995679359195,
+      "block_area_ratio": 0.0760238965942565,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 431.5078125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 324,
+          "right": 498.65625,
+          "bottom": 449,
+          "width": 438.65625
+        },
+        {
+          "left": 60,
+          "top": 445.578125,
+          "right": 498.34375,
+          "bottom": 534.578125,
+          "width": 438.34375
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1.jpg",
+      "asset_sha256": "dc7b973ca750d64c477ef2658a6faccc7c886fb86057ffa5f32ec2ac68766e43",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-preview-320.jpg",
+          "sha256": "6b0b53b9934337f2be5c0bc8a2e66904f7ab45dc6a59ceb7a16c2cca69a96245"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-preview-400.jpg",
+          "sha256": "85f19690835a065bf118afaa1eb71e2c6f8ab84ed21db32ae1c73f1419ccd995"
+        }
+      }
+    }
+  }
+}
