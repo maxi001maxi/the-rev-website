@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-02T04:36:40.307Z",
+  "updating": null,
+  "mode": "warn",
+  "run": "manual",
+  "completed": true,
+  "canon_source": "private",
+  "unresolved_placeholders": [],
+  "pass": true,
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "errors": [],
+  "warnings": [
+    "地域語＋悩み／サービス語の型ではありません。全国向けの一般テーマは、集客上の理由を選定理由に記録する。"
+  ],
+  "facts_used": [
+    "name.short",
+    "session.posture_check"
+  ]
+}

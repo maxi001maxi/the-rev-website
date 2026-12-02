@@ -1,0 +1,17 @@
+{
+  "target_date": "2026-12-02",
+  "mode": "OWNER_REQUESTED_MANUAL_WORK",
+  "run": "manual",
+  "policy": "COLUMN_PDCA_PROTOCOL_V1 §3/§5.6/§9: 店長が3案から選択（案1）。最終公開は店長。",
+  "selection": "店長が3案から「案1 筋トレの休息日は必要？」を選択（2026-12-02）。",
+  "selection_reason": "Search Console 2026-11-04〜11-30 で、筋トレ 休息日／休息日 いらない／休む日／休む サイン／しない日 の8語・約11回表示、順位11〜98位。答える既存記事が無い。直近12本はトレーニング系と酸素・DENBA系が中心で、休息日の問いは未回答。",
+  "general_theme_reason": "全国向けの一般テーマ。集客上の理由: 実際の検索語（上記）が出ているのに、答える記事が無い。地域語×悩みの型は既存記事（新大宮・奈良・土日・体験）で回答済みのため、今回は重複させない。",
+  "rejected_options": [
+    "食後すぐの筋トレ: 既存 workout-after-meal-timing の書き直しが妥当（新規ではない）。",
+    "パーソナルジムは週何回: 既存 personal-training-frequency の書き直しが妥当（新規ではない）。"
+  ],
+  "psychology_hypothesis": "誰が: 週に何日筋トレするか迷っている人。どんな場面で: 今日は筋トレの日ではないのに、休むと筋肉が落ちる気がする。何が気になって動けないか: 休むことが怠けに思える。※推測した心理（仮説）。お客様の声ではない。",
+  "metrics_source": "OpenSEO get_search_console_performance 2026-11-04〜2026-11-30（取得）",
+  "overlap_check": "content/blog 46本とタイトル・スラッグ・説明を --history で照合。llmo_no_duplicate_theme=true。近い記事: muscle-soreness-should-i-train（筋肉痛）, after-work-tired-strength-training（疲れた日）。答えは別の問い。",
+  "human_publish_required": true
+}
