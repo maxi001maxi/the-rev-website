@@ -1,16 +1,14 @@
 {
   "slug": "strength-training-rest-day-needed",
   "status": "READY_CANDIDATE",
-  "attempts_total": 3,
+  "attempts_total": 1,
   "max_attempts": 3,
   "job_path": "editorial/hybrid-image-jobs/strength-training-rest-day-needed.json",
-  "generated_scene_path": "assets/images/editorial-generated/strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-scene.png",
-  "thumbnail": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1.jpg",
-  "og_image": "assets/images/blog/og/og-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1.jpg",
-  "gbp_image": "assets/images/gbp/gbp-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1.jpg",
-  "qa_report_path": "editorial/image-qa/strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1.json",
-  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-55bfccd1",
-  "updated_at": "2026-12-02T07:29:10.540Z",
-  "xserver_verified": true,
-  "xserver_verified_at": "2026-12-02T07:29:26Z"
+  "generated_scene_path": "assets/images/editorial-generated/strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2-scene.png",
+  "thumbnail": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.jpg",
+  "og_image": "assets/images/blog/og/og-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.jpg",
+  "gbp_image": "assets/images/gbp/gbp-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.jpg",
+  "qa_report_path": "editorial/image-qa/strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.json",
+  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2",
+  "updated_at": "2026-12-02T08:31:24.632Z"
 }
