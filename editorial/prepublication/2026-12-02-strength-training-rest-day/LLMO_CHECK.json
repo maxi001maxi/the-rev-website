@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T04:36:40.307Z",
+  "checked_at": "2026-12-02T08:47:40.535Z",
   "updating": null,
   "mode": "warn",
   "run": "manual",
@@ -20,7 +20,12 @@
     "地域語＋悩み／サービス語の型ではありません。全国向けの一般テーマは、集客上の理由を選定理由に記録する。"
   ],
   "facts_used": [
+    "denba.name",
     "name.short",
-    "session.posture_check"
+    "oxygen.name",
+    "oxygen.pressure",
+    "trial.price",
+    "trial.recovery_minutes",
+    "trial.slot_minutes"
   ]
 }
