@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T08:47:40.535Z",
+  "checked_at": "2026-12-02T08:53:04.958Z",
   "updating": null,
   "mode": "warn",
   "run": "manual",
@@ -26,6 +26,7 @@
     "oxygen.pressure",
     "trial.price",
     "trial.recovery_minutes",
-    "trial.slot_minutes"
+    "trial.slot_minutes",
+    "trial.training_minutes"
   ]
 }
