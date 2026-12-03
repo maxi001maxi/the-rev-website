@@ -1,0 +1,1659 @@
+{
+  "pass": true,
+  "thumbnail_typography_visual": {
+    "thumbnail": {
+      "pass": true,
+      "immediately_readable": true,
+      "title_is_primary": true,
+      "whitespace_has_purpose": true,
+      "natural_line_breaks": true,
+      "fade_contains_text": true,
+      "contrast_sufficient": true,
+      "text_not_buried": true,
+      "article_recognizable": true
+    },
+    "og": {
+      "pass": true,
+      "immediately_readable": true,
+      "title_is_primary": true,
+      "whitespace_has_purpose": true,
+      "natural_line_breaks": true,
+      "fade_contains_text": true,
+      "contrast_sufficient": true,
+      "text_not_buried": true,
+      "article_recognizable": true
+    },
+    "gbp": {
+      "pass": true,
+      "immediately_readable": true,
+      "title_is_primary": true,
+      "whitespace_has_purpose": true,
+      "natural_line_breaks": true,
+      "fade_contains_text": true,
+      "contrast_sufficient": true,
+      "text_not_buried": true,
+      "article_recognizable": true
+    }
+  },
+  "visual_art_direction": {
+    "pass": true,
+    "variants": {
+      "thumbnail": {
+        "pass": true,
+        "not_size_only": true,
+        "photo_text_hierarchy_natural": true,
+        "whitespace_meaningful": true,
+        "no_white_board": true,
+        "keyword_hierarchy_present": true,
+        "format_layout_independent": true,
+        "not_generic_template": true,
+        "premium_rev_preserved": true,
+        "inviting_at_list_size": true,
+        "thumbnail_functional": true,
+        "golden_grammar_matches": true,
+        "composition_balanced": true,
+        "fade_integrated": true
+      },
+      "og": {
+        "pass": true,
+        "not_size_only": true,
+        "photo_text_hierarchy_natural": true,
+        "whitespace_meaningful": true,
+        "no_white_board": true,
+        "keyword_hierarchy_present": true,
+        "format_layout_independent": true,
+        "not_generic_template": true,
+        "premium_rev_preserved": true,
+        "inviting_at_list_size": true,
+        "thumbnail_functional": true,
+        "golden_grammar_matches": true,
+        "composition_balanced": true,
+        "fade_integrated": true
+      },
+      "gbp": {
+        "pass": true,
+        "not_size_only": true,
+        "photo_text_hierarchy_natural": true,
+        "whitespace_meaningful": true,
+        "no_white_board": true,
+        "keyword_hierarchy_present": true,
+        "format_layout_independent": true,
+        "not_generic_template": true,
+        "premium_rev_preserved": true,
+        "inviting_at_list_size": true,
+        "thumbnail_functional": true,
+        "golden_grammar_matches": true,
+        "composition_balanced": true,
+        "fade_integrated": true
+      }
+    },
+    "comments": "3形式とも実寸プレビューで見出しを即読でき、暖色の「回数券で、」と墨色の「ミット打ち。」に明確な階層がある。改行は意味単位として自然で、黄金参考の大きな焦点語、静かな補助行、柔らかな紙面遷移を踏襲している。左側の余白は見出しを支える役割があり、白板状の直線的パネルには見えない。GBPも人物の顔や構えを侵食せず、左中央に独立したコンパクトな構成となっている。"
+  },
+  "series_consistency": 9,
+  "editorial_quality": 8,
+  "typography_harmony": 9,
+  "negative_space": 8,
+  "photo_treatment": 8,
+  "article_visual_relevance": 8,
+  "main_claim_visualization": 7,
+  "human_subject_prominence": 8,
+  "human_visual_attention_share": 64,
+  "face_expression_readable": true,
+  "background_secondary_pass": true,
+  "background_soft_blur_pass": true,
+  "the_rev_anchor_visible": true,
+  "customer_presentation_matches_plan": true,
+  "article_theme_inferable_without_title": true,
+  "scene_action_has_article_specific_meaning": true,
+  "generic_passive_pose_without_article_reason": false,
+  "rev_environment_consistency": 9,
+  "brand_space_authenticity": 8,
+  "human_environment_integration": 9,
+  "perspective_scale_consistency": 9,
+  "ground_contact_shadow_consistency": 8,
+  "lighting_consistency": 9,
+  "anatomy_pose_realism": 9,
+  "no_cutout_or_sticker_look": true,
+  "location_semantics_pass": true,
+  "location_behavior_plausible": true,
+  "service_misrepresentation_absent": true,
+  "unsupported_equipment_absent": true,
+  "scene_plausible_at_the_rev": true,
+  "exercise_pose_plausible": true,
+  "manual_visual_rejection": false,
+  "trainer_present": false,
+  "unknown_trainer_present": false,
+  "non_customer_people_present": false,
+  "customer_only_or_no_people": true,
+  "generated_customer_present": true,
+  "generated_customer_count": 1,
+  "facility_only_thumbnail": false,
+  "real_the_rev_background_confirmed": true,
+  "expected_copy_present": true,
+  "copy_legible": true,
+  "headline_line_break_quality": true,
+  "headline_balance_score": 9,
+  "too_promotional": false,
+  "gbp_aspect_ratio_pass": true,
+  "gbp_safe_area_pass": true,
+  "gbp_copy_legible": true,
+  "comments": "生成場面はソースの白い梁、窓、木床とグレー床の境界を保ち、別施設には見えない。女性客1名のみが自然なボクシングスタンスを取り、顔・手袋・腕の形状、光、遠近感も整合している。ミット打ちそのものの接触場面ではないため回数券選択の具体性は文字に依存するが、承認済みの「始める前の安全な第一歩」としては十分に記事固有の意味がある。",
+  "scene_grounding_version": "the-rev-source-scene-v1",
+  "scene_grounding": {
+    "version": "the-rev-source-scene-v1",
+    "pass": true,
+    "errors": [],
+    "inventory": {
+      "version": "the-rev-source-scene-v1",
+      "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+      "primary_location": "boxing_area",
+      "subject_zone": "boxing_area",
+      "visible_equipment": [
+        {
+          "object": "boxing_gloves",
+          "zone": "boxing_area"
+        },
+        {
+          "object": "boxing_mitt",
+          "zone": "boxing_area"
+        }
+      ],
+      "allowed_generated_actions": [
+        "prepare",
+        "boxing_stance",
+        "rest"
+      ],
+      "forbidden_generated_objects": [
+        "medical_device",
+        "unverified_training_equipment"
+      ],
+      "suitable_article_intents": [
+        "boxing_start"
+      ],
+      "verification": {
+        "method": "source image visual inspection + canonical scoped registry",
+        "verified_at": "2026-10-07",
+        "note": "Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry."
+      }
+    },
+    "plan": {
+      "version": "the-rev-source-scene-v1",
+      "source_id": "the-rev-boxing-20260924",
+      "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+      "scene_type": "before_start",
+      "location_type": "boxing_area",
+      "human_action": "boxing_stance",
+      "composition_type": "medium_three_quarter_portrait",
+      "visual_role": "safe_first_step",
+      "article_intent": "boxing_start",
+      "required_equipment": [],
+      "subject_zone": "boxing_area",
+      "article_specific_directive": "",
+      "similarity": {
+        "pass": true,
+        "window": 12,
+        "compared": 12,
+        "unknown_count": 0,
+        "penalty": 0.3333333333333333,
+        "matches": [
+          {
+            "slug": "strength-training-rest-day-needed",
+            "score": 0.3333333333333333,
+            "equal": [
+              "scene_type",
+              "composition_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "nara-weekend-personal-gym-hours-before-booking",
+            "score": 0.16666666666666666,
+            "equal": [
+              "visual_role"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "oxygen-room-denba-combined-rest",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "strength-training-slow-repetition-tempo",
+            "score": 0.16666666666666666,
+            "equal": [
+              "composition_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "strength-training-rest-between-sets",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "post-workout-recovery-methods-evidence",
+            "score": 0.16666666666666666,
+            "equal": [
+              "composition_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "boxing-vs-strength-training-for-diet",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "muscle-soreness-should-i-train",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "workout-after-meal-timing",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "oxygen-capsule-vs-room",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "personal-gym-posture-check",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "24-hour-gym-workout-menu-consultation",
+            "score": 0.16666666666666666,
+            "equal": [
+              "composition_type"
+            ],
+            "hard_exclusion": false
+          }
+        ]
+      }
+    },
+    "sourceRecognition": {
+      "complete": true,
+      "equipment": [
+        {
+          "object": "boxing_gloves",
+          "zone": "boxing_area"
+        },
+        {
+          "object": "boxing_mitt",
+          "zone": "boxing_area"
+        }
+      ]
+    },
+    "observation": {
+      "complete": true,
+      "equipment": [
+        {
+          "object": "boxing_gloves",
+          "zone": "boxing_area"
+        }
+      ],
+      "location_type": "boxing_area",
+      "subject_zone": "boxing_area",
+      "human_action": "boxing_stance",
+      "equipment_relocated": false,
+      "room_geometry_preserved": true,
+      "article_scene_match": true,
+      "scene_fingerprint": {
+        "scene_type": "before_start",
+        "location_type": "boxing_area",
+        "human_action": "boxing_stance",
+        "composition_type": "medium_three_quarter_portrait",
+        "visual_role": "safe_first_step",
+        "article_intent": "boxing_start"
+      }
+    },
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.16666666666666666,
+      "matches": [
+        {
+          "slug": "strength-training-rest-day-needed",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-weekend-personal-gym-hours-before-booking",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "oxygen-room-denba-combined-rest",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-slow-repetition-tempo",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-rest-between-sets",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "post-workout-recovery-methods-evidence",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "boxing-vs-strength-training-for-diet",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "muscle-soreness-should-i-train",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "workout-after-meal-timing",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "oxygen-capsule-vs-room",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-gym-posture-check",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "24-hour-gym-workout-menu-consultation",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    },
+    "recent": [
+      {
+        "slug": "strength-training-rest-day-needed",
+        "checkedAt": "2026-12-02T08:31:24.428Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2",
+        "imageHeadlineShort": "休む日も、\n筋トレのうち。",
+        "customerPresentation": "male",
+        "articleTitle": "筋トレの休息日は必要？週に何日休むか、迷ったときの決め方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.jpg",
+        "scene_fingerprint": {
+          "scene_type": "recovery_transition",
+          "location_type": "training_area",
+          "human_action": "rest",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "recovery_time",
+          "article_intent": "training_start"
+        }
+      },
+      {
+        "slug": "nara-weekend-personal-gym-hours-before-booking",
+        "checkedAt": "2026-12-01T02:04:09.390Z",
+        "driveFileId": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
+        "originVideoFileId": "",
+        "contentReference": "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-window-202611-389bb558",
+        "imageHeadlineShort": "土日に通える、\nジムを探す人へ。",
+        "customerPresentation": "female",
+        "articleTitle": "平日は通えない人へ。奈良で土日に通うパーソナルジム、選ぶ前に見る4つ",
+        "sceneFingerprint": {
+          "scene_type": "equipment_orientation",
+          "location_type": "training_area",
+          "human_action": "observing_real_equipment",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "safe_first_step",
+          "article_intent": "facility_selection"
+        },
+        "thumbnail": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558.jpg",
+        "scene_fingerprint": {
+          "scene_type": "personal_choice",
+          "location_type": "training_area",
+          "human_action": "observe_facility",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "facility_inspection",
+          "article_intent": "facility_selection"
+        }
+      },
+      {
+        "slug": "oxygen-room-denba-combined-rest",
+        "checkedAt": "2026-11-28T08:27:36.174Z",
+        "driveFileId": "1KrgQnCXaFQ-uTOcPp3lpTjxSVTNVMs6c",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-oxyroom.jpg",
+        "assetVersion": "reference-v26-oxydenba-20261128-work-r1",
+        "imageHeadlineShort": "二つのケアを、\n一度に。",
+        "customerPresentation": "male",
+        "articleTitle": "酸素ルームとDENBA。ふたつを一緒に使う休み方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "recovery_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "first_visit_reassurance",
+          "article_intent": "recovery"
+        },
+        "thumbnail": "assets/images/blog/thumb-oxygen-room-denba-combined-rest-reference-v26-oxydenba-20261128-work-r1.jpg",
+        "scene_fingerprint": {
+          "scene_type": "recovery_transition",
+          "location_type": "recovery_area",
+          "human_action": "observe_facility",
+          "composition_type": "wide_full_body",
+          "visual_role": "recovery_time",
+          "article_intent": "recovery"
+        }
+      },
+      {
+        "slug": "strength-training-slow-repetition-tempo",
+        "checkedAt": "2026-11-28T01:10:21.241Z",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg",
+        "assetVersion": "reference-v26-tempo-20261128-work-r4",
+        "imageHeadlineShort": "下ろすときも、\n丁寧に。",
+        "customerPresentation": "female",
+        "articleTitle": "筋トレはゆっくり動かすほど効く？「下ろす動作」で見直したいこと",
+        "sceneFingerprint": {
+          "scene_type": "exercise",
+          "location_type": "training_area",
+          "human_action": "strength_exercise",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "training_execution",
+          "article_intent": "training_execution"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-slow-repetition-tempo-reference-v26-tempo-20261128-work-r4.jpg",
+        "scene_fingerprint": {
+          "scene_type": "exercise",
+          "location_type": "training_area",
+          "human_action": "strength_exercise",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "training_execution",
+          "article_intent": "training_start"
+        }
+      },
+      {
+        "slug": "strength-training-rest-between-sets",
+        "checkedAt": "2026-11-26T07:07:01.712Z",
+        "driveFileId": "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/editorial-sources/floor-rack-low-IMG1310-20261119.jpg",
+        "assetVersion": "reference-v26-rest-sets-20261126-work-r1",
+        "imageHeadlineShort": "セット間、\n何分休む？",
+        "customerPresentation": "male",
+        "articleTitle": "筋トレのセット間は何分休む？次のセットの質で決める休憩時間",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "visual_role": "checking_readiness",
+          "human_action": "rest",
+          "location_type": "training_area",
+          "article_intent": "training_execution",
+          "composition_type": "close_action_portrait"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-rest-between-sets-reference-v26-rest-sets-20261126-work-r1.jpg",
+        "scene_fingerprint": {
+          "scene_type": "recovery_transition",
+          "location_type": "training_area",
+          "human_action": "rest",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "recovery_time",
+          "article_intent": "training_start"
+        }
+      },
+      {
+        "slug": "post-workout-recovery-methods-evidence",
+        "checkedAt": "2026-11-24T08:32:37.789Z",
+        "driveFileId": "1rhKsDmdGHlvyj9HqsD2vXrgBumJnKQg8",
+        "originVideoFileId": "",
+        "contentReference": "drive://1rhKsDmdGHlvyj9HqsD2vXrgBumJnKQg8/AI_SOURCE_photo-solution-oxyroom_20260924.jpg",
+        "assetVersion": "reference-v26-grounded-auto-oxy-solution-20260924-6fd59b2c",
+        "imageHeadlineShort": "筋トレ後の回復\n効くのはどれ？",
+        "customerPresentation": "female",
+        "articleTitle": "筋トレ後の回復方法、効果が確かめられているのはどれ？研究から整理",
+        "sceneFingerprint": {
+          "scene_type": "recovery_transition",
+          "location_type": "recovery_area",
+          "human_action": "rest",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "recovery_time",
+          "article_intent": "recovery"
+        },
+        "thumbnail": "assets/images/blog/thumb-post-workout-recovery-methods-evidence-reference-v26-grounded-auto-oxy-solution-20260924-6fd59b2c.jpg",
+        "scene_fingerprint": {
+          "scene_type": "recovery_transition",
+          "location_type": "recovery_area",
+          "human_action": "rest",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "recovery_time",
+          "article_intent": "recovery"
+        }
+      },
+      {
+        "slug": "boxing-vs-strength-training-for-diet",
+        "checkedAt": "2026-11-19T04:54:15.561Z",
+        "driveFileId": "1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh",
+        "originVideoFileId": "",
+        "contentReference": "drive://1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh/IMG_1302.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-reception-denba-20261119-9bc9b708",
+        "imageHeadlineShort": "入口は、\n続くほうから。",
+        "customerPresentation": "male",
+        "articleTitle": "ボクシングと筋トレ、ダイエットにはどっち？目的と続けやすさで選ぶ",
+        "sceneFingerprint": {
+          "scene_type": "personal_choice",
+          "location_type": "reception",
+          "human_action": "compare_notes",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "deciding_own_start",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-boxing-vs-strength-training-for-diet-reference-v26-grounded-auto-reception-denba-20261119-9bc9b708.jpg",
+        "scene_fingerprint": {
+          "scene_type": "personal_choice",
+          "location_type": "reception",
+          "human_action": "compare_notes",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "deciding_own_start",
+          "article_intent": "training_start"
+        }
+      },
+      {
+        "slug": "muscle-soreness-should-i-train",
+        "checkedAt": "2026-11-17T09:58:24.928Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-5a8f5924",
+        "imageHeadlineShort": "筋肉痛の日は、\nまず痛みを確かめる。",
+        "customerPresentation": "female",
+        "articleTitle": "筋肉痛があるとき、筋トレは休むべき？部位を変える目安",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "rest",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-muscle-soreness-should-i-train-reference-v26-grounded-auto-evolgear-20260922-5a8f5924.jpg",
+        "scene_fingerprint": {
+          "scene_type": "recovery_transition",
+          "location_type": "training_area",
+          "human_action": "rest",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        }
+      },
+      {
+        "slug": "workout-after-meal-timing",
+        "checkedAt": "2026-11-17T07:45:44.798688Z",
+        "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-lobby.jpg",
+        "assetVersion": "reference-v26-banana-20261117-r3",
+        "imageHeadlineShort": "食後の筋トレは\n何時間後？",
+        "customerPresentation": "male",
+        "articleTitle": "食後すぐに筋トレしていい？食事の量と運動までの時間の考え方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "reception",
+          "human_action": "prepare",
+          "composition_type": "close_action_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-workout-after-meal-timing-reference-v26-banana-20261117-r3.jpg",
+        "scene_fingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "close_action_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        }
+      },
+      {
+        "slug": "oxygen-capsule-vs-room",
+        "checkedAt": "2026-11-15T01:48:31.310Z",
+        "driveFileId": "1KrgQnCXaFQ-uTOcPp3lpTjxSVTNVMs6c",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-oxyroom.jpg",
+        "assetVersion": "reference-v26-grounded-oxycompare-20261115-work-r1",
+        "imageHeadlineShort": "広さで変わる、\n過ごし方。",
+        "customerPresentation": "female",
+        "articleTitle": "酸素カプセルと酸素ルームは何が違う？初めて選ぶときの確認ポイント",
+        "sceneFingerprint": {
+          "scene_type": "equipment_orientation",
+          "location_type": "recovery_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "facility_inspection",
+          "article_intent": "recovery"
+        },
+        "thumbnail": "assets/images/blog/thumb-oxygen-capsule-vs-room-reference-v26-grounded-oxycompare-20261115-work-r1.jpg",
+        "scene_fingerprint": {
+          "scene_type": "arrival",
+          "location_type": "recovery_area",
+          "human_action": "observe_facility",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "facility_inspection",
+          "article_intent": "recovery"
+        }
+      },
+      {
+        "slug": "personal-gym-posture-check",
+        "checkedAt": "2026-11-13T14:48:10.243Z",
+        "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+        "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+        "contentReference": "drive://1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI/AI_FRAME_IMG_4387_75.jpg",
+        "assetVersion": "reference-v26-grounded-posture-20261114-work-r1",
+        "imageHeadlineShort": "姿勢から、\n鍛え方を考える。",
+        "customerPresentation": "male",
+        "articleTitle": "パーソナルジムの姿勢チェックは何を見る？自分の姿勢を知って筋トレを始める",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-personal-gym-posture-check-reference-v26-grounded-posture-20261114-work-r1.jpg",
+        "scene_fingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        }
+      },
+      {
+        "slug": "24-hour-gym-workout-menu-consultation",
+        "checkedAt": "2026-11-07T03:31:42.504Z",
+        "driveFileId": "1JvOA5-mmAV8atXtB_8p0hqwSKZOZeDYM",
+        "originVideoFileId": "",
+        "contentReference": "drive://1JvOA5-mmAV8atXtB_8p0hqwSKZOZeDYM/AI_SOURCE_photo-lobby-sp_20260927.jpg",
+        "assetVersion": "reference-v26-grounded-mygym-20261107-work-r1",
+        "imageHeadlineShort": "今のジムで、\n迷わず進める。",
+        "customerPresentation": "female",
+        "articleTitle": "24時間ジムで何をすればいいか分からない人へ｜メニューをプロに相談する方法",
+        "sceneFingerprint": {
+          "scene_type": "personal_choice",
+          "location_type": "reception",
+          "human_action": "review_paper",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "deciding_own_start",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-24-hour-gym-workout-menu-consultation-reference-v26-grounded-mygym-20261107-work-r1.jpg",
+        "scene_fingerprint": {
+          "scene_type": "personal_choice",
+          "location_type": "reception",
+          "human_action": "review_paper",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "deciding_own_start",
+          "article_intent": "training_start"
+        }
+      }
+    ],
+    "asset_version": "reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2",
+    "asset_hashes": {
+      "source": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+      "scene": "2144b10aa269cf392d5d3dc1bad391728f6bd8d128b03bc54e3789c98aa65c07",
+      "thumbnail": "b469751578c567dfc4a92ad848bdc2897eb5e623fba66d97372af4dcd701c3d5",
+      "og": "529d26ad8ca42270371b44380e442acfff0d7021d1aa8a805f103533ffa8da27",
+      "gbp": "bb4123d0ffe7a24cb6f2e0c0956dcc8624c2a6ab8df217fd369ce3dfa54eb2ba"
+    },
+    "observation_method": "independent multimodal inventory observation + deterministic canonical comparison"
+  },
+  "scene_fingerprint": {
+    "scene_type": "before_start",
+    "location_type": "boxing_area",
+    "human_action": "boxing_stance",
+    "composition_type": "medium_three_quarter_portrait",
+    "visual_role": "safe_first_step",
+    "article_intent": "boxing_start"
+  },
+  "scene_location_consistency": true,
+  "equipment_source_grounding": true,
+  "spatial_plausibility": true,
+  "action_location_consistency": true,
+  "article_scene_match": true,
+  "recent_semantic_similarity": {
+    "pass": true,
+    "window": 12,
+    "compared": 12,
+    "unknown_count": 0,
+    "penalty": 0.16666666666666666,
+    "matches": [
+      {
+        "slug": "strength-training-rest-day-needed",
+        "score": 0.16666666666666666,
+        "equal": [
+          "composition_type"
+        ],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "nara-weekend-personal-gym-hours-before-booking",
+        "score": 0,
+        "equal": [],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "oxygen-room-denba-combined-rest",
+        "score": 0,
+        "equal": [],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "strength-training-slow-repetition-tempo",
+        "score": 0.16666666666666666,
+        "equal": [
+          "composition_type"
+        ],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "strength-training-rest-between-sets",
+        "score": 0,
+        "equal": [],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "post-workout-recovery-methods-evidence",
+        "score": 0,
+        "equal": [],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "boxing-vs-strength-training-for-diet",
+        "score": 0,
+        "equal": [],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "muscle-soreness-should-i-train",
+        "score": 0,
+        "equal": [],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "workout-after-meal-timing",
+        "score": 0.16666666666666666,
+        "equal": [
+          "scene_type"
+        ],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "oxygen-capsule-vs-room",
+        "score": 0.16666666666666666,
+        "equal": [
+          "composition_type"
+        ],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "personal-gym-posture-check",
+        "score": 0.16666666666666666,
+        "equal": [
+          "scene_type"
+        ],
+        "hard_exclusion": false
+      },
+      {
+        "slug": "24-hour-gym-workout-menu-consultation",
+        "score": 0.16666666666666666,
+        "equal": [
+          "composition_type"
+        ],
+        "hard_exclusion": false
+      }
+    ]
+  },
+  "thumbnail_typography_revision": "thumbnail-golden-typography-v1",
+  "thumbnail_typography_acceptance": {
+    "pass": true,
+    "deterministic": {
+      "revision": "thumbnail-golden-typography-v1",
+      "slug": "nara-boxing-ticket-irregular-schedule",
+      "asset_version": "reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2",
+      "pass": true,
+      "variants": {
+        "thumbnail": {
+          "pass": true,
+          "lines": [
+            "回数券で、",
+            "ミット打ち。"
+          ],
+          "text_preserved": true,
+          "font_size": 78,
+          "font_size_at_320": 20.8,
+          "line_count": 2,
+          "line_height": 1.12,
+          "line_balance": 0.9129383596218454,
+          "layout_rule": "golden-wide-v1",
+          "line_font_sizes": [
+            102.97029702970298,
+            78
+          ],
+          "focus_line": 0,
+          "focus_text": "回数券で、",
+          "focus_scale": 1.3201320132013201,
+          "hierarchy_kind": "lines",
+          "hierarchy_pass": true,
+          "label_subordinate": true,
+          "label_removed": true,
+          "bottom_mark_removed": true,
+          "width_occupancy": 0.9940439798045685,
+          "block_area_ratio": 0.14082213012973685,
+          "safe_area_pass": true,
+          "fade_contains_text": true,
+          "layout_balance_revision": "centered-organic-v1",
+          "headline_center_y": 337.3359375,
+          "paper_profile": "local-curved-veil",
+          "veil_profile": "canonical-bezier-v1",
+          "paper_opacity_floor": 0.9176470588235294,
+          "fade_start": 603,
+          "fade_end": 740,
+          "fade_vertical_tail": 125,
+          "contrast_floor": 5.308677408263676,
+          "line_rects": [
+            {
+              "left": 64,
+              "top": 210,
+              "right": 580.6875,
+              "bottom": 358,
+              "width": 516.6875
+            },
+            {
+              "left": 64,
+              "top": 347.3125,
+              "right": 535.125,
+              "bottom": 459.3125,
+              "width": 471.125
+            }
+          ],
+          "asset_path": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
+          "asset_sha256": "b469751578c567dfc4a92ad848bdc2897eb5e623fba66d97372af4dcd701c3d5",
+          "previews": {
+            "320": {
+              "path": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2-preview-320.jpg",
+              "sha256": "df03306c342552d10f5a3cf3f6b071860b52ad659ad87d5f8c26d5aaaafabdd5"
+            },
+            "400": {
+              "path": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2-preview-400.jpg",
+              "sha256": "5aaaa70af7cf704765579008b187f67771d3bc30ff37916ae7456cb430d8ba81"
+            }
+          }
+        },
+        "og": {
+          "pass": true,
+          "lines": [
+            "回数券で、",
+            "ミット打ち。"
+          ],
+          "text_preserved": true,
+          "font_size": 78,
+          "font_size_at_320": 20.8,
+          "line_count": 2,
+          "line_height": 1.12,
+          "line_balance": 0.9129383596218454,
+          "layout_rule": "golden-wide-v1",
+          "line_font_sizes": [
+            102.97029702970298,
+            78
+          ],
+          "focus_line": 0,
+          "focus_text": "回数券で、",
+          "focus_scale": 1.3201320132013201,
+          "hierarchy_kind": "lines",
+          "hierarchy_pass": true,
+          "label_subordinate": true,
+          "label_removed": true,
+          "bottom_mark_removed": true,
+          "width_occupancy": 0.9940439798045685,
+          "block_area_ratio": 0.15088085371043233,
+          "safe_area_pass": true,
+          "fade_contains_text": true,
+          "layout_balance_revision": "centered-organic-v1",
+          "headline_center_y": 315.3359375,
+          "paper_profile": "local-curved-veil",
+          "veil_profile": "canonical-bezier-v1",
+          "paper_opacity_floor": 0.9176470588235294,
+          "fade_start": 603,
+          "fade_end": 740,
+          "fade_vertical_tail": 125,
+          "contrast_floor": 5.308677408263676,
+          "line_rects": [
+            {
+              "left": 64,
+              "top": 188,
+              "right": 580.6875,
+              "bottom": 336,
+              "width": 516.6875
+            },
+            {
+              "left": 64,
+              "top": 325.3125,
+              "right": 535.125,
+              "bottom": 437.3125,
+              "width": 471.125
+            }
+          ],
+          "asset_path": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
+          "asset_sha256": "529d26ad8ca42270371b44380e442acfff0d7021d1aa8a805f103533ffa8da27",
+          "previews": {
+            "320": {
+              "path": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2-preview-320.jpg",
+              "sha256": "05a9ba802f35ff42d51e823387b5b6feb95ccc4c559451eb8f8fe422051be12b"
+            },
+            "400": {
+              "path": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2-preview-400.jpg",
+              "sha256": "81a5fc4ff5700addcf80f493db91de302dd87a847398e3551f69ea136631b1df"
+            }
+          }
+        },
+        "gbp": {
+          "pass": true,
+          "lines": [
+            "回数券で、",
+            "ミット打ち。"
+          ],
+          "text_preserved": true,
+          "font_size": 67,
+          "font_size_at_320": 17.866666666666667,
+          "line_count": 2,
+          "line_height": 1.12,
+          "line_balance": 0.9269592232405197,
+          "layout_rule": "golden-gbp-v1",
+          "line_font_sizes": [
+            87.12871287128714,
+            67
+          ],
+          "focus_line": 0,
+          "focus_text": "回数券で、",
+          "focus_scale": 1.3004285503177184,
+          "hierarchy_kind": "lines",
+          "hierarchy_pass": true,
+          "label_subordinate": true,
+          "label_removed": true,
+          "bottom_mark_removed": true,
+          "width_occupancy": 0.9938395653835402,
+          "block_area_ratio": 0.07798707381210179,
+          "safe_area_pass": true,
+          "fade_contains_text": true,
+          "layout_balance_revision": "centered-organic-v1",
+          "headline_center_y": 432.3046875,
+          "paper_profile": "local-curved-veil",
+          "veil_profile": "canonical-bezier-v1",
+          "paper_opacity_floor": 0.9215686274509803,
+          "fade_start": 520,
+          "fade_end": 639,
+          "fade_vertical_tail": 125,
+          "contrast_floor": 5.356830663826178,
+          "line_rects": [
+            {
+              "left": 60,
+              "top": 322,
+              "right": 497.15625,
+              "bottom": 447,
+              "width": 437.15625
+            },
+            {
+              "left": 60,
+              "top": 442.578125,
+              "right": 464.6875,
+              "bottom": 538.578125,
+              "width": 404.6875
+            }
+          ],
+          "asset_path": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
+          "asset_sha256": "bb4123d0ffe7a24cb6f2e0c0956dcc8624c2a6ab8df217fd369ce3dfa54eb2ba",
+          "previews": {
+            "320": {
+              "path": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2-preview-320.jpg",
+              "sha256": "0497bde6c08a21c50e37a04fcc74149a40a44907636fe2c0444d269c1e1bf0fb"
+            },
+            "400": {
+              "path": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2-preview-400.jpg",
+              "sha256": "7fc5d7e093b514cc602e90df49df406b9c66d40ff468c5c4cf48a499d62cce98"
+            }
+          }
+        }
+      }
+    },
+    "visual": {
+      "thumbnail": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      },
+      "og": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      },
+      "gbp": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      }
+    },
+    "art_direction": {
+      "pass": true,
+      "variants": {
+        "thumbnail": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        },
+        "og": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        },
+        "gbp": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        }
+      },
+      "comments": "3形式とも実寸プレビューで見出しを即読でき、暖色の「回数券で、」と墨色の「ミット打ち。」に明確な階層がある。改行は意味単位として自然で、黄金参考の大きな焦点語、静かな補助行、柔らかな紙面遷移を踏襲している。左側の余白は見出しを支える役割があり、白板状の直線的パネルには見えない。GBPも人物の顔や構えを侵食せず、左中央に独立したコンパクトな構成となっている。"
+    },
+    "golden_reference": {
+      "revision": "approved-typography-20261001-v1",
+      "assets": [
+        {
+          "variant": "wide",
+          "path": "editorial/typography-golden-reference/reference-16x9.png",
+          "sha256": "ad6b5724177e691b6c56a7379b18550615937a4d4c8259f9bb786f73c5690f3e"
+        },
+        {
+          "variant": "gbp",
+          "path": "editorial/typography-golden-reference/reference-gbp-4x3.png",
+          "sha256": "9d60770cbeb79eb12ac9e2ecfa937ca001c5ba23916de51f4196ba8d04648640"
+        },
+        {
+          "variant": "list",
+          "path": "editorial/typography-golden-reference/reference-list-view.png",
+          "sha256": "c1c48d0190179b18a0b1668605672a46d6805ea50bf216734693f5c535525cb7"
+        }
+      ]
+    }
+  },
+  "source_material_scope_pass": true,
+  "generated_customer_allowed_under_policy": true,
+  "generated_customer_role": "customer",
+  "customer_presentation": "female",
+  "image_headline_short": "回数券で、\nミット打ち。",
+  "fixed_overlay_layout_confirmed": true,
+  "policy_revision": "editorial-thumbnail-v2.4",
+  "layout_template_id": "rev-column-v24-fixed-overlay-v1",
+  "design_revision": "editorial-thumbnail-v2.6-human-first",
+  "layout_variant": "human-first-v1",
+  "background_source_type": "verified_the_rev_repo_mirror",
+  "content_reference": "drive://1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj/AI_SOURCE_photo-boxing_20260924.jpg",
+  "background_source_drive_file_id": "1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj",
+  "background_origin_video_file_id": "",
+  "background_origin_video_file_name": "AI_SOURCE_photo-boxing_20260924.jpg",
+  "background_frame_position_ratio": null,
+  "background_treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed",
+  "background_source_recorded": true,
+  "background_selection_reason_recorded": true,
+  "image_generation_used": true,
+  "fallback_used": false,
+  "fallback_reason": "",
+  "same_image_as_recent_articles": false,
+  "same_background_as_recent_articles": false,
+  "trainer_photo_reused": false,
+  "background_reuse_relevance_exception": false,
+  "owner_route_b_source_reuse": false,
+  "contextual_verified_facility_source_reuse": {
+    "allowed": false,
+    "policy": null,
+    "errors": [],
+    "source_repeated": false,
+    "scene_repeated": false
+  },
+  "recent_similarity_window": 4,
+  "recent_similarity_check_pass": true,
+  "recent_background_source_ids": [
+    "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+    "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+    "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
+    "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
+    "1KrgQnCXaFQ-uTOcPp3lpTjxSVTNVMs6c",
+    "assets/images/photo-oxyroom.jpg",
+    "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+    "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg"
+  ],
+  "recent_reference_guard": {
+    "window": 4,
+    "selection_policy": "relevance-first-recent4-hard-exclusion-v1",
+    "recent_articles": [
+      {
+        "slug": "strength-training-rest-day-needed",
+        "checkedAt": "2026-12-02T08:31:24.428Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2",
+        "imageHeadlineShort": "休む日も、\n筋トレのうち。",
+        "customerPresentation": "male",
+        "articleTitle": "筋トレの休息日は必要？週に何日休むか、迷ったときの決め方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.jpg"
+      },
+      {
+        "slug": "nara-weekend-personal-gym-hours-before-booking",
+        "checkedAt": "2026-12-01T02:04:09.390Z",
+        "driveFileId": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
+        "originVideoFileId": "",
+        "contentReference": "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-window-202611-389bb558",
+        "imageHeadlineShort": "土日に通える、\nジムを探す人へ。",
+        "customerPresentation": "female",
+        "articleTitle": "平日は通えない人へ。奈良で土日に通うパーソナルジム、選ぶ前に見る4つ",
+        "sceneFingerprint": {
+          "scene_type": "equipment_orientation",
+          "location_type": "training_area",
+          "human_action": "observing_real_equipment",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "safe_first_step",
+          "article_intent": "facility_selection"
+        },
+        "thumbnail": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558.jpg"
+      },
+      {
+        "slug": "oxygen-room-denba-combined-rest",
+        "checkedAt": "2026-11-28T08:27:36.174Z",
+        "driveFileId": "1KrgQnCXaFQ-uTOcPp3lpTjxSVTNVMs6c",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-oxyroom.jpg",
+        "assetVersion": "reference-v26-oxydenba-20261128-work-r1",
+        "imageHeadlineShort": "二つのケアを、\n一度に。",
+        "customerPresentation": "male",
+        "articleTitle": "酸素ルームとDENBA。ふたつを一緒に使う休み方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "recovery_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "first_visit_reassurance",
+          "article_intent": "recovery"
+        },
+        "thumbnail": "assets/images/blog/thumb-oxygen-room-denba-combined-rest-reference-v26-oxydenba-20261128-work-r1.jpg"
+      },
+      {
+        "slug": "strength-training-slow-repetition-tempo",
+        "checkedAt": "2026-11-28T01:10:21.241Z",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg",
+        "assetVersion": "reference-v26-tempo-20261128-work-r4",
+        "imageHeadlineShort": "下ろすときも、\n丁寧に。",
+        "customerPresentation": "female",
+        "articleTitle": "筋トレはゆっくり動かすほど効く？「下ろす動作」で見直したいこと",
+        "sceneFingerprint": {
+          "scene_type": "exercise",
+          "location_type": "training_area",
+          "human_action": "strength_exercise",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "training_execution",
+          "article_intent": "training_execution"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-slow-repetition-tempo-reference-v26-tempo-20261128-work-r4.jpg"
+      }
+    ],
+    "selected_content_reference": "drive://1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj/AI_SOURCE_photo-boxing_20260924.jpg",
+    "selected_drive_file_id": "1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj",
+    "avoided_repeat": true,
+    "repeated_due_to_relevance": false,
+    "repeat_distance": null,
+    "required_equipment": []
+  },
+  "template": "rev-column-reference-v2",
+  "render_version": "rev-column-reference-v2.3-hybrid",
+  "generation_model": "gpt-image-hybrid",
+  "qa_model": "gpt-5.6",
+  "qa_method": "automated GPT-5.6 multimodal visual inspection against verified THE REV source plus deterministic V2.4 overlay",
+  "slug": "nara-boxing-ticket-irregular-schedule",
+  "asset_version": "reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2",
+  "checked_at": "2026-12-03T00:45:45.870Z",
+  "review_mode": "HYBRID_GENERATED",
+  "realism_qc_version": "v1",
+  "scene_plausibility_version": "the-rev-scene-plausibility-v1",
+  "gbp_image_required": true,
+  "gbp_image_path": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
+  "gbp_image_width": 1200,
+  "gbp_image_height": 900,
+  "gbp_image_aspect_ratio": "4:3",
+  "editorial_text_qc": null,
+  "api_usage": {
+    "generation_calls": 3,
+    "qc_calls": 6,
+    "confirmed_cost": null,
+    "calls": [
+      {
+        "sequence": 1,
+        "kind": "generation",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:41:34.066Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_cf627d71d10f47718cd419b50e5f40d9",
+        "response_id": "resp_0237bc649317b14a006b10bac0048887d092c7f9ae69d4cc93",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 8647,
+          "input_tokens_details": {
+            "cache_write_tokens": 6093,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 6093
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 700,
+          "output_tokens_details": {
+            "reasoning_tokens": 90
+          },
+          "total_tokens": 9347
+        },
+        "image_generation_calls": [
+          {
+            "id": "ig_0237bc649317b14a006b10bac23d8487d08ecec028c69e1ba9",
+            "status": "completed",
+            "usage": null
+          }
+        ],
+        "completed_at": "2026-12-03T00:42:00.504Z",
+        "estimated_cost_jpy": null
+      },
+      {
+        "sequence": 2,
+        "kind": "qc",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:42:06.356Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_43bafa3b4f1d43d8b8dfcccbe4844627",
+        "response_id": "resp_0e0e2baaff06579f006b10badfb20087d0af6035b7a950f630",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 17507,
+          "input_tokens_details": {
+            "cache_write_tokens": 17504,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 17504
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 2975,
+          "output_tokens_details": {
+            "reasoning_tokens": 2139
+          },
+          "total_tokens": 20482
+        },
+        "image_generation_calls": [],
+        "completed_at": "2026-12-03T00:42:40.177Z",
+        "estimated_cost_jpy": null
+      },
+      {
+        "sequence": 3,
+        "kind": "qc",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:42:41.469Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_7988b64a924040afb3b445832ce97fce",
+        "response_id": "resp_02aeba383b974322006b10bb03156087d0a62622fbf843dc3d",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 16895,
+          "input_tokens_details": {
+            "cache_write_tokens": 16892,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 16892
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1945,
+          "output_tokens_details": {
+            "reasoning_tokens": 771
+          },
+          "total_tokens": 18840
+        },
+        "image_generation_calls": [],
+        "completed_at": "2026-12-03T00:43:05.311Z",
+        "estimated_cost_jpy": null
+      },
+      {
+        "sequence": 4,
+        "kind": "generation",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:43:06.750Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_7658caeb7039477e88540a85dcbf697a",
+        "response_id": "resp_008d74b0f18ee243006b10bb1c49b087d0b17faa6b2884a302",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 8807,
+          "input_tokens_details": {
+            "cache_write_tokens": 6273,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 6273
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 680,
+          "output_tokens_details": {
+            "reasoning_tokens": 96
+          },
+          "total_tokens": 9487
+        },
+        "image_generation_calls": [
+          {
+            "id": "ig_008d74b0f18ee243006b10bb1ea55487d0af5409d0ae70b4cb",
+            "status": "completed",
+            "usage": null
+          }
+        ],
+        "completed_at": "2026-12-03T00:43:33.259Z",
+        "estimated_cost_jpy": null
+      },
+      {
+        "sequence": 5,
+        "kind": "qc",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:43:35.963Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_bed77cd29e784abc8e85fec5d8ff29a5",
+        "response_id": "resp_0ee7b50f52c9c443006b10bb3975ec87d0ab4c8ff0454bf222",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 17507,
+          "input_tokens_details": {
+            "cache_write_tokens": 17504,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 17504
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 2163,
+          "output_tokens_details": {
+            "reasoning_tokens": 1329
+          },
+          "total_tokens": 19670
+        },
+        "image_generation_calls": [],
+        "completed_at": "2026-12-03T00:44:02.420Z",
+        "estimated_cost_jpy": null
+      },
+      {
+        "sequence": 6,
+        "kind": "qc",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:44:03.603Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_36f0264ffe8a414ba267410a6e4266f6",
+        "response_id": "resp_0866cec56f706d72006b10bb56417087d0bb7867a37eee6c1e",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 16895,
+          "input_tokens_details": {
+            "cache_write_tokens": 16892,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 16892
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1992,
+          "output_tokens_details": {
+            "reasoning_tokens": 874
+          },
+          "total_tokens": 18887
+        },
+        "image_generation_calls": [],
+        "completed_at": "2026-12-03T00:44:26.366Z",
+        "estimated_cost_jpy": null
+      },
+      {
+        "sequence": 7,
+        "kind": "generation",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:44:27.651Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_997e3e4f6ead4eabaeb4716b783536da",
+        "response_id": "resp_01a93031d77680df006b10bb6cd2ec87d081a43db06446eb92",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 8839,
+          "input_tokens_details": {
+            "cache_write_tokens": 6246,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 6246
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 739,
+          "output_tokens_details": {
+            "reasoning_tokens": 153
+          },
+          "total_tokens": 9578
+        },
+        "image_generation_calls": [
+          {
+            "id": "ig_01a93031d77680df006b10bb6f564087d0a1e9eccb7dc104f6",
+            "status": "completed",
+            "usage": null
+          }
+        ],
+        "completed_at": "2026-12-03T00:44:53.898Z",
+        "estimated_cost_jpy": null
+      },
+      {
+        "sequence": 8,
+        "kind": "qc",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:44:56.912Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_99f5bcc4b11a4a498e46e1cf08a17731",
+        "response_id": "resp_0d663f5a8b4846ab006b10bb8a425887d0ab9bf98892300fc0",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 17507,
+          "input_tokens_details": {
+            "cache_write_tokens": 17504,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 17504
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1483,
+          "output_tokens_details": {
+            "reasoning_tokens": 642
+          },
+          "total_tokens": 18990
+        },
+        "image_generation_calls": [],
+        "completed_at": "2026-12-03T00:45:13.591Z",
+        "estimated_cost_jpy": null
+      },
+      {
+        "sequence": 9,
+        "kind": "qc",
+        "status": "COMPLETED",
+        "at": "2026-12-03T00:45:14.977Z",
+        "confirmed_cost": null,
+        "http_status": 200,
+        "request_id": "req_406b91d070d041d092b49d65d3b40315",
+        "response_id": "resp_06319adf11340441006b10bb9d034087d0b7ed423756bb188f",
+        "response_status": "completed",
+        "model": "gpt-5.6-sol",
+        "usage": {
+          "input_tokens": 16895,
+          "input_tokens_details": {
+            "cache_write_tokens": 16892,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 16892
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 2565,
+          "output_tokens_details": {
+            "reasoning_tokens": 1424
+          },
+          "total_tokens": 19460
+        },
+        "image_generation_calls": [],
+        "completed_at": "2026-12-03T00:45:44.765Z",
+        "estimated_cost_jpy": null
+      }
+    ]
+  }
+}
