@@ -386,9 +386,7 @@
       "origin_video_file_name": "",
       "frame_position_ratio": null,
       "lineage_key": "boxing-20260924",
-      "categories": [
-        "boxing"
-      ],
+      "categories": [],
       "keywords": [
         "ボクシング",
         "ミット",
@@ -399,7 +397,7 @@
         "パーソナルボクシング"
       ],
       "scene_semantics": "THE REV.の実ボクシングエリア。床・鏡・器具・空間構造を維持する。",
-      "selection_reason": "THE REV.公式サイト実写と完全一致するDriveコピーを指定Editorial rootへ保存済み。ボクシング記事専用の実環境として使用する。",
+      "selection_reason": "THE REV.公式サイト実写と完全一致するDriveコピーを指定Editorial rootへ保存済み。ボクシング記事専用の実環境として使用する。 2026-12-03 店長指示により新規ジョブの自動選定からは外す(過去記事の出所として保持)。",
       "scene_inventory": {
         "version": "the-rev-source-scene-v1",
         "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
@@ -1013,6 +1011,67 @@
           "method": "owner-supplied JPEG of Drive HEIC + visual inspection by Claude",
           "verified_at": "2026-11-19",
           "note": "店長が撮影したIMG_1302（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。"
+        }
+      }
+    },
+    {
+      "source_id": "the-rev-boxing-studio-20261203",
+      "repo_path": "assets/images/editorial-sources/boxing-studio-20261203.jpg",
+      "drive_file_id": "owner-chat-upload-20261203",
+      "drive_file_name": "boxing-studio-owner-upload-20261203.jpg",
+      "origin_video_file_id": "",
+      "origin_video_file_name": "",
+      "frame_position_ratio": null,
+      "lineage_key": "boxing-studio-20261203",
+      "categories": [
+        "boxing"
+      ],
+      "keywords": [
+        "ボクシング",
+        "ミット",
+        "パンチ",
+        "構え",
+        "フットワーク",
+        "初心者",
+        "パーソナルボクシング",
+        "回数券",
+        "スタジオ"
+      ],
+      "scene_semantics": "THE REV.のボクシングスタジオ。灰色のマット8枚の床、白い壁、奥の横長の窓(窓の文字は読ませず自然にぼかす)、右の柱、右上のエアコン、鉄骨の天井とスポットライトの位置関係を維持する。器具や家具を足さない。",
+      "selection_reason": "店長が2026-12-03に「これをスタジオとして」と指定して提供した実写。位置情報などのメタデータを削除し、窓の文字部分を軽くぼかして登録。",
+      "scene_inventory": {
+        "version": "the-rev-source-scene-v1",
+        "source_sha256": "5db50c0ea25c2a72156ea69f822b72365586ee03bfd510398e93fc72da0a95fd",
+        "primary_location": "boxing_area",
+        "subject_zone": "boxing_area",
+        "visible_equipment": [
+          {
+            "object": "boxing_gloves",
+            "zone": "boxing_area",
+            "worn_item": true
+          },
+          {
+            "object": "boxing_mitt",
+            "zone": "boxing_area",
+            "worn_item": true
+          }
+        ],
+        "allowed_generated_actions": [
+          "prepare",
+          "boxing_stance",
+          "rest"
+        ],
+        "forbidden_generated_objects": [
+          "medical_device",
+          "unverified_training_equipment"
+        ],
+        "suitable_article_intents": [
+          "boxing_start"
+        ],
+        "verification": {
+          "method": "owner-supplied photo + visual inspection by Claude",
+          "verified_at": "2026-12-03",
+          "note": "部屋の写真には器具が写っていない。グローブとミットは貸出品(正本 boxing.rental)として人物が身に着ける場合だけ許可(worn_item)。部屋に置く器具の追加は不可。生成後のvisual QCは引き続き適用。"
         }
       }
     }
