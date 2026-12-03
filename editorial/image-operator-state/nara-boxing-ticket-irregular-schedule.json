@@ -10,5 +10,7 @@
   "gbp_image": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
   "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.json",
   "asset_version": "reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2",
-  "updated_at": "2026-12-03T00:45:46.120Z"
+  "updated_at": "2026-12-03T00:45:46.120Z",
+  "xserver_verified": true,
+  "xserver_verified_at": "2026-12-03T00:46:02Z"
 }
