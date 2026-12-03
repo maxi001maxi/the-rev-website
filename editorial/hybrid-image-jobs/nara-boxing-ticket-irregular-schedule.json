@@ -28,7 +28,7 @@
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
   "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.json",
-  "generation_model": "chatgpt-built-in-owner-requested",
+  "generation_model": "chatgpt-built-in-recovered-existing-image",
   "qa_model": "claude-current-conversation-visual-reread",
   "publish_requires_human_approval": true,
   "policy": {
