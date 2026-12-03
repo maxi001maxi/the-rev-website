@@ -12,24 +12,24 @@
   "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-boxing-studio-20261203\",\"source_sha256\":\"5db50c0ea25c2a72156ea69f822b72365586ee03bfd510398e93fc72da0a95fd\",\"scene_type\":\"before_start\",\"location_type\":\"boxing_area\",\"human_action\":\"boxing_stance\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"safe_first_step\",\"article_intent\":\"boxing_start\",\"required_equipment\":[],\"subject_zone\":\"boxing_area\",\"article_specific_directive\":\"Exactly one adult male beginner customer in his thirties with short black hair, plain dark navy T-shirt and black shorts, wearing black boxing gloves, in a relaxed beginner stance standing on the grey floor mats, face and calm focused expression clearly readable, customer dominant at roughly 60-70% of visual attention. No trainer, no mitt holder, no second person. Do not add any furniture, bag, ring or equipment to the room. Keep the window, pillar, air conditioner, steel ceiling and mat layout where they are; the window lettering stays soft and unreadable, never redraw or invent text.\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.3333333333333333,\"matches\":[{\"slug\":\"strength-training-rest-day-needed\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"nara-weekend-personal-gym-hours-before-booking\",\"score\":0.16666666666666666,\"equal\":[\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-room-denba-combined-rest\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-slow-repetition-tempo\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-between-sets\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"post-workout-recovery-methods-evidence\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"boxing-vs-strength-training-for-diet\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"muscle-soreness-should-i-train\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"workout-after-meal-timing\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-capsule-vs-room\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"personal-gym-posture-check\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"24-hour-gym-workout-menu-consultation\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"5db50c0ea25c2a72156ea69f822b72365586ee03bfd510398e93fc72da0a95fd\",\"primary_location\":\"boxing_area\",\"subject_zone\":\"boxing_area\",\"visible_equipment\":[{\"object\":\"boxing_gloves\",\"zone\":\"boxing_area\",\"worn_item\":true},{\"object\":\"boxing_mitt\",\"zone\":\"boxing_area\",\"worn_item\":true}],\"allowed_generated_actions\":[\"prepare\",\"boxing_stance\",\"rest\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"boxing_start\"],\"verification\":{\"method\":\"owner-supplied photo + visual inspection by Claude\",\"verified_at\":\"2026-12-03\",\"note\":\"部屋の写真には器具が写っていない。グローブとミットは貸出品(正本 boxing.rental)として人物が身に着ける場合だけ許可(worn_item)。部屋に置く器具の追加は不可。生成後のvisual QCは引き続き適用。\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be boxing_stance in boxing_area; visual role safe_first_step.\nExactly one adult male beginner customer in his thirties with short black hair, plain dark navy T-shirt and black shorts, wearing black boxing gloves, in a relaxed beginner stance standing on the grey floor mats, face and calm focused expression clearly readable, customer dominant at roughly 60-70% of visual attention. No trainer, no mitt holder, no second person. Do not add any furniture, bag, ring or equipment to the room. Keep the window, pillar, air conditioner, steel ceiling and mat layout where they are; the window lettering stays soft and unreadable, never redraw or invent text.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
   "generated_customer_count": 1,
   "customer_presentation": "male",
-  "generated_scene_path": "assets/images/editorial-generated/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963-scene.png",
+  "generated_scene_path": "assets/images/editorial-generated/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1-scene.png",
   "style_references": [
     "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
     "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
   ],
   "render_version": "rev-column-reference-v2.3-hybrid",
   "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
-  "asset_version": "reference-v26-grounded-auto-boxing-studio-20261203-26f09963",
-  "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963.jpg",
-  "og_image": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963.jpg",
-  "gbp_image": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963.jpg",
+  "asset_version": "reference-v26-grounded-boxing-studio-20261203-work-r1",
+  "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+  "og_image": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+  "gbp_image": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
   "gbp_image_required": true,
   "gbp_image_width": 1200,
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
-  "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963.json",
-  "generation_model": "gpt-image-hybrid",
-  "qa_model": "gpt-5.6-sol-visual-qc",
+  "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.json",
+  "generation_model": "chatgpt-built-in-owner-requested",
+  "qa_model": "claude-current-conversation-visual-reread",
   "publish_requires_human_approval": true,
   "policy": {
     "generated_customer_allowed": true,
@@ -227,7 +227,7 @@
     }
   },
   "automation": {
-    "mode": "unattended-github-actions-v1",
+    "mode": "OWNER_REQUESTED_MANUAL_WORK",
     "require_complete_semantic_preflight": true,
     "production_recovery_version": "v0.8.2",
     "editorial_text_qc": null,
@@ -596,7 +596,9 @@
       "male",
       "male",
       "male"
-    ]
+    ],
+    "operator": "ChatGPT Work built-in generation (owner supplied); overlay and QA by Claude; no paid AI API call by this session",
+    "reason": "OpenAI API残高切れ(429)のため、店長の指示で画像生成のみChatGPT Work、反映はClaude。"
   },
   "max_generation_attempts": 3
 }

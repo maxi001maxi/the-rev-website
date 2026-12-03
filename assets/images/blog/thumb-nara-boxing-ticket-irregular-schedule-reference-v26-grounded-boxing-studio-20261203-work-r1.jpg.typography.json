@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "nara-boxing-ticket-irregular-schedule",
+  "asset_version": "reference-v26-grounded-boxing-studio-20261203-work-r1",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "回数券で、",
+        "ミット打ち。"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9129259397537617,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        102.97029702970298,
+        78
+      ],
+      "focus_line": 0,
+      "focus_text": "回数券で、",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9940565389617199,
+      "block_area_ratio": 0.14082390933397593,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.3359375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 603,
+      "fade_end": 740,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 210,
+          "right": 580.703125,
+          "bottom": 358,
+          "width": 516.703125
+        },
+        {
+          "left": 64,
+          "top": 347.3125,
+          "right": 535.125,
+          "bottom": 459.3125,
+          "width": 471.125
+        }
+      ],
+      "asset_path": "assets\\images\\blog\\thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+      "asset_sha256": "b6137bfeca7407de798d11f0e5ec0f43c71a1a963890bd84856c62889f7847a6",
+      "previews": {
+        "320": {
+          "path": "assets\\images\\blog\\thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1-preview-320.jpg",
+          "sha256": "4c0574b7a123eaa0ed79bc2bb225be4e9d5643d9a8987cf223779109559f777b"
+        },
+        "400": {
+          "path": "assets\\images\\blog\\thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1-preview-400.jpg",
+          "sha256": "e5a1d035c1af124158f8e7b0d49cc748975618ffcc4b723bbf6ebdad3dd3b104"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "回数券で、",
+        "ミット打ち。"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9129259397537617,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        102.97029702970298,
+        78
+      ],
+      "focus_line": 0,
+      "focus_text": "回数券で、",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9940565389617199,
+      "block_area_ratio": 0.15088276000068848,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.3359375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 603,
+      "fade_end": 740,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 188,
+          "right": 580.703125,
+          "bottom": 336,
+          "width": 516.703125
+        },
+        {
+          "left": 64,
+          "top": 325.3125,
+          "right": 535.125,
+          "bottom": 437.3125,
+          "width": 471.125
+        }
+      ],
+      "asset_path": "assets\\images\\blog\\og\\og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+      "asset_sha256": "0bb365b93e0d9ca765f1cb22a9f83b24557d4904394627ab9e7cc59bb55ba192",
+      "previews": {
+        "320": {
+          "path": "assets\\images\\blog\\og\\og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1-preview-320.jpg",
+          "sha256": "a8cef5450a0a652b579979d129d36328f2b14b1a29a086fe368b511fa7bf1049"
+        },
+        "400": {
+          "path": "assets\\images\\blog\\og\\og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1-preview-400.jpg",
+          "sha256": "737d6079147547d81d4b8769606d09937d369b7bb444cb295f8f1f12f8f422b2"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "回数券で、",
+        "ミット打ち。"
+      ],
+      "text_preserved": true,
+      "font_size": 67,
+      "font_size_at_320": 17.866666666666667,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9268474784262724,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        87.12871287128714,
+        67
+      ],
+      "focus_line": 0,
+      "focus_text": "回数券で、",
+      "focus_scale": 1.3004285503177184,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9939607340403229,
+      "block_area_ratio": 0.07799658197550097,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432.3046875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9215686274509803,
+      "fade_start": 520,
+      "fade_end": 639,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.356830663826178,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 322,
+          "right": 497.21875,
+          "bottom": 447,
+          "width": 437.21875
+        },
+        {
+          "left": 60,
+          "top": 442.578125,
+          "right": 464.6875,
+          "bottom": 538.578125,
+          "width": 404.6875
+        }
+      ],
+      "asset_path": "assets\\images\\gbp\\gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+      "asset_sha256": "b01a92a1d3488feeaa2fdcf0a2985e41c74904556cf929f2eba40a2163c5b511",
+      "previews": {
+        "320": {
+          "path": "assets\\images\\gbp\\gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1-preview-320.jpg",
+          "sha256": "af9295d984dea3c09a3d485ec743012f0b69a345eb8ea7fca1a3633192f23c38"
+        },
+        "400": {
+          "path": "assets\\images\\gbp\\gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1-preview-400.jpg",
+          "sha256": "f2ba6d488264735bb0b16a9cf1a692568861026cd1df73ab8f7ccb753117f1d3"
+        }
+      }
+    }
+  }
+}
