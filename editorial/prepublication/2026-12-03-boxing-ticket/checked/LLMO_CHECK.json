@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T00:26:46.221Z",
+  "checked_at": "2026-12-03T06:02:52.636Z",
   "updating": null,
   "mode": "warn",
   "run": "manual",
@@ -22,7 +22,6 @@
   "facts_used": [
     "access.parking",
     "access.station",
-    "booking.method",
     "booking.policy",
     "booking.url",
     "boxing.expiry",
@@ -32,14 +31,11 @@
     "boxing.ticket5",
     "cancel.channel",
     "cancel.deadline",
-    "cancel.late",
     "cancel.trial_fee",
     "hours.closed",
     "hours.weekday",
     "hours.weekend",
-    "join.condition",
     "name.short",
-    "policy.noshow",
     "trial.boxing_minutes",
     "trial.price"
   ]

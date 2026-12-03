@@ -1,0 +1,42 @@
+{
+  "content_id": "BLOG-20261203-boxticket",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "note": "初回の記録ファイルは作業ブランチの切替でコミットから漏れたため、ここに要約して作り直した。",
+  "revision_r1": {
+    "scores": {
+      "reader": 71,
+      "source_llmo": 78
+    },
+    "fixed": [
+      "失効・返金延長不可・本人のみ・無断欠席を追記",
+      "中止症状を追加",
+      "次の行動と体験の扱いを修正"
+    ]
+  },
+  "revision_r2": {
+    "owner_request": "規約の注意は末尾の薄い注記に。詰まった段落の改行を直す。",
+    "scores": {
+      "reader": 78,
+      "source_llmo": 81
+    },
+    "fixed_after": [
+      "中止症状を箇条書き",
+      "お休みできる月の言い方",
+      "キャンセルと無断欠席を一文に",
+      "5回券を勧める理由",
+      "注記に繰越を追加"
+    ],
+    "not_done": [
+      "冒頭の一文に料金をまとめる案は、詰め込みを避けるため不採用",
+      "プロ経験の記載は正本で未確認のため追加せず"
+    ],
+    "final_rescored": false
+  }
+}
