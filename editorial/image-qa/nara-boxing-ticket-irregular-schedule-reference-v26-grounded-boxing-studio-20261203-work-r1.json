@@ -1330,7 +1330,7 @@
   },
   "template": "rev-column-reference-v2",
   "render_version": "rev-column-reference-v2.3-hybrid",
-  "generation_model": "chatgpt-built-in-owner-requested",
+  "generation_model": "chatgpt-built-in-recovered-existing-image",
   "qa_model": "claude-current-conversation-visual-reread",
   "qa_method": "Claude visual reread of actual files plus deterministic overlay metrics and repository gates; not an independent model",
   "slug": "nara-boxing-ticket-irregular-schedule",
