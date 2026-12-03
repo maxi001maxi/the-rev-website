@@ -1,0 +1,10 @@
+{
+  "slug": "nara-boxing-ticket-irregular-schedule",
+  "status": "BLOCKED_PROVIDER_CREDITS",
+  "attempts_total": 1,
+  "max_attempts": 3,
+  "last_error": "OpenAI Responses API failed: HTTP 429 / You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+  "job_path": "editorial/hybrid-image-jobs/nara-boxing-ticket-irregular-schedule.json",
+  "updated_at": "2026-12-03T02:29:36.137Z",
+  "asset_version": "reference-v26-grounded-auto-boxing-studio-20261203-26f09963"
+}
