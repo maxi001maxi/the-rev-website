@@ -1,10 +1,15 @@
 {
   "slug": "nara-boxing-ticket-irregular-schedule",
-  "status": "BLOCKED_PROVIDER_CREDITS",
-  "attempts_total": 1,
+  "status": "READY_CANDIDATE",
+  "attempts_total": 0,
   "max_attempts": 3,
-  "last_error": "OpenAI Responses API failed: HTTP 429 / You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
   "job_path": "editorial/hybrid-image-jobs/nara-boxing-ticket-irregular-schedule.json",
-  "updated_at": "2026-12-03T02:29:36.137Z",
-  "asset_version": "reference-v26-grounded-auto-boxing-studio-20261203-26f09963"
+  "generated_scene_path": "assets/images/editorial-generated/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1-scene.png",
+  "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+  "og_image": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+  "gbp_image": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+  "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.json",
+  "asset_version": "reference-v26-grounded-boxing-studio-20261203-work-r1",
+  "actual_operator": "ChatGPT Work generation (owner) + Claude overlay/QA; no paid AI API from repository",
+  "updated_at": "2026-12-03T06:23:42.180Z"
 }
