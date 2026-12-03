@@ -390,6 +390,13 @@
       "image_generation_calls": [],
       "completed_at": "2026-12-03T00:11:14.502Z",
       "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 9,
+      "kind": "qc",
+      "status": "STARTED",
+      "at": "2026-12-03T00:11:15.561Z",
+      "confirmed_cost": null
     }
   ],
   "confirmed_cost": null
