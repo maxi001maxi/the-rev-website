@@ -9,25 +9,25 @@
   "layout_template_id": "rev-column-v24-fixed-overlay-v1",
   "design_revision": "editorial-thumbnail-v2.6-human-first",
   "layout_variant": "human-first-v1",
-  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-boxing-20260924\",\"source_sha256\":\"004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090\",\"scene_type\":\"before_start\",\"location_type\":\"boxing_area\",\"human_action\":\"boxing_stance\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"safe_first_step\",\"article_intent\":\"boxing_start\",\"required_equipment\":[],\"subject_zone\":\"boxing_area\",\"article_specific_directive\":\"\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.3333333333333333,\"matches\":[{\"slug\":\"strength-training-rest-day-needed\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"nara-weekend-personal-gym-hours-before-booking\",\"score\":0.16666666666666666,\"equal\":[\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-room-denba-combined-rest\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-slow-repetition-tempo\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-between-sets\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"post-workout-recovery-methods-evidence\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"boxing-vs-strength-training-for-diet\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"muscle-soreness-should-i-train\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"workout-after-meal-timing\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-capsule-vs-room\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"personal-gym-posture-check\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"24-hour-gym-workout-menu-consultation\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090\",\"primary_location\":\"boxing_area\",\"subject_zone\":\"boxing_area\",\"visible_equipment\":[{\"object\":\"boxing_gloves\",\"zone\":\"boxing_area\"},{\"object\":\"boxing_mitt\",\"zone\":\"boxing_area\"}],\"allowed_generated_actions\":[\"prepare\",\"boxing_stance\",\"rest\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"boxing_start\"],\"verification\":{\"method\":\"source image visual inspection + canonical scoped registry\",\"verified_at\":\"2026-10-07\",\"note\":\"Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry.\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be boxing_stance in boxing_area; visual role safe_first_step.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
+  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-boxing-studio-20261203\",\"source_sha256\":\"5db50c0ea25c2a72156ea69f822b72365586ee03bfd510398e93fc72da0a95fd\",\"scene_type\":\"before_start\",\"location_type\":\"boxing_area\",\"human_action\":\"boxing_stance\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"safe_first_step\",\"article_intent\":\"boxing_start\",\"required_equipment\":[],\"subject_zone\":\"boxing_area\",\"article_specific_directive\":\"Exactly one adult male beginner customer in his thirties with short black hair, plain dark navy T-shirt and black shorts, wearing black boxing gloves, in a relaxed beginner stance standing on the grey floor mats, face and calm focused expression clearly readable, customer dominant at roughly 60-70% of visual attention. No trainer, no mitt holder, no second person. Do not add any furniture, bag, ring or equipment to the room. Keep the window, pillar, air conditioner, steel ceiling and mat layout where they are; the window lettering stays soft and unreadable, never redraw or invent text.\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.3333333333333333,\"matches\":[{\"slug\":\"strength-training-rest-day-needed\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"nara-weekend-personal-gym-hours-before-booking\",\"score\":0.16666666666666666,\"equal\":[\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-room-denba-combined-rest\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-slow-repetition-tempo\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-between-sets\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"post-workout-recovery-methods-evidence\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"boxing-vs-strength-training-for-diet\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"muscle-soreness-should-i-train\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"workout-after-meal-timing\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-capsule-vs-room\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"personal-gym-posture-check\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"24-hour-gym-workout-menu-consultation\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"5db50c0ea25c2a72156ea69f822b72365586ee03bfd510398e93fc72da0a95fd\",\"primary_location\":\"boxing_area\",\"subject_zone\":\"boxing_area\",\"visible_equipment\":[{\"object\":\"boxing_gloves\",\"zone\":\"boxing_area\",\"worn_item\":true},{\"object\":\"boxing_mitt\",\"zone\":\"boxing_area\",\"worn_item\":true}],\"allowed_generated_actions\":[\"prepare\",\"boxing_stance\",\"rest\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"boxing_start\"],\"verification\":{\"method\":\"owner-supplied photo + visual inspection by Claude\",\"verified_at\":\"2026-12-03\",\"note\":\"部屋の写真には器具が写っていない。グローブとミットは貸出品(正本 boxing.rental)として人物が身に着ける場合だけ許可(worn_item)。部屋に置く器具の追加は不可。生成後のvisual QCは引き続き適用。\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be boxing_stance in boxing_area; visual role safe_first_step.\nExactly one adult male beginner customer in his thirties with short black hair, plain dark navy T-shirt and black shorts, wearing black boxing gloves, in a relaxed beginner stance standing on the grey floor mats, face and calm focused expression clearly readable, customer dominant at roughly 60-70% of visual attention. No trainer, no mitt holder, no second person. Do not add any furniture, bag, ring or equipment to the room. Keep the window, pillar, air conditioner, steel ceiling and mat layout where they are; the window lettering stays soft and unreadable, never redraw or invent text.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
   "generated_customer_count": 1,
-  "customer_presentation": "female",
-  "generated_scene_path": "assets/images/editorial-generated/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2-scene.png",
+  "customer_presentation": "male",
+  "generated_scene_path": "assets/images/editorial-generated/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963-scene.png",
   "style_references": [
     "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
     "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
   ],
   "render_version": "rev-column-reference-v2.3-hybrid",
   "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
-  "asset_version": "reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2",
-  "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
-  "og_image": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
-  "gbp_image": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
+  "asset_version": "reference-v26-grounded-auto-boxing-studio-20261203-26f09963",
+  "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963.jpg",
+  "og_image": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963.jpg",
+  "gbp_image": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963.jpg",
   "gbp_image_required": true,
   "gbp_image_width": 1200,
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
-  "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.json",
+  "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-studio-20261203-26f09963.json",
   "generation_model": "gpt-image-hybrid",
   "qa_model": "gpt-5.6-sol-visual-qc",
   "publish_requires_human_approval": true,
@@ -36,7 +36,7 @@
     "generated_customer_required": true,
     "generated_customer_default_count": 1,
     "generated_customer_max_count": 1,
-    "customer_presentation": "female",
+    "customer_presentation": "male",
     "human_visual_attention_share_target": "60-70%",
     "background_role": "secondary-recognizable-the-rev-soft-blur",
     "facility_only_thumbnail_forbidden": true,
@@ -65,20 +65,20 @@
     "scene_plausibility_version": "the-rev-scene-plausibility-v1"
   },
   "background_source": {
-    "drive_file_id": "1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj",
+    "drive_file_id": "owner-chat-upload-20261203",
     "cached_frame_drive_file_id": "",
     "origin_video_file_id": "",
-    "origin_video_file_name": "AI_SOURCE_photo-boxing_20260924.jpg",
+    "origin_video_file_name": "boxing-studio-owner-upload-20261203.jpg",
     "frame_position_ratio": null,
-    "selection_reason": "THE REV.公式サイト実写と完全一致するDriveコピーを指定Editorial rootへ保存済み。ボクシング記事専用の実環境として使用する。",
+    "selection_reason": "店長が2026-12-03に「これをスタジオとして」と指定して提供した実写。位置情報などのメタデータを削除し、窓の文字部分を軽くぼかして登録。",
     "treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed"
   },
   "scene_plausibility_version": "the-rev-scene-plausibility-v1",
   "scene_grounding_version": "the-rev-source-scene-v1",
   "scene_plan": {
     "version": "the-rev-source-scene-v1",
-    "source_id": "the-rev-boxing-20260924",
-    "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+    "source_id": "the-rev-boxing-studio-20261203",
+    "source_sha256": "5db50c0ea25c2a72156ea69f822b72365586ee03bfd510398e93fc72da0a95fd",
     "scene_type": "before_start",
     "location_type": "boxing_area",
     "human_action": "boxing_stance",
@@ -87,7 +87,7 @@
     "article_intent": "boxing_start",
     "required_equipment": [],
     "subject_zone": "boxing_area",
-    "article_specific_directive": "",
+    "article_specific_directive": "Exactly one adult male beginner customer in his thirties with short black hair, plain dark navy T-shirt and black shorts, wearing black boxing gloves, in a relaxed beginner stance standing on the grey floor mats, face and calm focused expression clearly readable, customer dominant at roughly 60-70% of visual attention. No trainer, no mitt holder, no second person. Do not add any furniture, bag, ring or equipment to the room. Keep the window, pillar, air conditioner, steel ceiling and mat layout where they are; the window lettering stays soft and unreadable, never redraw or invent text.",
     "similarity": {
       "pass": true,
       "window": 12,
@@ -193,17 +193,19 @@
   },
   "source_scene_inventory": {
     "version": "the-rev-source-scene-v1",
-    "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+    "source_sha256": "5db50c0ea25c2a72156ea69f822b72365586ee03bfd510398e93fc72da0a95fd",
     "primary_location": "boxing_area",
     "subject_zone": "boxing_area",
     "visible_equipment": [
       {
         "object": "boxing_gloves",
-        "zone": "boxing_area"
+        "zone": "boxing_area",
+        "worn_item": true
       },
       {
         "object": "boxing_mitt",
-        "zone": "boxing_area"
+        "zone": "boxing_area",
+        "worn_item": true
       }
     ],
     "allowed_generated_actions": [
@@ -219,9 +221,9 @@
       "boxing_start"
     ],
     "verification": {
-      "method": "source image visual inspection + canonical scoped registry",
-      "verified_at": "2026-10-07",
-      "note": "Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry."
+      "method": "owner-supplied photo + visual inspection by Claude",
+      "verified_at": "2026-12-03",
+      "note": "部屋の写真には器具が写っていない。グローブとミットは貸出品(正本 boxing.rental)として人物が身に着ける場合だけ許可(worn_item)。部屋に置く器具の追加は不可。生成後のvisual QCは引き続き適用。"
     }
   },
   "automation": {
@@ -230,8 +232,8 @@
     "production_recovery_version": "v0.8.2",
     "editorial_text_qc": null,
     "source_registry": "editorial/automated-image-sources.json",
-    "selected_source_id": "the-rev-boxing-20260924",
-    "source_repo_path": "assets/images/photo-boxing.jpg",
+    "selected_source_id": "the-rev-boxing-studio-20261203",
+    "source_repo_path": "assets/images/editorial-sources/boxing-studio-20261203.jpg",
     "recent_similarity_window": 4,
     "recent_articles": [
       {
@@ -262,7 +264,7 @@
         "contentReference": "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
         "assetVersion": "reference-v26-grounded-auto-floor-rack-window-202611-389bb558",
         "imageHeadlineShort": "土日に通える、\nジムを探す人へ。",
-        "customerPresentation": "female",
+        "customerPresentation": "male",
         "articleTitle": "平日は通えない人へ。奈良で土日に通うパーソナルジム、選ぶ前に見る4つ",
         "sceneFingerprint": {
           "scene_type": "equipment_orientation",
@@ -302,7 +304,7 @@
         "contentReference": "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg",
         "assetVersion": "reference-v26-tempo-20261128-work-r4",
         "imageHeadlineShort": "下ろすときも、\n丁寧に。",
-        "customerPresentation": "female",
+        "customerPresentation": "male",
         "articleTitle": "筋トレはゆっくり動かすほど効く？「下ろす動作」で見直したいこと",
         "sceneFingerprint": {
           "scene_type": "exercise",
@@ -344,7 +346,7 @@
         "contentReference": "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
         "assetVersion": "reference-v26-grounded-auto-floor-rack-window-202611-389bb558",
         "imageHeadlineShort": "土日に通える、\nジムを探す人へ。",
-        "customerPresentation": "female",
+        "customerPresentation": "male",
         "articleTitle": "平日は通えない人へ。奈良で土日に通うパーソナルジム、選ぶ前に見る4つ",
         "sceneFingerprint": {
           "scene_type": "equipment_orientation",
@@ -384,7 +386,7 @@
         "contentReference": "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg",
         "assetVersion": "reference-v26-tempo-20261128-work-r4",
         "imageHeadlineShort": "下ろすときも、\n丁寧に。",
-        "customerPresentation": "female",
+        "customerPresentation": "male",
         "articleTitle": "筋トレはゆっくり動かすほど効く？「下ろす動作」で見直したいこと",
         "sceneFingerprint": {
           "scene_type": "exercise",
@@ -424,7 +426,7 @@
         "contentReference": "drive://1rhKsDmdGHlvyj9HqsD2vXrgBumJnKQg8/AI_SOURCE_photo-solution-oxyroom_20260924.jpg",
         "assetVersion": "reference-v26-grounded-auto-oxy-solution-20260924-6fd59b2c",
         "imageHeadlineShort": "筋トレ後の回復\n効くのはどれ？",
-        "customerPresentation": "female",
+        "customerPresentation": "male",
         "articleTitle": "筋トレ後の回復方法、効果が確かめられているのはどれ？研究から整理",
         "sceneFingerprint": {
           "scene_type": "recovery_transition",
@@ -464,7 +466,7 @@
         "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
         "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-5a8f5924",
         "imageHeadlineShort": "筋肉痛の日は、\nまず痛みを確かめる。",
-        "customerPresentation": "female",
+        "customerPresentation": "male",
         "articleTitle": "筋肉痛があるとき、筋トレは休むべき？部位を変える目安",
         "sceneFingerprint": {
           "scene_type": "before_start",
@@ -504,7 +506,7 @@
         "contentReference": "assets/images/photo-oxyroom.jpg",
         "assetVersion": "reference-v26-grounded-oxycompare-20261115-work-r1",
         "imageHeadlineShort": "広さで変わる、\n過ごし方。",
-        "customerPresentation": "female",
+        "customerPresentation": "male",
         "articleTitle": "酸素カプセルと酸素ルームは何が違う？初めて選ぶときの確認ポイント",
         "sceneFingerprint": {
           "scene_type": "equipment_orientation",
@@ -544,7 +546,7 @@
         "contentReference": "drive://1JvOA5-mmAV8atXtB_8p0hqwSKZOZeDYM/AI_SOURCE_photo-lobby-sp_20260927.jpg",
         "assetVersion": "reference-v26-grounded-mygym-20261107-work-r1",
         "imageHeadlineShort": "今のジムで、\n迷わず進める。",
-        "customerPresentation": "female",
+        "customerPresentation": "male",
         "articleTitle": "24時間ジムで何をすればいいか分からない人へ｜メニューをプロに相談する方法",
         "sceneFingerprint": {
           "scene_type": "personal_choice",
@@ -590,12 +592,11 @@
     "recent_customer_presentations": [
       "male",
       "male",
-      "female",
-      "female",
       "male",
-      "female"
+      "male",
+      "male",
+      "male"
     ]
   },
-  "max_generation_attempts": 3,
-  "status": "PREPARING"
+  "max_generation_attempts": 3
 }
