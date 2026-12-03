@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T00:00:47.481Z",
+  "checked_at": "2026-12-03T00:26:46.221Z",
   "updating": null,
   "mode": "warn",
   "run": "manual",
@@ -24,6 +24,7 @@
     "access.station",
     "booking.method",
     "booking.policy",
+    "booking.url",
     "boxing.expiry",
     "boxing.first_mitt",
     "boxing.rental",
@@ -38,6 +39,7 @@
     "hours.weekend",
     "join.condition",
     "name.short",
+    "policy.noshow",
     "trial.boxing_minutes",
     "trial.price"
   ]

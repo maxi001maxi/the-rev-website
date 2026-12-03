@@ -43,11 +43,15 @@
       "source": "[一次情報URL] https://therev-lab.com/price.html"
     },
     {
-      "text": "奈良・新大宮の{{fact:name.short}}のパーソナルボクシングは回数券です。",
-      "source": "[facts.md] name.short"
+      "text": "奈良・新大宮の{{fact:name.short}}のパーソナルボクシングは、{{fact:boxing.ticket5}}と{{fact:boxing.ticket10}}の2種類。",
+      "source": "[facts.md] name.short, boxing.ticket5, boxing.ticket10"
     },
     {
-      "text": "月1回のペースでも期限内に使い切れる計算なので、予定が読みにくい方も組み立てやすい形です。",
+      "text": "有効期限は、{{fact:boxing.expiry}}。",
+      "source": "[facts.md] boxing.expiry"
+    },
+    {
+      "text": "月1回のペースでも期限内に使い切れる計算です。",
       "source": "[一次情報URL] https://therev-lab.com/price.html"
     },
     {
@@ -55,43 +59,39 @@
       "source": "[事実なし]"
     },
     {
-      "text": "回数券は2種類です。",
-      "source": "[一次情報URL] https://therev-lab.com/price.html"
-    },
-    {
-      "text": "{{fact:boxing.ticket5}}と、{{fact:boxing.ticket10}}。",
-      "source": "[facts.md] boxing.ticket5, boxing.ticket10"
-    },
-    {
       "text": "1回あたりにすると、5回券は5,940円、10回券は5,500円です。",
       "source": "[一次情報URL] https://therev-lab.com/price.html"
     },
     {
-      "text": "期限は、{{fact:boxing.expiry}}です。",
-      "source": "[facts.md] boxing.expiry"
-    },
-    {
-      "text": "期限を過ぎた分は使えなくなるので、買う前に通えるペースを考えておくと安心です。",
+      "text": "有効期限を過ぎた未利用分は失効し、返金や期限の延長はできません（当社都合や災害、医師の診断を伴う急な傷病などは例外があります）。",
       "source": "[一次情報URL] https://therev-lab.com/terms.html"
     },
     {
-      "text": "{{fact:join.condition}}です。",
-      "source": "[facts.md] join.condition"
+      "text": "回数券を使えるのは、購入したご本人だけです。",
+      "source": "[一次情報URL] https://therev-lab.com/terms.html"
     },
     {
-      "text": "ボクシングの回数券には、入会金はかかりません。",
+      "text": "買う前に、通えるペースを考えておくと安心です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ボクシングの回数券は、入会金がかかりません。",
       "source": "[一次情報URL] https://therev-lab.com/price.html"
+    },
+    {
+      "text": "{{fact:join.condition}}が対象です。",
+      "source": "[facts.md] join.condition"
     },
     {
       "text": "どちらの券にするかは、通える回数から",
       "source": "[事実なし]"
     },
     {
-      "text": "5回券は6ヶ月あるので、月1回通えば期限内に使い切れます。",
+      "text": "月1回通う場合、5回券は6ヶ月なので通えない月が1回あっても届きます。",
       "source": "[一次情報URL] https://therev-lab.com/price.html"
     },
     {
-      "text": "10回券も1年あるので、月1回で届きます。",
+      "text": "10回券は1年なので、通えない月が2回あっても届く計算です。",
       "source": "[一次情報URL] https://therev-lab.com/price.html"
     },
     {
@@ -103,7 +103,7 @@
       "source": "[一次情報URL] https://therev-lab.com/price.html"
     },
     {
-      "text": "初回体験は、ミット打ちから",
+      "text": "初回体験からミット打ち",
       "source": "[事実なし]"
     },
     {
@@ -119,12 +119,12 @@
       "source": "[facts.md] boxing.rental"
     },
     {
-      "text": "とはいえ、フォームが整っていない段階で、いきなり強く打つことはしません。",
+      "text": "足の位置や構えを一対一で確認しながら進め、フォームが整っていない段階でいきなり強く打つことはしません。",
       "source": "[一次情報URL] https://therev-lab.com/blog/boxing-beginner-scared-before-mitt-training/"
     },
     {
-      "text": "足の位置や構えを一対一で確認しながら進めます。",
-      "source": "[一次情報URL] https://therev-lab.com/blog/boxing-beginner-scared-before-mitt-training/"
+      "text": "初めてでも、基本を確かめながら打つ楽しさに触れられます。",
+      "source": "[事実なし]"
     },
     {
       "text": "打ち合いが怖い方は[ボクシングは怖そう…運動初心者でも始められる？",
@@ -143,7 +143,7 @@
       "source": "[事実なし]"
     },
     {
-      "text": "変更やキャンセルは、{{fact:cancel.deadline}}に、{{fact:cancel.channel}}で受け付けます。",
+      "text": "予約の変更やキャンセルは、{{fact:cancel.deadline}}に、{{fact:cancel.channel}}で受け付けます。",
       "source": "[facts.md] cancel.deadline, cancel.channel"
     },
     {
@@ -151,7 +151,15 @@
       "source": "[facts.md] cancel.late"
     },
     {
-      "text": "なお、{{fact:cancel.trial_fee}}。",
+      "text": "{{fact:policy.noshow}}。",
+      "source": "[facts.md] policy.noshow"
+    },
+    {
+      "text": "初回の体験予約については、別の扱いです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:cancel.trial_fee}}。",
       "source": "[facts.md] cancel.trial_fee"
     },
     {
@@ -191,7 +199,7 @@
       "source": "[事実なし]"
     },
     {
-      "text": "運動中に胸の痛み、動悸、めまいやふらつき、冷や汗、いつもと違う強い疲れなどを感じたら、直ちに中止してください。",
+      "text": "運動中に胸の痛み、動悸、めまいやふらつき、強い空腹感やふるえ、冷や汗、関節や筋肉の強い痛み、いつもと違う強い疲れなどを感じたら、直ちに中止してください。",
       "source": "[一次情報URL] https://kennet.mhlw.go.jp/information/information/exercise/s-00-008.html"
     },
     {
@@ -203,12 +211,12 @@
       "source": "[事実なし]"
     },
     {
-      "text": "来月の予定を開いて、ボクシングに使えそうな日を2つ探してみてください。",
+      "text": "予定を開いて、営業時間内で行けそうな日を1つ選んでみてください。",
       "source": "[事実なし]"
     },
     {
-      "text": "2つ見つからなくても、1つあれば体験の予約はできます。",
-      "source": "[事実なし]"
+      "text": "その日の体験の空きは、[予約画面]({{fact:booking.url}})で確認できます。",
+      "source": "[facts.md] booking.url"
     },
     {
       "text": "{{fact:name.short}}では、その日の動きや疲れの様子を見ながら内容を調整します。",
@@ -227,11 +235,11 @@
       "source": "[一次情報URL] https://kennet.mhlw.go.jp/information/information/exercise/s-00-008.html"
     },
     {
-      "text": "毎週じゃなくても、",
+      "text": "回数券で、",
       "source": "[事実なし]"
     },
     {
-      "text": "ミットは打てる。",
+      "text": "ミット打ち。",
       "source": "[事実なし]"
     },
     {
@@ -247,8 +255,12 @@
       "source": "[facts.md] name.short, boxing.ticket5, boxing.ticket10"
     },
     {
-      "text": "期限は{{fact:boxing.expiry}}なので、月1回のペースでも期限内に使い切れる計算です。",
+      "text": "期限は、{{fact:boxing.expiry}}。",
       "source": "[facts.md] boxing.expiry"
+    },
+    {
+      "text": "月1回のペースでも期限内に使い切れる計算です。",
+      "source": "[一次情報URL] https://therev-lab.com/price.html"
     },
     {
       "text": "初回体験は{{fact:trial.boxing_minutes}}で{{fact:trial.price}}。",
@@ -269,6 +281,7 @@
   ],
   "claim_origin_notes": {
     "calc": "1回あたり5,940円・5,500円と「月1回で使い切れる」は正本の料金と期限からの計算。券の選び方の目安と「予定を2つ探す」は編集上の提案で、店長の発言ではない。",
-    "reuse": "フォームと打ち方の説明は公開済み記事 boxing-beginner-scared-before-mitt-training の記載。"
+    "reuse": "フォームと打ち方の説明は公開済み記事 boxing-beginner-scared-before-mitt-training の記載。",
+    "review": "2026-12-03: 2名採点(読者71・出典LLMO78)を受けて改稿。規約第19・22条の内容を追記。券の選び方の目安と「行けそうな日を1つ選ぶ」は編集上の提案で、price.htmlの記載や店長の発言ではない(料金と期限の計算のみ出典あり)。"
   }
 }

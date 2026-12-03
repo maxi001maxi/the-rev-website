@@ -3,7 +3,7 @@
   "article_title": "奈良でボクシングを始めたい。毎週通えるか不安な人の回数券の選び方",
   "category_label": "BOXING",
   "column_label": "COLUMN",
-  "image_headline_short": "毎週じゃなくても、\nミットは打てる。",
+  "image_headline_short": "回数券で、\nミット打ち。",
   "image_style_template": "rev-column-reference-v2",
   "policy_revision": "editorial-thumbnail-v2.4",
   "layout_template_id": "rev-column-v24-fixed-overlay-v1",
@@ -12,22 +12,22 @@
   "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-boxing-20260924\",\"source_sha256\":\"004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090\",\"scene_type\":\"before_start\",\"location_type\":\"boxing_area\",\"human_action\":\"boxing_stance\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"safe_first_step\",\"article_intent\":\"boxing_start\",\"required_equipment\":[],\"subject_zone\":\"boxing_area\",\"article_specific_directive\":\"\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.3333333333333333,\"matches\":[{\"slug\":\"strength-training-rest-day-needed\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"nara-weekend-personal-gym-hours-before-booking\",\"score\":0.16666666666666666,\"equal\":[\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-room-denba-combined-rest\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-slow-repetition-tempo\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-between-sets\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"post-workout-recovery-methods-evidence\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"boxing-vs-strength-training-for-diet\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"muscle-soreness-should-i-train\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"workout-after-meal-timing\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-capsule-vs-room\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"personal-gym-posture-check\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"24-hour-gym-workout-menu-consultation\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090\",\"primary_location\":\"boxing_area\",\"subject_zone\":\"boxing_area\",\"visible_equipment\":[{\"object\":\"boxing_gloves\",\"zone\":\"boxing_area\"},{\"object\":\"boxing_mitt\",\"zone\":\"boxing_area\"}],\"allowed_generated_actions\":[\"prepare\",\"boxing_stance\",\"rest\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"boxing_start\"],\"verification\":{\"method\":\"source image visual inspection + canonical scoped registry\",\"verified_at\":\"2026-10-07\",\"note\":\"Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry.\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be boxing_stance in boxing_area; visual role safe_first_step.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
   "generated_customer_count": 1,
   "customer_presentation": "female",
-  "generated_scene_path": "assets/images/editorial-generated/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-scene.png",
+  "generated_scene_path": "assets/images/editorial-generated/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2-scene.png",
   "style_references": [
     "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
     "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
   ],
   "render_version": "rev-column-reference-v2.3-hybrid",
   "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
-  "asset_version": "reference-v26-grounded-auto-boxing-20260924-f91bf90b",
-  "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b.jpg",
-  "og_image": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b.jpg",
-  "gbp_image": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b.jpg",
+  "asset_version": "reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2",
+  "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
+  "og_image": "assets/images/blog/og/og-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
+  "gbp_image": "assets/images/gbp/gbp-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.jpg",
   "gbp_image_required": true,
   "gbp_image_width": 1200,
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
-  "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b.json",
+  "qa_report_path": "editorial/image-qa/nara-boxing-ticket-irregular-schedule-reference-v26-grounded-auto-boxing-20260924-f91bf90b-r2.json",
   "generation_model": "gpt-image-hybrid",
   "qa_model": "gpt-5.6-sol-visual-qc",
   "publish_requires_human_approval": true,
@@ -596,5 +596,6 @@
       "female"
     ]
   },
-  "max_generation_attempts": 3
+  "max_generation_attempts": 3,
+  "status": "PREPARING"
 }
