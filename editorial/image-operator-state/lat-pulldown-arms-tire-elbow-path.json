@@ -1,0 +1,15 @@
+{
+  "slug": "lat-pulldown-arms-tire-elbow-path",
+  "status": "READY_CANDIDATE",
+  "attempts_total": 3,
+  "max_attempts": 3,
+  "job_path": "editorial/hybrid-image-jobs/lat-pulldown-arms-tire-elbow-path.json",
+  "generated_scene_path": "assets/images/editorial-generated/lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2-scene.png",
+  "thumbnail": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg",
+  "og_image": "assets/images/blog/og/og-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg",
+  "gbp_image": "assets/images/gbp/gbp-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg",
+  "qa_report_path": "editorial/image-qa/lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.json",
+  "asset_version": "reference-v26-grounded-4387-75-20261205-work-r2",
+  "actual_operator": "ChatGPT Work built-in generation and visual review plus GitHub Actions renderer and tests (47461888178)",
+  "updated_at": "2026-12-05T01:38:01.387Z"
+}
