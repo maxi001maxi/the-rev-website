@@ -1,0 +1,19 @@
+{
+  "slug": "lat-pulldown-arms-tire-elbow-path",
+  "article_title": "背中の筋トレで腕が先に疲れる？ バーより肘を見るラットプルダウン",
+  "category_label": "TRAINING",
+  "column_label": "COLUMN",
+  "image_headline_short": "腕から疲れる\n肘を見てみる",
+  "asset_version": "reference-v26-grounded-floor-rack-window-20261205-work-r1",
+  "background_source": {
+    "drive_file_id": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
+    "origin_video_file_id": "",
+    "origin_video_file_name": "",
+    "frame_position_ratio": null,
+    "selection_reason": "実店舗の窓際トレーニング区画で、器具に触れず座って肘の位置を確かめる。直近4件とは異なる出所の登録済み写真。",
+    "treatment": "real THE REV source, ChatGPT built-in image reference edit; preserve window, bench and rack context"
+  },
+  "scene_intent": "一人の女性顧客役が実店舗のベンチに座り、器具を握る前に、空の手を上げて上腕と肘の位置を見比べる。使っていない器具は背景。",
+  "generated_customer_count": 1,
+  "customer_presentation": "female"
+}

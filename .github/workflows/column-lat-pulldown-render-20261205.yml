@@ -1,0 +1,56 @@
+name: Render and test Dec 5 column media
+on:
+  push:
+    branches: [work/column-20261205-lat-render]
+    paths: ['.github/workflows/column-lat-pulldown-render-20261205.yml']
+permissions:
+  contents: write
+concurrency:
+  group: column-lat-pulldown-render-20261205
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 17
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Browser and CJK fonts
+        run: |
+          npx playwright install --with-deps chromium
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+      - name: Compile the manual scene and render the canonical overlay
+        run: |
+          npm run image:compile-job -- editorial/prepublication/2026-12-05-lat-pulldown/IMAGE_REQUEST.json
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const path = 'editorial/hybrid-image-jobs/lat-pulldown-arms-tire-elbow-path.json';
+          const job = JSON.parse(fs.readFileSync(path, 'utf8'));
+          job.generated_scene_path = 'assets/images/editorial-generated/lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-floor-rack-window-20261205-work-r1-scene.png';
+          job.generation_model = 'chatgpt-built-in-recovered-existing-image';
+          job.content_reference = 'assets/images/editorial-sources/floor-rack-window-IMG1311-20261119.jpg';
+          job.typography_emphasis_text = '肘';
+          fs.writeFileSync(path, JSON.stringify(job, null, 2) + '\n');
+          JS
+          npm run image:render-hybrid-overlay -- editorial/hybrid-image-jobs/lat-pulldown-arms-tire-elbow-path.json
+      - name: Editorial image tests
+        run: |
+          npm run test:editorial-images
+          npm run test:thumbnail-typography
+          npm run test:thumbnail-typography-browser
+      - name: Preserve three review files and render evidence
+        run: |
+          set -eu
+          p=lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-floor-rack-window-20261205-work-r1
+          test -s assets/images/blog/thumb-$p.jpg
+          test -s assets/images/blog/og/og-$p.jpg
+          test -s assets/images/gbp/gbp-$p.jpg
+          sha256sum assets/images/blog/thumb-$p.jpg assets/images/blog/og/og-$p.jpg assets/images/gbp/gbp-$p.jpg > editorial/prepublication/2026-12-05-lat-pulldown/IMAGE_SHA256.txt
+          git add -- editorial/hybrid-image-jobs/lat-pulldown-arms-tire-elbow-path.json assets/images/blog/thumb-$p.jpg assets/images/blog/og/og-$p.jpg assets/images/gbp/gbp-$p.jpg editorial/prepublication/2026-12-05-lat-pulldown/IMAGE_SHA256.txt
+          git -c user.name='THE REV Editorial CI' -c user.email='actions@users.noreply.github.com' commit -m 'Render and test Dec 5 column images'
+          git push origin HEAD:refs/heads/work/column-20261205-lat-render
