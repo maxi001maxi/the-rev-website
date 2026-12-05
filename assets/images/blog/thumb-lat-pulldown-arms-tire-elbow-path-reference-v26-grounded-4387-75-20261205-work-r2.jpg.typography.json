@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "lat-pulldown-arms-tire-elbow-path",
+  "asset_version": "reference-v26-grounded-4387-75-20261205-work-r2",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "腕から疲れる",
+        "肘を見よう"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9093155063759711,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        78,
+        102.97029702970298
+      ],
+      "focus_line": 1,
+      "focus_text": "肘を見よう",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9980043398180901,
+      "block_area_ratio": 0.14138317807581907,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.3359375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8862745098039215,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.933147579685566,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 214,
+          "right": 536.6875,
+          "bottom": 326,
+          "width": 472.6875
+        },
+        {
+          "left": 64,
+          "top": 315.359375,
+          "right": 582.75,
+          "bottom": 463.359375,
+          "width": 518.75
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg",
+      "asset_sha256": "5ef62c55cae2f76259e01422a340b69dbfc74f3201db456b52fa2d54a88a81f7",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2-preview-320.jpg",
+          "sha256": "9541b1671bc30ff3a1bd6c8d1acd4f43182eef2d3ad6bf73a9eb043f3e01e6b2"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2-preview-400.jpg",
+          "sha256": "557a2297a409972ae4685308a484c75cd20435d94d2f4c526dfad03c38583d4c"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "腕から疲れる",
+        "肘を見よう"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9093155063759711,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        78,
+        102.97029702970298
+      ],
+      "focus_line": 1,
+      "focus_text": "肘を見よう",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9980043398180901,
+      "block_area_ratio": 0.15148197650980616,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.3359375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8862745098039215,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.933147579685566,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 192,
+          "right": 536.6875,
+          "bottom": 304,
+          "width": 472.6875
+        },
+        {
+          "left": 64,
+          "top": 293.359375,
+          "right": 582.75,
+          "bottom": 441.359375,
+          "width": 518.75
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg",
+      "asset_sha256": "a48ca78c3271ffb93d22c16a699493fa8195dee6415430075573108ea1424a5d",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2-preview-320.jpg",
+          "sha256": "faaf1f61b98275dbff641fcba9c9a81708d2e7ab0d3875b58cb3503891b27052"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2-preview-400.jpg",
+          "sha256": "254149eca21fc4bd36ba478adae19b6177bc86d8d8888822488d540e218efb13"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "腕から疲れる",
+        "肘を見よう"
+      ],
+      "text_preserved": true,
+      "font_size": 67,
+      "font_size_at_320": 17.866666666666667,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9232804314561425,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        67,
+        87.12871287128714
+      ],
+      "focus_line": 1,
+      "focus_text": "肘を見よう",
+      "focus_scale": 1.3004285503177184,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9977994985777874,
+      "block_area_ratio": 0.0782978116948219,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432.3046875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 325,
+          "right": 466.03125,
+          "bottom": 421,
+          "width": 406.03125
+        },
+        {
+          "left": 60,
+          "top": 417.03125,
+          "right": 498.90625,
+          "bottom": 542.03125,
+          "width": 438.90625
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg",
+      "asset_sha256": "3ee761f4dcae3b486aa37e19bc74c01d7205afb8a4561f315284a2e067095489",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2-preview-320.jpg",
+          "sha256": "e419ffa46a74358d4a5348a542a0adba28df9dc6dc7014badfe2a64513b39f1a"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2-preview-400.jpg",
+          "sha256": "15c4069956b8cec8b8666c1c39a3186a9bd1f4bc67e6baf5807f71f659be1b25"
+        }
+      }
+    }
+  }
+}
