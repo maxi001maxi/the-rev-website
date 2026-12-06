@@ -1,0 +1,592 @@
+{
+  "slug": "denba-health-gymnast-mat-the-rev",
+  "article_title": "金メダルの体操選手が「手放せない」と言うマット「DENBA」。新大宮にあります",
+  "category_label": "RECOVERY",
+  "column_label": "COLUMN",
+  "image_headline_short": "金メダルの人が、\n手放さない一枚。",
+  "image_style_template": "rev-column-reference-v2",
+  "policy_revision": "editorial-thumbnail-v2.4",
+  "layout_template_id": "rev-column-v24-fixed-overlay-v1",
+  "design_revision": "editorial-thumbnail-v2.6-human-first",
+  "layout_variant": "human-first-v1",
+  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-denba-20260924\",\"source_sha256\":\"ad6815de0c7fc7b9bc72b7ab387941aec5f708f2a1e986d885a4eacaedf79e16\",\"scene_type\":\"equipment_orientation\",\"location_type\":\"reception\",\"human_action\":\"observing_real_equipment\",\"composition_type\":\"close_action_portrait\",\"visual_role\":\"component_relationship\",\"article_intent\":\"equipment_explanation\",\"required_equipment\":[\"denba_device\"],\"subject_zone\":\"reception\",\"article_specific_directive\":\"\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.3333333333333333,\"matches\":[{\"slug\":\"lat-pulldown-arms-tire-elbow-path\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"nara-boxing-ticket-irregular-schedule\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-day-needed\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"nara-weekend-personal-gym-hours-before-booking\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"human_action\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-room-denba-combined-rest\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"strength-training-slow-repetition-tempo\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-between-sets\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"post-workout-recovery-methods-evidence\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"boxing-vs-strength-training-for-diet\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"muscle-soreness-should-i-train\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"workout-after-meal-timing\",\"score\":0.3333333333333333,\"equal\":[\"location_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"oxygen-capsule-vs-room\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"ad6815de0c7fc7b9bc72b7ab387941aec5f708f2a1e986d885a4eacaedf79e16\",\"primary_location\":\"reception\",\"subject_zone\":\"reception\",\"visible_equipment\":[{\"object\":\"denba_device\",\"zone\":\"reception\"}],\"allowed_generated_actions\":[\"prepare\",\"rest\",\"observing_real_equipment\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"recovery\",\"equipment_explanation\"],\"verification\":{\"method\":\"source image visual inspection + multimodal production QA\",\"verified_at\":\"2026-10-10\",\"note\":\"Production QA independently recognized denba_device@reception in both source and generated scene. Canonical location corrected from recovery_area to reception; source bytes unchanged.\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be observing_real_equipment in reception; visual role component_relationship.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
+  "generated_customer_count": 1,
+  "customer_presentation": "male",
+  "generated_scene_path": "assets/images/editorial-generated/denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-scene.png",
+  "style_references": [
+    "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
+    "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
+  ],
+  "render_version": "rev-column-reference-v2.3-hybrid",
+  "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
+  "asset_version": "reference-v26-grounded-auto-denba-20260924-78e24e66",
+  "thumbnail": "assets/images/blog/thumb-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66.jpg",
+  "og_image": "assets/images/blog/og/og-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66.jpg",
+  "gbp_image": "assets/images/gbp/gbp-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66.jpg",
+  "gbp_image_required": true,
+  "gbp_image_width": 1200,
+  "gbp_image_height": 900,
+  "gbp_image_aspect_ratio": "4:3",
+  "qa_report_path": "editorial/image-qa/denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66.json",
+  "generation_model": "gpt-image-hybrid",
+  "qa_model": "gpt-5.6-sol-visual-qc",
+  "publish_requires_human_approval": true,
+  "policy": {
+    "generated_customer_allowed": true,
+    "generated_customer_required": true,
+    "generated_customer_default_count": 1,
+    "generated_customer_max_count": 1,
+    "customer_presentation": "male",
+    "human_visual_attention_share_target": "60-70%",
+    "background_role": "secondary-recognizable-the-rev-soft-blur",
+    "facility_only_thumbnail_forbidden": true,
+    "fixed_overlay_required": true,
+    "gbp_image_required": true,
+    "gbp_image_ratio": "4:3",
+    "layout_template_id": "rev-column-v24-fixed-overlay-v1",
+    "policy_revision": "editorial-thumbnail-v2.4",
+    "design_revision": "editorial-thumbnail-v2.6-human-first",
+    "layout_variant": "human-first-v1",
+    "trainer_present_forbidden": true,
+    "unknown_trainer_forbidden": true,
+    "non_customer_people_forbidden": true,
+    "customer_only_or_no_people_required": true,
+    "real_the_rev_background_required": true,
+    "scene_aware_integration_required_for_exercise": true,
+    "isolated_person_cutout_composite_forbidden_for_exercise": true,
+    "preferred_high_motion_model_class": "FLUX Kontext/Pro or equivalent scene-aware photoreal editor",
+    "unavailable_high_motion_provider_policy": "simplify scene or keep PREPARING; never silently accept a cutout composite",
+    "realism_qc_version": "v1",
+    "source_scope": "specified-drive-root-only",
+    "drive_root_folder_id": "1I2qrLVBSlnC035b6U6z76dtyHXNc-6iG",
+    "recent_reference_window": 4,
+    "selection_policy": "relevance-first-lineage-recency-v2",
+    "publish_boundary": "REVIEW_AND_PUBLISH",
+    "scene_plausibility_version": "the-rev-scene-plausibility-v1"
+  },
+  "background_source": {
+    "drive_file_id": "13lMHSE0-VX5X7ECMNX3xgkUJBufngVuE",
+    "cached_frame_drive_file_id": "",
+    "origin_video_file_id": "",
+    "origin_video_file_name": "AI_SOURCE_photo-solution-denba_20260924.jpg",
+    "frame_position_ratio": null,
+    "selection_reason": "THE REV.公式実写と一致する唯一の検証済みDENBA本体ソース。構成・役割説明では無関係な回復背景より実機の事実性を優先する。",
+    "treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed"
+  },
+  "scene_plausibility_version": "the-rev-scene-plausibility-v1",
+  "scene_grounding_version": "the-rev-source-scene-v1",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-denba-20260924",
+    "source_sha256": "ad6815de0c7fc7b9bc72b7ab387941aec5f708f2a1e986d885a4eacaedf79e16",
+    "scene_type": "equipment_orientation",
+    "location_type": "reception",
+    "human_action": "observing_real_equipment",
+    "composition_type": "close_action_portrait",
+    "visual_role": "component_relationship",
+    "article_intent": "equipment_explanation",
+    "required_equipment": [
+      "denba_device"
+    ],
+    "subject_zone": "reception",
+    "article_specific_directive": "",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.3333333333333333,
+      "matches": [
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-boxing-ticket-irregular-schedule",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-rest-day-needed",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-weekend-personal-gym-hours-before-booking",
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "human_action"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "oxygen-room-denba-combined-rest",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-slow-repetition-tempo",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-rest-between-sets",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "post-workout-recovery-methods-evidence",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "boxing-vs-strength-training-for-diet",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "muscle-soreness-should-i-train",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "workout-after-meal-timing",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "oxygen-capsule-vs-room",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "source_scene_inventory": {
+    "version": "the-rev-source-scene-v1",
+    "source_sha256": "ad6815de0c7fc7b9bc72b7ab387941aec5f708f2a1e986d885a4eacaedf79e16",
+    "primary_location": "reception",
+    "subject_zone": "reception",
+    "visible_equipment": [
+      {
+        "object": "denba_device",
+        "zone": "reception"
+      }
+    ],
+    "allowed_generated_actions": [
+      "prepare",
+      "rest",
+      "observing_real_equipment"
+    ],
+    "forbidden_generated_objects": [
+      "medical_device",
+      "unverified_training_equipment"
+    ],
+    "suitable_article_intents": [
+      "recovery",
+      "equipment_explanation"
+    ],
+    "verification": {
+      "method": "source image visual inspection + multimodal production QA",
+      "verified_at": "2026-10-10",
+      "note": "Production QA independently recognized denba_device@reception in both source and generated scene. Canonical location corrected from recovery_area to reception; source bytes unchanged."
+    }
+  },
+  "automation": {
+    "mode": "unattended-github-actions-v1",
+    "require_complete_semantic_preflight": true,
+    "production_recovery_version": "v0.8.2",
+    "editorial_text_qc": null,
+    "source_registry": "editorial/automated-image-sources.json",
+    "selected_source_id": "the-rev-denba-20260924",
+    "source_repo_path": "assets/images/photo-solution-denba.jpg",
+    "recent_similarity_window": 4,
+    "recent_articles": [
+      {
+        "slug": "lat-pulldown-arms-tire-elbow-path",
+        "checkedAt": "2026-12-05T01:38:01.387Z",
+        "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+        "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+        "contentReference": "assets/images/editorial-source/drive/AI_FRAME_IMG_4387_75.jpg",
+        "assetVersion": "reference-v26-grounded-4387-75-20261205-work-r2",
+        "imageHeadlineShort": "腕から疲れる\n肘を見よう",
+        "customerPresentation": "female",
+        "articleTitle": "背中の筋トレで腕が先に疲れる？ バーより肘を見るラットプルダウン",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "close_action_portrait",
+          "visual_role": "movement_progress",
+          "article_intent": "readiness"
+        },
+        "thumbnail": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg"
+      },
+      {
+        "slug": "nara-boxing-ticket-irregular-schedule",
+        "checkedAt": "2026-12-03T06:23:42.180Z",
+        "driveFileId": "owner-chat-upload-20261203",
+        "originVideoFileId": "",
+        "contentReference": "drive://owner-chat-upload-20261203/boxing-studio-owner-upload-20261203.jpg",
+        "assetVersion": "reference-v26-grounded-boxing-studio-20261203-work-r1",
+        "imageHeadlineShort": "回数券で、\nミット打ち。",
+        "customerPresentation": "male",
+        "articleTitle": "奈良でボクシングを始めたい。毎週通えるか不安な人の回数券の選び方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "boxing_area",
+          "human_action": "boxing_stance",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "safe_first_step",
+          "article_intent": "boxing_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg"
+      },
+      {
+        "slug": "strength-training-rest-day-needed",
+        "checkedAt": "2026-12-02T08:31:24.428Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2",
+        "imageHeadlineShort": "休む日も、\n筋トレのうち。",
+        "customerPresentation": "male",
+        "articleTitle": "筋トレの休息日は必要？週に何日休むか、迷ったときの決め方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.jpg"
+      },
+      {
+        "slug": "nara-weekend-personal-gym-hours-before-booking",
+        "checkedAt": "2026-12-01T02:04:09.390Z",
+        "driveFileId": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
+        "originVideoFileId": "",
+        "contentReference": "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-window-202611-389bb558",
+        "imageHeadlineShort": "土日に通える、\nジムを探す人へ。",
+        "customerPresentation": "female",
+        "articleTitle": "平日は通えない人へ。奈良で土日に通うパーソナルジム、選ぶ前に見る4つ",
+        "sceneFingerprint": {
+          "scene_type": "equipment_orientation",
+          "location_type": "training_area",
+          "human_action": "observing_real_equipment",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "safe_first_step",
+          "article_intent": "facility_selection"
+        },
+        "thumbnail": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558.jpg"
+      }
+    ],
+    "recent_semantic_articles": [
+      {
+        "slug": "lat-pulldown-arms-tire-elbow-path",
+        "checkedAt": "2026-12-05T01:38:01.387Z",
+        "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+        "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+        "contentReference": "assets/images/editorial-source/drive/AI_FRAME_IMG_4387_75.jpg",
+        "assetVersion": "reference-v26-grounded-4387-75-20261205-work-r2",
+        "imageHeadlineShort": "腕から疲れる\n肘を見よう",
+        "customerPresentation": "female",
+        "articleTitle": "背中の筋トレで腕が先に疲れる？ バーより肘を見るラットプルダウン",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "close_action_portrait",
+          "visual_role": "movement_progress",
+          "article_intent": "readiness"
+        },
+        "thumbnail": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg"
+      },
+      {
+        "slug": "nara-boxing-ticket-irregular-schedule",
+        "checkedAt": "2026-12-03T06:23:42.180Z",
+        "driveFileId": "owner-chat-upload-20261203",
+        "originVideoFileId": "",
+        "contentReference": "drive://owner-chat-upload-20261203/boxing-studio-owner-upload-20261203.jpg",
+        "assetVersion": "reference-v26-grounded-boxing-studio-20261203-work-r1",
+        "imageHeadlineShort": "回数券で、\nミット打ち。",
+        "customerPresentation": "male",
+        "articleTitle": "奈良でボクシングを始めたい。毎週通えるか不安な人の回数券の選び方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "boxing_area",
+          "human_action": "boxing_stance",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "safe_first_step",
+          "article_intent": "boxing_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg"
+      },
+      {
+        "slug": "strength-training-rest-day-needed",
+        "checkedAt": "2026-12-02T08:31:24.428Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2",
+        "imageHeadlineShort": "休む日も、\n筋トレのうち。",
+        "customerPresentation": "male",
+        "articleTitle": "筋トレの休息日は必要？週に何日休むか、迷ったときの決め方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.jpg"
+      },
+      {
+        "slug": "nara-weekend-personal-gym-hours-before-booking",
+        "checkedAt": "2026-12-01T02:04:09.390Z",
+        "driveFileId": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
+        "originVideoFileId": "",
+        "contentReference": "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-window-202611-389bb558",
+        "imageHeadlineShort": "土日に通える、\nジムを探す人へ。",
+        "customerPresentation": "female",
+        "articleTitle": "平日は通えない人へ。奈良で土日に通うパーソナルジム、選ぶ前に見る4つ",
+        "sceneFingerprint": {
+          "scene_type": "equipment_orientation",
+          "location_type": "training_area",
+          "human_action": "observing_real_equipment",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "safe_first_step",
+          "article_intent": "facility_selection"
+        },
+        "thumbnail": "assets/images/blog/thumb-nara-weekend-personal-gym-hours-before-booking-reference-v26-grounded-auto-floor-rack-window-202611-389bb558.jpg"
+      },
+      {
+        "slug": "oxygen-room-denba-combined-rest",
+        "checkedAt": "2026-11-28T08:27:36.174Z",
+        "driveFileId": "1KrgQnCXaFQ-uTOcPp3lpTjxSVTNVMs6c",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-oxyroom.jpg",
+        "assetVersion": "reference-v26-oxydenba-20261128-work-r1",
+        "imageHeadlineShort": "二つのケアを、\n一度に。",
+        "customerPresentation": "male",
+        "articleTitle": "酸素ルームとDENBA。ふたつを一緒に使う休み方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "recovery_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "first_visit_reassurance",
+          "article_intent": "recovery"
+        },
+        "thumbnail": "assets/images/blog/thumb-oxygen-room-denba-combined-rest-reference-v26-oxydenba-20261128-work-r1.jpg"
+      },
+      {
+        "slug": "strength-training-slow-repetition-tempo",
+        "checkedAt": "2026-11-28T01:10:21.241Z",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg",
+        "assetVersion": "reference-v26-tempo-20261128-work-r4",
+        "imageHeadlineShort": "下ろすときも、\n丁寧に。",
+        "customerPresentation": "female",
+        "articleTitle": "筋トレはゆっくり動かすほど効く？「下ろす動作」で見直したいこと",
+        "sceneFingerprint": {
+          "scene_type": "exercise",
+          "location_type": "training_area",
+          "human_action": "strength_exercise",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "training_execution",
+          "article_intent": "training_execution"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-slow-repetition-tempo-reference-v26-tempo-20261128-work-r4.jpg"
+      },
+      {
+        "slug": "strength-training-rest-between-sets",
+        "checkedAt": "2026-11-26T07:07:01.712Z",
+        "driveFileId": "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/editorial-sources/floor-rack-low-IMG1310-20261119.jpg",
+        "assetVersion": "reference-v26-rest-sets-20261126-work-r1",
+        "imageHeadlineShort": "セット間、\n何分休む？",
+        "customerPresentation": "male",
+        "articleTitle": "筋トレのセット間は何分休む？次のセットの質で決める休憩時間",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "visual_role": "checking_readiness",
+          "human_action": "rest",
+          "location_type": "training_area",
+          "article_intent": "training_execution",
+          "composition_type": "close_action_portrait"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-rest-between-sets-reference-v26-rest-sets-20261126-work-r1.jpg"
+      },
+      {
+        "slug": "post-workout-recovery-methods-evidence",
+        "checkedAt": "2026-11-24T08:32:37.789Z",
+        "driveFileId": "1rhKsDmdGHlvyj9HqsD2vXrgBumJnKQg8",
+        "originVideoFileId": "",
+        "contentReference": "drive://1rhKsDmdGHlvyj9HqsD2vXrgBumJnKQg8/AI_SOURCE_photo-solution-oxyroom_20260924.jpg",
+        "assetVersion": "reference-v26-grounded-auto-oxy-solution-20260924-6fd59b2c",
+        "imageHeadlineShort": "筋トレ後の回復\n効くのはどれ？",
+        "customerPresentation": "female",
+        "articleTitle": "筋トレ後の回復方法、効果が確かめられているのはどれ？研究から整理",
+        "sceneFingerprint": {
+          "scene_type": "recovery_transition",
+          "location_type": "recovery_area",
+          "human_action": "rest",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "recovery_time",
+          "article_intent": "recovery"
+        },
+        "thumbnail": "assets/images/blog/thumb-post-workout-recovery-methods-evidence-reference-v26-grounded-auto-oxy-solution-20260924-6fd59b2c.jpg"
+      },
+      {
+        "slug": "boxing-vs-strength-training-for-diet",
+        "checkedAt": "2026-11-19T04:54:15.561Z",
+        "driveFileId": "1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh",
+        "originVideoFileId": "",
+        "contentReference": "drive://1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh/IMG_1302.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-reception-denba-20261119-9bc9b708",
+        "imageHeadlineShort": "入口は、\n続くほうから。",
+        "customerPresentation": "male",
+        "articleTitle": "ボクシングと筋トレ、ダイエットにはどっち？目的と続けやすさで選ぶ",
+        "sceneFingerprint": {
+          "scene_type": "personal_choice",
+          "location_type": "reception",
+          "human_action": "compare_notes",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "deciding_own_start",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-boxing-vs-strength-training-for-diet-reference-v26-grounded-auto-reception-denba-20261119-9bc9b708.jpg"
+      },
+      {
+        "slug": "muscle-soreness-should-i-train",
+        "checkedAt": "2026-11-17T09:58:24.928Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-5a8f5924",
+        "imageHeadlineShort": "筋肉痛の日は、\nまず痛みを確かめる。",
+        "customerPresentation": "female",
+        "articleTitle": "筋肉痛があるとき、筋トレは休むべき？部位を変える目安",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "rest",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-muscle-soreness-should-i-train-reference-v26-grounded-auto-evolgear-20260922-5a8f5924.jpg"
+      },
+      {
+        "slug": "workout-after-meal-timing",
+        "checkedAt": "2026-11-17T07:45:44.798688Z",
+        "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-lobby.jpg",
+        "assetVersion": "reference-v26-banana-20261117-r3",
+        "imageHeadlineShort": "食後の筋トレは\n何時間後？",
+        "customerPresentation": "male",
+        "articleTitle": "食後すぐに筋トレしていい？食事の量と運動までの時間の考え方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "reception",
+          "human_action": "prepare",
+          "composition_type": "close_action_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-workout-after-meal-timing-reference-v26-banana-20261117-r3.jpg"
+      },
+      {
+        "slug": "oxygen-capsule-vs-room",
+        "checkedAt": "2026-11-15T01:48:31.310Z",
+        "driveFileId": "1KrgQnCXaFQ-uTOcPp3lpTjxSVTNVMs6c",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-oxyroom.jpg",
+        "assetVersion": "reference-v26-grounded-oxycompare-20261115-work-r1",
+        "imageHeadlineShort": "広さで変わる、\n過ごし方。",
+        "customerPresentation": "female",
+        "articleTitle": "酸素カプセルと酸素ルームは何が違う？初めて選ぶときの確認ポイント",
+        "sceneFingerprint": {
+          "scene_type": "equipment_orientation",
+          "location_type": "recovery_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "facility_inspection",
+          "article_intent": "recovery"
+        },
+        "thumbnail": "assets/images/blog/thumb-oxygen-capsule-vs-room-reference-v26-grounded-oxycompare-20261115-work-r1.jpg"
+      }
+    ],
+    "repeated_due_to_relevance": false,
+    "repeat_distance": null,
+    "recent_thumbnail_copy_window": 25,
+    "recent_thumbnail_headlines": [
+      "腕から疲れる\n肘を見よう",
+      "回数券で、\nミット打ち。",
+      "回数券で、\nミット打ち。",
+      "休む日も、\n筋トレのうち。",
+      "休む日も、\n筋トレのうち。",
+      "土日に通える、\nジムを探す人へ。",
+      "休みの日の、\n予約の前に。",
+      "二つのケアを、\n一度に。",
+      "下ろすときも、\n丁寧に。",
+      "セット間、\n何分休む？",
+      "筋トレ後の回復\n効くのはどれ？",
+      "入口は、\n続くほうから。",
+      "筋肉痛の日は、\nまず痛みを確かめる。",
+      "食後の筋トレは\n何時間後？",
+      "広さで変わる、\n過ごし方。",
+      "姿勢から、\n鍛え方を考える。",
+      "今のジムで、\n迷わず進める。",
+      "DENBA Health\n休息をケアに。",
+      "デンバで、\n休息をケアに。",
+      "研究結果、\nどう読む？",
+      "種目の順番、\n目的から。",
+      "ジムのあと、\n出かけよう。",
+      "筋トレの呼吸、いつ吐く。",
+      "完全予約制と、\n貸切の違い。",
+      "グローブは、\n借りて始められる。"
+    ],
+    "recent_customer_presentations": [
+      "female",
+      "male",
+      "female",
+      "male",
+      "male",
+      "female"
+    ]
+  },
+  "max_generation_attempts": 3
+}

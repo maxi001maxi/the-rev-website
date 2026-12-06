@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-06T05:01:12.818Z",
+  "updating": null,
+  "mode": "warn",
+  "run": "manual",
+  "completed": true,
+  "canon_source": "fallback",
+  "unresolved_placeholders": [],
+  "pass": true,
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "errors": [],
+  "warnings": [
+    "[ARTICLE.json:body_markdown] 金額の記述あり。店の事実でないこと、出典があることを確認: - 2回目からは 30分 3,300円／60分 5,500円／90分 7,700円"
+  ],
+  "facts_used": [
+    "access.parking",
+    "access.station",
+    "address.store",
+    "hours.closed",
+    "hours.weekday",
+    "hours.weekend",
+    "trial.price",
+    "trial.recovery_minutes",
+    "trial.slot_minutes"
+  ]
+}

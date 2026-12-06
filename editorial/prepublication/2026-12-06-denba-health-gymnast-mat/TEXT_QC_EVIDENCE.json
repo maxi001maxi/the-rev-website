@@ -1,0 +1,72 @@
+{
+  "content_id": "BLOG-20261206-denbagym",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "revision_r1": {
+    "scores": {
+      "reader": 65,
+      "source_llmo": 82
+    },
+    "fixed": [
+      "「水分に働きかけ」→メーカー原文寄りの「水分子を振動させて健康をサポート」",
+      "見出しの「自律神経に関わる記録」→「心拍の記録」",
+      "「座って1回の実験です」を追記",
+      "初回45分が「酸素ルーム＋デンバ」であることを明記",
+      "「土・日も予約できます」→「土・日も営業しています」"
+    ],
+    "not_done": [
+      "冒頭に料金・予約の結論を置く案は、店長が決めた「選手の話から入る」構成を優先して不採用",
+      "「睡眠・休息向けの健康マット」という言い換えは、医療機器でない製品の効能表示になるため不採用",
+      "「楽になるとは言い切れません」等の追記は、店長が決めた短さ・自信のある調子を優先して不採用",
+      "店長の自宅使用（目覚めの良さ）は店長の発言（2026-12-06）。公開ページでは裏付け不可。facts.md（予備の写し）に記録"
+    ],
+    "final_rescored": false
+  },
+  "pass": true,
+  "reviewer": "two separate subagent reviewers: reader 65/100, sources+LLMO 82/100; fixes applied afterwards, final text not re-scored",
+  "external_ai_api_calls": 0,
+  "total": 18,
+  "issues": [],
+  "source_unverified": false,
+  "checks20": {
+    "owner_topic_selected": true,
+    "owner_final_text_v11_approved": true,
+    "short_length_owner_requested": true,
+    "paragraph_whitespace": true,
+    "emoji_not_in_body": true,
+    "story_to_research_to_visit_flow": true,
+    "manufacturer_attribution": true,
+    "research_scope_stated_22_seated_once": true,
+    "hrv_not_sleep_or_fatigue_endpoint": true,
+    "no_efficacy_promise_by_store": true,
+    "athlete_attribution_matches_sponichi": true,
+    "no_invented_customer_or_owner_story": true,
+    "owner_home_use_marked_personal_opinion": true,
+    "price_verified": true,
+    "hours_address_from_facts": true,
+    "no_membership_required_verified": true,
+    "safety_and_not_medical_device_scoped": true,
+    "overlap_with_4_denba_posts_checked": true,
+    "reader_answer_in_lead": false,
+    "reader_visit_decision_strong": false
+  },
+  "owner_accepted_tradeoffs": [
+    "冒頭に料金・予約を置かず選手の話から入る（店長決定）",
+    "「楽になる」等の効能の言い切りはしない（医療機器でないため）"
+  ],
+  "body_sha256": "31692aaaaf2c4b683664ad66271a726da78a67f7874a5323d821c59810a41953",
+  "sources": [
+    "https://www.denba.co.jp/r-and-d",
+    "https://www.denba.co.jp/faq/health",
+    "https://www.sponichi.co.jp/entertainment/news/2024/08/02/kiji/20240801s00041000448000c.html",
+    "https://therev-lab.com/price.html",
+    "https://therev-lab.com/access.html",
+    "https://therev-lab.com/solution.html"
+  ]
+}
