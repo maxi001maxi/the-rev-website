@@ -1,0 +1,218 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "denba-health-gymnast-mat-the-rev",
+  "asset_version": "reference-v26-grounded-auto-denba-20260924-78e24e66-r2",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "金メダル選手が、",
+        "手放せない。"
+      ],
+      "text_preserved": true,
+      "font_size": 64,
+      "font_size_at_320": 17.066666666666666,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9950058513381055,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        64,
+        85.8085808580858
+      ],
+      "focus_line": 1,
+      "focus_text": "手放せない。",
+      "focus_scale": 1.3407590759075907,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9982142978889986,
+      "block_area_ratio": 0.1190540000190606,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.890625,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8901960784313725,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.979150214640286,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 234,
+          "right": 581.125,
+          "bottom": 326,
+          "width": 517.125
+        },
+        {
+          "left": 64,
+          "top": 320.671875,
+          "right": 582.625,
+          "bottom": 444.671875,
+          "width": 518.625
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.jpg",
+      "asset_sha256": "8dc9a64b1ea1c300b54ffa73e74af7248dec8c4256aea4afe0b99e1a0bde87ad",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2-preview-320.jpg",
+          "sha256": "23f37f8ba00302ce5d0351b9419712a3a6d58fc22d7f1da4173f72a46c3c278f"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2-preview-400.jpg",
+          "sha256": "c62309c00dd9a96fe4154998d9f8fe68b572cd369a0fefb09242121ccc7f6c48"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "金メダル選手が、",
+        "手放せない。"
+      ],
+      "text_preserved": true,
+      "font_size": 64,
+      "font_size_at_320": 17.066666666666666,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9950058513381055,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        64,
+        85.8085808580858
+      ],
+      "focus_line": 1,
+      "focus_text": "手放せない。",
+      "focus_scale": 1.3407590759075907,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9982142978889986,
+      "block_area_ratio": 0.1275578571632792,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 314.890625,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8901960784313725,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.979150214640286,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 211,
+          "right": 581.125,
+          "bottom": 303,
+          "width": 517.125
+        },
+        {
+          "left": 64,
+          "top": 297.671875,
+          "right": 582.625,
+          "bottom": 421.671875,
+          "width": 518.625
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.jpg",
+      "asset_sha256": "7204fc8dc887e33ee30a7f7c63225ade8841a56c443b9a25222b089281582ef8",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2-preview-320.jpg",
+          "sha256": "45096fec4449364b7cc2b91c2b007661feafb624cc84ba108dfedb35cb57bd89"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2-preview-400.jpg",
+          "sha256": "46d6f78eeb968f777ddcb1b21a83420df8324645e3c9a8195e3f9635c6051b8c"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "金メダル",
+        "選手が、",
+        "手放せない。"
+      ],
+      "text_preserved": true,
+      "font_size": 64,
+      "font_size_at_320": 17.066666666666666,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.5948112895344578,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        64,
+        105.41176470588235,
+        71.68
+      ],
+      "focus_line": 1,
+      "focus_text": "選手が、",
+      "focus_scale": 1.6470588235294117,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9854904529918324,
+      "block_area_ratio": 0.12446379424822773,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9098039215686274,
+      "fade_start": 516,
+      "fade_end": 635,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.213181538979519,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 266,
+          "right": 318.5625,
+          "bottom": 358,
+          "width": 258.5625
+        },
+        {
+          "left": 60,
+          "top": 351.671875,
+          "right": 484.1875,
+          "bottom": 502.671875,
+          "width": 424.1875
+        },
+        {
+          "left": 60,
+          "top": 494.71875,
+          "right": 493.875,
+          "bottom": 598.71875,
+          "width": 433.875
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.jpg",
+      "asset_sha256": "268207a881152e1887bcad3a7c2bec9417fc94de94d23b39291ffce88cf24ed3",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2-preview-320.jpg",
+          "sha256": "4cb7ac3f67d70985c3c02581759615571ae09b5faf6cebfb86c8b81a2d99530d"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2-preview-400.jpg",
+          "sha256": "5933f5990885917085f52ef5d2f79ae61ac2a4795725466cbf74f8076d30d0c5"
+        }
+      }
+    }
+  }
+}
