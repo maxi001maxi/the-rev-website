@@ -10,5 +10,7 @@
   "gbp_image": "assets/images/gbp/gbp-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.jpg",
   "qa_report_path": "editorial/image-qa/denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.json",
   "asset_version": "reference-v26-grounded-auto-denba-20260924-78e24e66-r2",
-  "updated_at": "2026-12-06T08:51:29.675Z"
+  "updated_at": "2026-12-06T08:51:29.675Z",
+  "xserver_verified": true,
+  "xserver_verified_at": "2026-12-06T08:51:44Z"
 }
