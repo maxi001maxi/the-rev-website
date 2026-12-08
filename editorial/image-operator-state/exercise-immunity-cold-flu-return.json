@@ -11,6 +11,7 @@
   "og_image": "assets/images/blog/og/og-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.jpg",
   "gbp_image": "assets/images/gbp/gbp-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.jpg",
   "qa_report_path": "editorial/image-qa/exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.json",
-  "xserver_verified": false,
-  "note": "2026-12-08 rule change re-evaluation of unchanged pixels; no new generation"
+  "xserver_verified": true,
+  "note": "2026-12-08 rule change re-evaluation of unchanged pixels; no new generation",
+  "xserver_verified_at": "2026-12-08T06:59:48Z"
 }
