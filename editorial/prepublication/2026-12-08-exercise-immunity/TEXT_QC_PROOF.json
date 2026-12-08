@@ -1,0 +1,13 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261208-immunity",
+  "body_sha256": "9b17a350e19b08501998ced6b2ad393d8f54fd3ccc2bf58a2b8662b73bcc5fcb",
+  "evidence_sha256": "01f3ff06cd6c383e0ca936b74c3d2312403f741b97a2dae3b50b55fd165f655a",
+  "pass": true,
+  "source_unverified": false,
+  "issues": [],
+  "total": 18,
+  "reviewer": "two separate subagent reviewers: reader 82/100, sources+LLMO 89/100; fixes applied afterwards, final text not re-scored",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-08T00:46:52.628Z"
+}
