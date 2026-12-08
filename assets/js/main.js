@@ -127,6 +127,18 @@
 
   /* ---------- 4. FAQ アコーディオン（ARIA 関連付け込み） ---------- */
   function initFaq() {
+    // TOPのFAQはネイティブ<details>。開いた時だけ送る。
+    Array.prototype.forEach.call(document.querySelectorAll('details[data-faq-id]'), function (item) {
+      item.addEventListener('toggle', function () {
+        if (item.open && typeof pushTrackingEvent === 'function') {
+          pushTrackingEvent('faq_open', {
+            faq_id: item.dataset.faqId,
+            faq_topic: item.dataset.faqTopic || 'unknown'
+          });
+        }
+      });
+    });
+
     var btns = document.querySelectorAll('.faq-q');
     if (!btns.length) return;
     Array.prototype.forEach.call(btns, function (btn, i) {
