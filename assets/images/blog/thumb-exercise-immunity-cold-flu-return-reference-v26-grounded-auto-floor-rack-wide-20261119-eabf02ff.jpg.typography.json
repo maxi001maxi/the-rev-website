@@ -1,0 +1,236 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "exercise-immunity-cold-flu-return",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "運動してれば、",
+        "風邪",
+        "ひかない？"
+      ],
+      "text_preserved": true,
+      "font_size": 73,
+      "font_size_at_320": 19.466666666666665,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.4963412612084256,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        73,
+        127.28205128205128,
+        86.14
+      ],
+      "focus_line": 1,
+      "focus_text": "風邪",
+      "focus_scale": 1.7435897435897436,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9911147390512319,
+      "block_area_ratio": 0.22699968894894917,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.3828125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 603,
+      "fade_end": 740,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 147,
+          "right": 580.125,
+          "bottom": 252,
+          "width": 516.125
+        },
+        {
+          "left": 64,
+          "top": 238.75,
+          "right": 320,
+          "bottom": 420.75,
+          "width": 256
+        },
+        {
+          "left": 64,
+          "top": 405.296875,
+          "right": 498.28125,
+          "bottom": 529.296875,
+          "width": 434.28125
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.jpg",
+      "asset_sha256": "1d539143462d209398afc5ae9b457c1b4358e00e33c0815f7573e82f06980d76",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff-preview-320.jpg",
+          "sha256": "5a4916d99e5c316056e90e55d3d10af7763645781853ae7ab6492ac386e9d634"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff-preview-400.jpg",
+          "sha256": "66a15f766cca500fdada31afa8461fa83661346f8c4b397cc616f1f7933f23e2"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "運動してれば、",
+        "風邪",
+        "ひかない？"
+      ],
+      "text_preserved": true,
+      "font_size": 73,
+      "font_size_at_320": 19.466666666666665,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.4963412612084256,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        73,
+        127.28205128205128,
+        86.14
+      ],
+      "focus_line": 1,
+      "focus_text": "風邪",
+      "focus_scale": 1.7435897435897436,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9911147390512319,
+      "block_area_ratio": 0.24321395244530267,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.3828125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 603,
+      "fade_end": 740,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 125,
+          "right": 580.125,
+          "bottom": 230,
+          "width": 516.125
+        },
+        {
+          "left": 64,
+          "top": 216.75,
+          "right": 320,
+          "bottom": 398.75,
+          "width": 256
+        },
+        {
+          "left": 64,
+          "top": 383.296875,
+          "right": 498.28125,
+          "bottom": 507.296875,
+          "width": 434.28125
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.jpg",
+      "asset_sha256": "a9f1902b5547cdb7c08b04861dfb9ee1c77cdcc7a27d7b48fcfa62f132de3f01",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff-preview-320.jpg",
+          "sha256": "41f6dd01f30972e8e5a35cce658e14802450cdc7a22eb25181e8462f103f2fb0"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff-preview-400.jpg",
+          "sha256": "dbb96aef733ee8d9d8a600a34297223b7267048210e1b383d140a0f7ffd51b38"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "運動してれば、",
+        "風邪",
+        "ひかない？"
+      ],
+      "text_preserved": true,
+      "font_size": 62,
+      "font_size_at_320": 16.533333333333335,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.46888410028431554,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        62,
+        102.11764705882354,
+        69.44000000000001
+      ],
+      "focus_line": 1,
+      "focus_text": "風邪",
+      "focus_scale": 1.647058823529412,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9948186673251066,
+      "block_area_ratio": 0.12222855675836847,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 431.7890625,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9215686274509803,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.356830663826178,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 271,
+          "right": 498.34375,
+          "bottom": 360,
+          "width": 438.34375
+        },
+        {
+          "left": 60,
+          "top": 353.4375,
+          "right": 265.46875,
+          "bottom": 500.4375,
+          "width": 205.46875
+        },
+        {
+          "left": 60,
+          "top": 492.8125,
+          "right": 410.296875,
+          "bottom": 592.8125,
+          "width": 350.296875
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.jpg",
+      "asset_sha256": "affd7598b57a1becc20051d68a2499031d866e96e3f14def879821d8362a20b3",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff-preview-320.jpg",
+          "sha256": "6ff041077f5dda7fc38b3c180d71289f92f5edc390f3a41216fb3cd0848f9f23"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff-preview-400.jpg",
+          "sha256": "497efac3256f445eb7126f11f2ef879fa1415da517742ef64e338ee9299179a9"
+        }
+      }
+    }
+  }
+}

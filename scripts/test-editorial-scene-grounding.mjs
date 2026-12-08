@@ -117,3 +117,12 @@ test('boxing vs strength comparison is a choose-your-entry article, not a boxing
   assert.equal(articleSceneIntent({title:'ボクシングと筋トレ、ダイエットにはどっち？目的と続けやすさで選ぶ'}),'training_start');
   assert.equal(articleSceneIntent({title:'ボクシング体験、何を持って行く？服装・靴・グローブの準備'}),'boxing_start');
 });
+
+test('unknown object already in the real source does not fail, but an added one does',()=>{
+  const unknown={object:'unknown_equipment',zone:'rear_training_area'};
+  const run=(src,gen)=>evaluateSceneGrounding({inventory:lobby.scene_inventory,plan,sourceRecognition:{complete:true,equipment:src},observation:{...valid,equipment:gen}});
+  assert.equal(run([...valid.equipment,unknown],[...valid.equipment,unknown]).pass,true);
+  assert.equal(run(valid.equipment,[...valid.equipment,unknown]).pass,false);
+  assert.equal(run([...valid.equipment,unknown],[...valid.equipment,unknown,unknown]).pass,false);
+  assert.equal(run([...valid.equipment,unknown],[...valid.equipment,{...unknown,zone:'reception'}]).pass,false);
+});
