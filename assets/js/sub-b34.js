@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var bar = document.querySelector('[data-sb-bar]');
-  var hero = document.querySelector('.sb-hero');
+  var hero = document.querySelector('.sb-hero, [data-sb-hero]');
   if (!bar || !hero || !('IntersectionObserver' in window)) return;
   var hides = Array.prototype.slice.call(document.querySelectorAll('[data-sb-hide], footer'));
   var pastHero = false;
