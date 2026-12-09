@@ -823,7 +823,8 @@
           {
             "object": "dumbbells",
             "zone": "training_area"
-          }
+          },
+          {"object":"medical_device","zone":"training_area"}
         ],
         "allowed_generated_actions": [
           "prepare",
