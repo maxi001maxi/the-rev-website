@@ -1,0 +1,13 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261209-alcohol",
+  "body_sha256": "6497fa1d2e3ba5738532a06efd1135f3585b7cca5876dbc5b6c229e70f0ca299",
+  "evidence_sha256": "ad30864c96ce71e8c9b83ed8f347ef4b1ca6e22e4c60335829e6a2c1947140a0",
+  "pass": true,
+  "source_unverified": false,
+  "issues": [],
+  "total": 18,
+  "reviewer": "two separate subagent reviewers: reader 83/100, sources+LLMO 90/100; wording fixes and owner-chosen headline applied afterwards, not re-scored",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-09T00:22:37.108Z"
+}

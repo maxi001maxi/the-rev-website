@@ -1,0 +1,279 @@
+{
+  "theme_basis": [
+    {
+      "type": "search_console",
+      "note": "Search Console 2026-11-08〜12-05では酒の流入なし。選定は検索回数「お酒 筋トレ」月約1,300回（OpenSEO、全国）と忘年会の時期。全国向けだが、飲み会後も通い続けたい地域の人向けに店の対応を載せる",
+      "url": "https://app.openseo.so/p/4f2d1d52-a883-4e1b-8239-63d571ad0e15/search-performance",
+      "query": "お酒 筋トレ",
+      "period": "2026-11-08〜2026-12-05"
+    }
+  ],
+  "search_console_status": "取得済み（2026-11-08〜12-05。酒に関する流入はなし）",
+  "lead_answer": "飲んだからダメ、ということはありません。",
+  "claims": [
+    {
+      "text": "お酒を飲んだら筋トレは無駄？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "飲み会疲れでも続けるコツ",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "前の日に飲んでも、それだけで筋トレが無駄になるわけではありません。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "翌朝の体調やだるさで行くか休むかを分ける方法と、持ち越さない飲み方を、新大宮のジムの対応とあわせて紹介します。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "飲み会の次の日が、ジムの予約日。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "「飲んじゃったし、行っても意味ないかな」",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "飲んだからダメ、ということはありません。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "決め手は次の朝の体です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "頭痛や吐き気、お酒が残る感じがあれば、お休みです。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "「お酒は筋肉によくない」という話でよく引かれる研究の一つは、飲んだ量がビール中瓶で約6本分でした。",
+      "source": "[一次情報URL] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088384"
+    },
+    {
+      "text": "飲んだら、筋トレは無駄になる？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "お酒が筋肉づくりのじゃまをする、という研究は実際にあります。",
+      "source": "[一次情報URL] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088384"
+    },
+    {
+      "text": "運動の後にたくさん飲むと、たんぱく質を一緒にとっていても、筋肉をつくる働きが、たんぱく質だけの場合より24%低くなりました（[Parrら、2014年](https://journals.plos.org/plosone/article?",
+      "source": "[一次情報URL] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088384"
+    },
+    {
+      "text": "id=10.1371/journal.pone.0088384)）。",
+      "source": "[一次情報URL] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088384"
+    },
+    {
+      "text": "その量は、体重1kgあたり純アルコール1.5g。",
+      "source": "[一次情報URL] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088384"
+    },
+    {
+      "text": "参加者の平均は約80kgなので、ビール中瓶（500ml・5%、1本で約20g）なら約6本です。",
+      "source": "[一次情報URL] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088384"
+    },
+    {
+      "text": "若い男性8人が筋トレと自転車こぎをして、8時間後までを調べたものでした。",
+      "source": "[一次情報URL] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088384"
+    },
+    {
+      "text": "つまり「乾杯の一杯で今週の筋トレが消えた」という話ではありません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ただし「少しなら平気」まで分かったわけではありません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "飲むなら控えめに、くらいに覚えておけば十分です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "次の日、行く？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "休む？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "その朝の体で決めます。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "すっきりしている → いつも通りで大丈夫なことが多いです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "水分は多めに",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "少しだるいけれど、お酒は抜けている → 重さも回数もぐっと控えめに",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "頭痛や吐き気がある、お酒が残っている感じがする → お休み",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "お酒が入っている間の運動はやめてください。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "厚生労働省の[飲酒ガイドライン](https://www.mhlw.go.jp/content/12200000/001223643.pdf)でも、飲酒中や飲酒後の運動は、心臓への負担や転倒につながるおそれがあるとされています。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "「汗をかいてお酒を抜く」もおすすめしません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "お酒が残る朝は、車の運転もしないでください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "新大宮のTHE REV. では、「昨日飲みました」でも大丈夫です。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "二日酔いに近い状態なら、体調を優先して、見送るか、強度をかなり落とします。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "水分は、いつもより多めにとってもらいます。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "昨日飲んだ日は、始める前に一言伝えておくと安心です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "明日トレーニングがある夜の飲み方",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "楽しむ日は、楽しんでください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "そのうえで、次の日に持ち越さないのがコツです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "何杯までにするか、先に決める",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "何か食べながら飲む",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "合間に水をはさむ",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "どれも厚生労働省のガイドラインがすすめている飲み方です。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "飲み会の日が決まっていたら、翌朝を避けて予約しておくと気がラクです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ちなみに同じガイドラインは、一度に純アルコール60g以上（ビール中瓶なら3本ほど）は避けるように、としています。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "60gまでなら安心、という意味ではありません。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "少ないほど体の負担は小さく、体格や体質で影響も違います。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/12200000/001223643.pdf"
+    },
+    {
+      "text": "持病のある方、薬を飲んでいる方は、飲んでよいかを主治医に確認してください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "飲み会が続く週は",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "行ける日だけで大丈夫です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "飲みすぎた翌日は休んで、次の回から戻れば十分。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "楽しみながら続けていきましょう🍻",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "お酒の付き合いもある中で運動を続けたい方は、初回体験（{{fact:service.training}} {{fact:trial.training_minutes}} {{fact:trial.price}}）へどうぞ。",
+      "source": "[facts.md] service.training, trial.training_minutes, trial.price"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[facts.md] booking.url"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_alcohol)",
+      "source": "[facts.md] booking.url"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "{{fact:hours.weekday}}、{{fact:hours.weekend}}（定休日：{{fact:hours.closed}}）",
+      "source": "[facts.md] hours.weekday, hours.weekend, hours.closed"
+    },
+    {
+      "text": "{{fact:address.store}}／{{fact:access.station}}／{{fact:access.parking}}",
+      "source": "[facts.md] address.store, access.station, access.parking"
+    },
+    {
+      "text": "飲み会と筋トレ、",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "両立できる？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "飲み会と筋トレ、両立できる？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "飲み会の次の日が予約日。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "「飲んじゃったけど、行っていいのかな」",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "飲んだからダメ、ではありません🍻 頭痛や吐き気があれば、お休みしましょう。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "新大宮のTHE REV.では、昨日飲んだ方には水分を多めにとってもらい、体調を見て内容を決めます。",
+      "source": "[店長談 2026-12-09]"
+    },
+    {
+      "text": "行くか休むかの分け方は、コラムにまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}
