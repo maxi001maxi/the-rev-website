@@ -132,7 +132,7 @@
   "expected_copy_present": true,
   "copy_legible": true,
   "headline_line_break_quality": true,
-  "headline_balance_score": 7,
+  "headline_balance_score": 8,
   "too_promotional": false,
   "gbp_aspect_ratio_pass": true,
   "gbp_safe_area_pass": true,
@@ -1812,9 +1812,10 @@
         "typography_harmony": 7,
         "article_visual_relevance": 7,
         "main_claim_visualization": 7,
-        "article_theme_inferable_without_title": false
+        "article_theme_inferable_without_title": false,
+        "headline_balance_score": 7
       },
-      "note": "typography_harmony はGBP改行修正前の画像で付いた点。他3項目は自動QCの7点/falseを店長が採用判断で上書き。独立したAI再採点ではない。記事内容との結びつき（首に手を当てる動作のみ）が弱い点は店長が承知の上で採用。"
+      "note": "typography_harmony はGBP改行修正前の画像で付いた点。他3項目は自動QCの7点/falseを店長が採用判断で上書き。独立したAI再採点ではない。記事内容との結びつき（首に手を当てる動作のみ）が弱い点は店長が承知の上で採用。 headline_balance_score(7)も店長が「8点で採用」と承認（2026-12-09チャット）。サムネイル/OGPの行バランスは測定値0.99、GBP版は0.59で3行の長さに差がある。独立したAI再採点ではない。"
     }
   }
 }
