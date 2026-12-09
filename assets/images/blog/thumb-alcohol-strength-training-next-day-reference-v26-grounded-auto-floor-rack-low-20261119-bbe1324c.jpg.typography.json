@@ -1,0 +1,218 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "alcohol-strength-training-next-day",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "飲み会と筋トレ、",
+        "両立できる？"
+      ],
+      "text_preserved": true,
+      "font_size": 65,
+      "font_size_at_320": 17.333333333333332,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.999500317843383,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        65,
+        85.8085808580858
+      ],
+      "focus_line": 1,
+      "focus_text": "両立できる？",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9987499765249398,
+      "block_area_ratio": 0.11983920821719699,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.453125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8941176470588236,
+      "fade_start": 606,
+      "fade_end": 743,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.025420138135389,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 233,
+          "right": 584,
+          "bottom": 327,
+          "width": 520
+        },
+        {
+          "left": 64,
+          "top": 320.796875,
+          "right": 582.703125,
+          "bottom": 444.796875,
+          "width": 518.703125
+        }
+      ],
+      "asset_path": "assets\\images\\blog\\thumb-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c.jpg",
+      "asset_sha256": "4504cb14e5674e52b6d535b84cd78b9778b4dd73a900c73ca43c6253da1bab4a",
+      "previews": {
+        "320": {
+          "path": "assets\\images\\blog\\thumb-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c-preview-320.jpg",
+          "sha256": "b7ec71d62cdc4bab9da271ccf79cdf96ea386238baf2f6052375a10e1ffe247d"
+        },
+        "400": {
+          "path": "assets\\images\\blog\\thumb-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c-preview-400.jpg",
+          "sha256": "4d4506f0491a383328860da86fed3be42f38f4eff4b05ca682200a828058d127"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "飲み会と筋トレ、",
+        "両立できる？"
+      ],
+      "text_preserved": true,
+      "font_size": 65,
+      "font_size_at_320": 17.333333333333332,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.999500317843383,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        65,
+        85.8085808580858
+      ],
+      "focus_line": 1,
+      "focus_text": "両立できる？",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9987499765249398,
+      "block_area_ratio": 0.1283991516612825,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.453125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8941176470588236,
+      "fade_start": 606,
+      "fade_end": 743,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.025420138135389,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 211,
+          "right": 584,
+          "bottom": 305,
+          "width": 520
+        },
+        {
+          "left": 64,
+          "top": 298.796875,
+          "right": 582.703125,
+          "bottom": 422.796875,
+          "width": 518.703125
+        }
+      ],
+      "asset_path": "assets\\images\\blog\\og\\og-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c.jpg",
+      "asset_sha256": "06648e8816c1e12a12560f7218bd336c2a8f3f4a0dfec8c012bda733138e9282",
+      "previews": {
+        "320": {
+          "path": "assets\\images\\blog\\og\\og-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c-preview-320.jpg",
+          "sha256": "46493de13ec04edd1b3b6c35dd83f0101ca0823cd8966a139636984ac7a23032"
+        },
+        "400": {
+          "path": "assets\\images\\blog\\og\\og-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c-preview-400.jpg",
+          "sha256": "fd8c9503c4f0cbdfba1a4c6ff11879ac5911d17701c97ebf901347090bf4aff0"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "飲み会と",
+        "筋トレ、",
+        "両立できる？"
+      ],
+      "text_preserved": true,
+      "font_size": 64,
+      "font_size_at_320": 17.066666666666666,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.59474622319655,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        64,
+        105.41176470588235,
+        71.68
+      ],
+      "focus_line": 1,
+      "focus_text": "筋トレ、",
+      "focus_scale": 1.6470588235294117,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9855999001242898,
+      "block_area_ratio": 0.12447761701569734,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9098039215686274,
+      "fade_start": 516,
+      "fade_end": 635,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.213181538979519,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 266,
+          "right": 318.5625,
+          "bottom": 358,
+          "width": 258.5625
+        },
+        {
+          "left": 60,
+          "top": 351.671875,
+          "right": 475.78125,
+          "bottom": 502.671875,
+          "width": 415.78125
+        },
+        {
+          "left": 60,
+          "top": 494.71875,
+          "right": 493.921875,
+          "bottom": 598.71875,
+          "width": 433.921875
+        }
+      ],
+      "asset_path": "assets\\images\\gbp\\gbp-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c.jpg",
+      "asset_sha256": "6f7be934af8b63fe39f16153ba0ead0418752a8bdba732e40323158940425bfd",
+      "previews": {
+        "320": {
+          "path": "assets\\images\\gbp\\gbp-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c-preview-320.jpg",
+          "sha256": "6516fb515b1e8ada9281dc0e027d4e687985b4376892ac340eacf35da266394e"
+        },
+        "400": {
+          "path": "assets\\images\\gbp\\gbp-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c-preview-400.jpg",
+          "sha256": "cc1861963f3982914c0316968b6c9f5ea0ed464f09088fb7e96206c2d90e352d"
+        }
+      }
+    }
+  }
+}
