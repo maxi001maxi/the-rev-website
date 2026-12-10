@@ -1,0 +1,233 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "stiff-shoulders-2-minute-band-exercise",
+  "asset_version": "reference-v26-grounded-auto-reception-denba-20261119-35bbd264",
+  "source_sha256": "82eaf23cee99311bb3e278ec137ed93414dcc060f7e010f25435a913fcee1a15",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-reception-denba-20261119",
+    "source_sha256": "82eaf23cee99311bb3e278ec137ed93414dcc060f7e010f25435a913fcee1a15",
+    "scene_type": "before_start",
+    "location_type": "reception",
+    "human_action": "rest",
+    "composition_type": "medium_seated_portrait",
+    "visual_role": "checking_readiness",
+    "article_intent": "training_start",
+    "required_equipment": [],
+    "subject_zone": "reception",
+    "article_specific_directive": "",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.5,
+      "matches": [
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-boxing-ticket-irregular-schedule",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-rest-day-needed",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-weekend-personal-gym-hours-before-booking",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "oxygen-room-denba-combined-rest",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-slow-repetition-tempo",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-rest-between-sets",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "post-workout-recovery-methods-evidence",
+          "score": 0.16666666666666666,
+          "equal": [
+            "human_action"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "boxing-vs-strength-training-for-diet",
+          "score": 0.5,
+          "equal": [
+            "location_type",
+            "composition_type",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "肩こりは\n鍛えて軽くできる？",
+  "thumbnail": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
+  "og": "assets/images/blog/og/og-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
+  "gbp": "assets/images/gbp/gbp-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
+  "contract_sha256": "47e616b8755a391cb17d01e5318d03e45aabde88846abba59d956d961f86dd8f",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "COMPLETED",
+      "at": "2026-12-10T07:24:15.446Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_a965ac11a6eb4dd5b376261758e5f360",
+      "response_id": "resp_0b44d121743917ba006b1a53a1be8887d08318af0fdb201b69",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 9233,
+        "input_tokens_details": {
+          "cache_write_tokens": 6696,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6696
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 683,
+        "output_tokens_details": {
+          "reasoning_tokens": 104
+        },
+        "total_tokens": 9916
+      },
+      "image_generation_calls": [
+        {
+          "id": "ig_0b44d121743917ba006b1a53a4238c87d0bf55853438f32abf",
+          "status": "completed",
+          "usage": null
+        }
+      ],
+      "completed_at": "2026-12-10T07:24:41.691Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 2,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-10T07:24:46.942Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_dcbf7a3b4df24fed99b41f4e49dccbc2",
+      "response_id": "resp_0faba223be1dd0c9006b1a53c18d4087d2828dd972377c210e",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 18033,
+        "input_tokens_details": {
+          "cache_write_tokens": 18030,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18030
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2320,
+        "output_tokens_details": {
+          "reasoning_tokens": 1505
+        },
+        "total_tokens": 20353
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-10T07:25:13.967Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 3,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-10T07:25:15.343Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_3385b0530f624090970612648957da0e",
+      "response_id": "resp_0d3668c7b6d097e4006b1a53dd6e7487d0a0e9a6f4bebe0073",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 17501,
+        "input_tokens_details": {
+          "cache_write_tokens": 17498,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 17498
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2808,
+        "output_tokens_details": {
+          "reasoning_tokens": 1679
+        },
+        "total_tokens": 20309
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-10T07:25:47.585Z",
+      "estimated_cost_jpy": null
+    }
+  ],
+  "confirmed_cost": null
+}

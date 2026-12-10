@@ -1,0 +1,21 @@
+{
+  "content_id": "BLOG-20261210-shoulder",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "scores": {
+    "reader": 84,
+    "sources_llmo": 91
+  },
+  "pass": true,
+  "reviewer": "two separate subagent reviewers (re-scored): reader 84/100, sources+safety 91/100; the remaining requested fixes (bold markup, weekly-frequency wording) applied afterwards, not re-scored",
+  "total": 18,
+  "issues": [],
+  "source_unverified": false,
+  "body_sha256": "e50eb3bdbf54f71f82202734c50f9cdb36822ff5a5a3d2ded041d67f6e5535d2"
+}
