@@ -1,0 +1,236 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "stiff-shoulders-2-minute-band-exercise",
+  "asset_version": "reference-v26-grounded-auto-reception-denba-20261119-35bbd264",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "肩こりは",
+        "鍛えて軽く",
+        "できる？"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.7150661501892649,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        128.7128712871287,
+        78,
+        92.03999999999999
+      ],
+      "focus_line": 0,
+      "focus_text": "肩こりは",
+      "focus_scale": 1.6501650165016502,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974497810357958,
+      "block_area_ratio": 0.23730530924837276,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.296875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 604,
+      "fade_end": 741,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 131,
+          "right": 581.9375,
+          "bottom": 316,
+          "width": 517.9375
+        },
+        {
+          "left": 64,
+          "top": 301.15625,
+          "right": 457.90625,
+          "bottom": 413.15625,
+          "width": 393.90625
+        },
+        {
+          "left": 64,
+          "top": 404.515625,
+          "right": 435.25,
+          "bottom": 536.515625,
+          "width": 371.25
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
+      "asset_sha256": "7c2d899a4f342045f516a89dbf9c44dd2aa15de0f32eed55dfb48d88f7b856b1",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264-preview-320.jpg",
+          "sha256": "5860941d68a5a19db14a825b34ee5234898ec5cdb70326cd385d110f08345dc8"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264-preview-400.jpg",
+          "sha256": "ae6da0172d7aeb0f93fef1a9e5ba5d86de69435b216a989219017cd532fbfe44"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "肩こりは",
+        "鍛えて軽く",
+        "できる？"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.7150661501892649,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        128.7128712871287,
+        78,
+        92.03999999999999
+      ],
+      "focus_line": 0,
+      "focus_text": "肩こりは",
+      "focus_scale": 1.6501650165016502,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974497810357958,
+      "block_area_ratio": 0.25425568848039937,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.296875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 604,
+      "fade_end": 741,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 109,
+          "right": 581.9375,
+          "bottom": 294,
+          "width": 517.9375
+        },
+        {
+          "left": 64,
+          "top": 279.15625,
+          "right": 457.90625,
+          "bottom": 391.15625,
+          "width": 393.90625
+        },
+        {
+          "left": 64,
+          "top": 382.515625,
+          "right": 435.25,
+          "bottom": 514.515625,
+          "width": 371.25
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
+      "asset_sha256": "145c8fdbf7463281a3c271836eea9116d04dc7f7bbfdb187adcf2d4c40d364fd",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264-preview-320.jpg",
+          "sha256": "967cafdcda297eef14f17f32d09c6525b6134858163ac534af7be662137263b6"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264-preview-400.jpg",
+          "sha256": "4c59ed4480ef81f8fb7f9745bf258577eb74abfc8227928b003640a1d81304f8"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "肩こりは",
+        "鍛えて軽く",
+        "できる？"
+      ],
+      "text_preserved": true,
+      "font_size": 68,
+      "font_size_at_320": 18.133333333333333,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.699281603663308,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        108.91089108910892,
+        68,
+        76.16000000000001
+      ],
+      "focus_line": 0,
+      "focus_text": "肩こりは",
+      "focus_scale": 1.6016307513104253,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974826994723398,
+      "block_area_ratio": 0.1314264271125367,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 431.703125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9215686274509803,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.356830663826178,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 252,
+          "right": 498.359375,
+          "bottom": 408,
+          "width": 438.359375
+        },
+        {
+          "left": 60,
+          "top": 400.96875,
+          "right": 403.40625,
+          "bottom": 497.96875,
+          "width": 343.40625
+        },
+        {
+          "left": 60,
+          "top": 495.125,
+          "right": 367.359375,
+          "bottom": 605.125,
+          "width": 307.359375
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
+      "asset_sha256": "e35262cb8149f3b9e53f1aaeba680bf73beb4397261987fd58f4248ae01f1dea",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264-preview-320.jpg",
+          "sha256": "88edc0fc007711167a4cd6fff8b9bc66b3fa1c66c56516fb74f70a601fb048ea"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264-preview-400.jpg",
+          "sha256": "a497f78b8932e638999f1ef2300600fc469bc3dd2150f24cca7530e12072298b"
+        }
+      }
+    }
+  }
+}
