@@ -63,13 +63,21 @@ if (problems.length) {
 }
 console.log('OK: 管理画面の画像Review Gateと同じ判定に通りました。');
 
+// 記事JSONに無い管理用の値は、文章チェックの記録と公開日から決める
+const contentId = article.editorial_content_id || article.editorial_text_qc?.content_id;
+const day = new Date(`${article.published}T00:00:00Z`);
+day.setUTCDate(day.getUTCDate() - ((day.getUTCDay() + 6) % 7));
+const weekStart = article.editorial_week_start || day.toISOString().slice(0, 10);
+if (!contentId) { console.error('content_id がありません（editorial_text_qc を確認）。'); process.exit(1); }
+
 // 下書き投入用SQL（採点記録の本体は、管理画面のプレビューがリポジトリから読み込む）
 const dq = (v) => '$q$' + String(v) + '$q$';
 const v = state.asset_version;
 const stubQa = JSON.stringify({ pass: true, asset_version: v, editorial_text_qc: article.editorial_text_qc });
-const sql = `insert into admin_article_drafts (user_id,title,slug,description,published,updated,category,category_label,author,author_role,thumbnail,og_image,status,featured,cta_type,keywords,noindex,body_markdown,editorial_source,editorial_content_id,editorial_week_start,image_status,image_render_version,image_strategy,image_source_path,image_asset_ready,image_style_template,image_headline_short,image_category_label,image_series_label,image_asset_version,image_job_path,image_qa_report_path,image_generation_model,image_qa_model,image_brand_qa_score,gbp_image,gbp_image_status,gbp_image_asset_version,publish_status,image_qa) values (${dq(userId)},${dq(article.title)},${dq(article.slug)},${dq(article.description)},${dq(article.published)},${dq(article.updated)},${dq(article.category)},${dq(article.category_label)},${dq(article.author)},${dq(article.author_role)},${dq(draft.thumbnail)},${dq(draft.og_image)},'draft',false,${dq(article.cta_type)},array[${article.keywords.map(dq).join(',')}],false,${dq(article.body_markdown)},'the-rev-editorial-ai',${dq(article.editorial_content_id)},${dq(article.editorial_week_start)},'READY',${dq(draft.image_render_version)},${dq(draft.image_strategy)},${dq(draft.image_source_path)},true,${dq(draft.image_style_template)},${dq(draft.image_headline_short)},${dq(article.category_label)},'COLUMN',${dq(v)},${dq(state.job_path)},${dq(state.qa_report_path)},${dq(draft.image_generation_model)},${dq(draft.image_qa_model)},8,${dq(draft.gbp_image)},'READY',${dq(v)},'NOT_PUBLISHED',${dq(stubQa)}::jsonb) returning id,slug,publish_status,encode(sha256(convert_to(btrim(body_markdown),'UTF8')),'hex') body_sha`;
+const sql = `insert into admin_article_drafts (user_id,title,slug,description,published,updated,category,category_label,author,author_role,thumbnail,og_image,status,featured,cta_type,keywords,noindex,body_markdown,editorial_source,editorial_content_id,editorial_week_start,image_status,image_render_version,image_strategy,image_source_path,image_asset_ready,image_style_template,image_headline_short,image_category_label,image_series_label,image_asset_version,image_job_path,image_qa_report_path,image_generation_model,image_qa_model,image_brand_qa_score,gbp_image,gbp_image_status,gbp_image_asset_version,publish_status,image_qa) values (${dq(userId)},${dq(article.title)},${dq(article.slug)},${dq(article.description)},${dq(article.published)},${dq(article.updated)},${dq(article.category)},${dq(article.category_label)},${dq(article.author)},${dq(article.author_role)},${dq(draft.thumbnail)},${dq(draft.og_image)},'draft',false,${dq(article.cta_type)},array[${article.keywords.map(dq).join(',')}],false,${dq(article.body_markdown)},'the-rev-editorial-ai',${dq(contentId)},${dq(weekStart)},'READY',${dq(draft.image_render_version)},${dq(draft.image_strategy)},${dq(draft.image_source_path)},true,${dq(draft.image_style_template)},${dq(draft.image_headline_short)},${dq(article.category_label)},'COLUMN',${dq(v)},${dq(state.job_path)},${dq(state.qa_report_path)},${dq(draft.image_generation_model)},${dq(draft.image_qa_model)},8,${dq(draft.gbp_image)},'READY',${dq(v)},'NOT_PUBLISHED',${dq(stubQa)}::jsonb) returning id,slug,publish_status,encode(sha256(convert_to(btrim(body_markdown),'UTF8')),'hex') body_sha`;
 const outDir = path.join('story-shots', slug);
 fs.mkdirSync(outDir, { recursive: true });
+if (sql.includes('$q$undefined$q$')) { console.error('SQLに未設定の値があります。'); process.exit(1); }
 fs.writeFileSync(path.join(outDir, 'draft-insert.sql'), sql);
 console.log(`下書き投入SQL: ${path.join(outDir, 'draft-insert.sql')}（${sql.length}文字）`);
 console.log(`投入後に確認: body_sha = ${article.editorial_text_qc.body_sha256}`);
