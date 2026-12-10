@@ -9,13 +9,13 @@
     "llmo_answers_in_lead": true
   },
   "scores": {
-    "reader": 84,
-    "sources_llmo": 91
+    "reader": 88,
+    "sources_llmo": 93
   },
   "pass": true,
-  "reviewer": "two separate subagent reviewers (re-scored): reader 84/100, sources+safety 91/100; the remaining requested fixes (bold markup, weekly-frequency wording) applied afterwards, not re-scored",
+  "reviewer": "two separate subagent reviewers on the owner-directed rewrite: reader 88/100, sources+safety 93/100; the three requested reader fixes and heading line breaks applied afterwards, not re-scored",
   "total": 18,
   "issues": [],
   "source_unverified": false,
-  "body_sha256": "e50eb3bdbf54f71f82202734c50f9cdb36822ff5a5a3d2ded041d67f6e5535d2"
+  "body_sha256": "1fede4b855d2d4f15c4ddd197f2e4153b0ebede25ecccab143584f9b8525c616"
 }

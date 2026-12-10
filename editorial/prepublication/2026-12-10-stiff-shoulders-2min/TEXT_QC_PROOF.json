@@ -1,13 +1,13 @@
 {
   "schema": "editorial-text-qc-v1",
   "content_id": "BLOG-20261210-shoulder",
-  "body_sha256": "e50eb3bdbf54f71f82202734c50f9cdb36822ff5a5a3d2ded041d67f6e5535d2",
-  "evidence_sha256": "a671aa5ea0a6775fba534a06a03cf9893188530cca84d60ae5e247f284597ad3",
+  "body_sha256": "1fede4b855d2d4f15c4ddd197f2e4153b0ebede25ecccab143584f9b8525c616",
+  "evidence_sha256": "8f25681a832ff57dad41a18199f53ba543c4bc960ebad29ec314e6216cc1994b",
   "pass": true,
   "source_unverified": false,
   "issues": [],
   "total": 18,
-  "reviewer": "two separate subagent reviewers (re-scored): reader 84/100, sources+safety 91/100; the remaining requested fixes (bold markup, weekly-frequency wording) applied afterwards, not re-scored",
+  "reviewer": "two separate subagent reviewers on the owner-directed rewrite: reader 88/100, sources+safety 93/100; the three requested reader fixes and heading line breaks applied afterwards, not re-scored",
   "external_ai_api_calls": 0,
-  "checked_at": "2026-12-10T07:09:26.690Z"
+  "checked_at": "2026-12-10T07:42:05.071Z"
 }
