@@ -12,8 +12,12 @@
   "lead_answer": "実は、持っています。",
   "claims": [
     {
-      "text": "肩は一日中、米3kgをぶら下げている。",
+      "text": "肩は一日中、米3kgと同じ重さをぶら下げている！",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/8872282/"
+    },
+    {
+      "text": "？",
+      "source": "[事実なし]"
     },
     {
       "text": "夕方の肩こりを軽くする3つのこと",
@@ -232,7 +236,7 @@
       "source": "[事実なし]"
     },
     {
-      "text": "肩は一日中、米3kgを持っています",
+      "text": "肩は一日中、米3kg分を持っている！",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/8872282/"
     },
     {
@@ -240,7 +244,11 @@
       "source": "[事実なし]"
     },
     {
-      "text": "片方で約3kg、お米の袋くらいです🍚",
+      "text": "片方で約3kg。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/8872282/"
+    },
+    {
+      "text": "お米3kgと同じくらいの重さです🍚",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/8872282/"
     },
     {
