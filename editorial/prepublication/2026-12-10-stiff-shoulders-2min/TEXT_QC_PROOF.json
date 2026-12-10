@@ -1,0 +1,13 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261210-shoulder",
+  "body_sha256": "e50eb3bdbf54f71f82202734c50f9cdb36822ff5a5a3d2ded041d67f6e5535d2",
+  "evidence_sha256": "a671aa5ea0a6775fba534a06a03cf9893188530cca84d60ae5e247f284597ad3",
+  "pass": true,
+  "source_unverified": false,
+  "issues": [],
+  "total": 18,
+  "reviewer": "two separate subagent reviewers (re-scored): reader 84/100, sources+safety 91/100; the remaining requested fixes (bold markup, weekly-frequency wording) applied afterwards, not re-scored",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-10T07:09:26.690Z"
+}
