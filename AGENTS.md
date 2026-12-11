@@ -10,6 +10,8 @@ Editorial / Websiteの実行ロジックやPublish Gateは、このリポジト�
 
 コラムの作成・サムネイル・毎週の改善（Search Console → 分類 → 最大3本）・費用の扱い・モデルの使い分けは `docs/operations/COLUMN_PDCA_PROTOCOL_V1.md` に従う。作業の前に必ず読む。
 記事別の実績と改善記録はマスターシートの `42_BLOG_PERFORMANCE` / `43_BLOG_IMPROVEMENT_LOG`。
+下書きができたら、制作に関わっていないモデルが `docs/operations/COLUMN_QC_RUBRIC_V1.md` の基準で採点する（「読みたくなるか」。6点未満は書き直し）。
+記事を書く前に `docs/operations/COLUMN_LEARNINGS_LOG.md` の「書く前チェックリスト」を読み、学びを初期条件にする。採点の後は、その表に学びを追記する。
 
 ## Vercel Release / Deployment Budget
 
