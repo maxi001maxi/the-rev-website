@@ -9,13 +9,13 @@
     "llmo_answers_in_lead": true
   },
   "scores": {
-    "reader": 84,
-    "sources_llmo": 91
+    "reader_previous_version": 88,
+    "sources_llmo": 88
   },
   "pass": true,
-  "reviewer": "two separate subagent reviewers (re-scored): reader 84/100, sources+safety 91/100; the remaining requested fixes (bold markup, weekly-frequency wording) applied afterwards, not re-scored",
+  "reviewer": "owner removed the see-a-doctor section in the admin; source+safety subagent re-checked this exact body: 88/100, no factual errors, publishable, suggested (not required) one stop-if-pain sentence, not applied. Reader score 88 is from the previous version.",
   "total": 18,
   "issues": [],
   "source_unverified": false,
-  "body_sha256": "e50eb3bdbf54f71f82202734c50f9cdb36822ff5a5a3d2ded041d67f6e5535d2"
+  "body_sha256": "10c1e47b7f259757146d01416bd79bc01c2cde6ee496abffc158ac017854fbed"
 }

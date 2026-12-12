@@ -10,7 +10,7 @@ export const DEPLOY_MODE = Object.freeze({
 
 const FULL_PUBLIC_PATHS = [
   /^(?!admin\/).*\.html$/,
-  /^assets\//,
+  /^assets\/(?!.*\.typography\.json$)/,
   /^templates\//,
   /^scripts\/build-blog\.mjs$/,
   /^scripts\/prepare-deploy\.mjs$/,
