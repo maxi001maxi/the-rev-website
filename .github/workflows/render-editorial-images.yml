@@ -29,7 +29,7 @@ env:
 
 jobs:
   render:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       XSERVER_FTP_USER: ${{ secrets.XSERVER_FTP_USER }}

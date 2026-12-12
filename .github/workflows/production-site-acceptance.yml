@@ -31,7 +31,7 @@ jobs:
   public-browser:
     needs: deployed-release
     if: needs.deployed-release.outputs.deployed == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
