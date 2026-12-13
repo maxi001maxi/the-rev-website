@@ -1,0 +1,13 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261213-cold",
+  "body_sha256": "672a4abe34964539ceb78ed66ae23dac9b4f95879962e6551a7785cd63727353",
+  "evidence_sha256": "b681f41c771e4dccf9135e70aa5c927144f388330d803c7656c3757db3bcf090",
+  "pass": true,
+  "source_unverified": false,
+  "issues": [],
+  "total": 17,
+  "reviewer": "independent source+safety subagent scored this exact body: reader 84/100, sources+safety 95/100, total 17/20, pass, no factual errors. Store facts were not re-checked by the reviewer (covered by the facts check).",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-13T02:51:23.608Z"
+}
