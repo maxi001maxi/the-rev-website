@@ -87,6 +87,16 @@
 - 0点＝山が先（3週間より先）か、確かめられない
 トレンドの値は相対値で、検索回数ではない。
 
+## 「今に合わせる」根拠（2026-12-13 本文確認）
+
+| 出典 | 種別 | 言えること | 言えないこと |
+|---|---|---|---|
+| Google ランキングシステムのガイド https://developers.google.com/search/docs/appearance/ranking-systems-guide | 公式 | 新しさが期待される検索では、新しい内容を出す仕組みがある（Freshness systems） | すべての検索で新しいほど有利、ではない |
+| Google SEOスターターガイド https://developers.google.com/search/docs/fundamentals/seo-starter-guide | 公式 | 反映は数時間のことも数か月のこともある。季節の話は山の少し前に出すのが理にかなう（当方の解釈） | 何週間前が最適か |
+| https://arxiv.org/abs/2509.11353 | 研究 | LLM に順位を付け直させる実験で、日付が新しい文章が上がる傾向 | 実際の ChatGPT などの検索結果での確認ではない |
+
+公開日を実際より新しく見せる書き換えはしない。
+
 ## 3. 手順
 
 1. 候補を8本以上出し、「お題にしないもの」で外す。
