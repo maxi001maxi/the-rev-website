@@ -129,10 +129,11 @@ jobs:
                   print(f"Holding failed/ambiguous asset without blocking other articles: {job}")
                   continue
               qa_data = read_json(qa) if qa and Path(qa).is_file() else {}
+              owner_adopted = (qa_data.get('owner_scene_adoption') or {}).get('approved_by') == 'owner'
               gbp_ready = (not gbp) or Path(gbp).is_file()
               already_ready = (
                   state_data.get('xserver_verified') is True
-                  and bool(qa) and Path(qa).is_file() and qa_data.get('pass') is True
+                  and bool(qa) and Path(qa).is_file() and (qa_data.get('pass') is True or owner_adopted)
                   and bool(thumb) and Path(thumb).is_file()
                   and bool(og) and Path(og).is_file()
                   and gbp_ready
@@ -222,7 +223,7 @@ jobs:
               test -f "$og"
               if [ -n "$gbp" ]; then test -f "$gbp"; fi
               test -f "$qa"
-              test "$(jq -r '.pass // false' "$qa")" = "true"
+              test "$(jq -r '.pass == true or .owner_scene_adoption.approved_by == "owner"' "$qa")" = "true"
 
               printf '%s\n' "$scene" "$thumb" "$og" "$qa" "$state" "$job" >> .ready-paths
               if [ "$slug" = "shinomiya-gym-beginner-choose" ] && [ -f editorial/image-qa/scene-grounding-r3-negative-control.json ]; then

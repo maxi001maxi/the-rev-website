@@ -16,6 +16,7 @@ import {
   IMAGE_STYLE_TEMPLATE
 } from '../../lib/editorialImage.mjs';
 import { buildPendingHybridImageInfo, isHybridImageFormat } from '../../lib/editorialHybridImageFormat.mjs';
+import { imageQaAccepted } from '../../lib/editorialSceneGrounding.mjs';
 import { evaluateEditorialImageReview } from '../../lib/editorialImageReviewGate.mjs';
 
 const IMAGE_RETRY_COOLDOWN_MS = 15 * 1000;
@@ -82,7 +83,7 @@ async function refreshStaleEditorialImages(supabase, id) {
   if (
     draft.image_status === 'READY' &&
     draft.image_asset_ready === true &&
-    draft.image_qa?.pass === true &&
+    imageQaAccepted(draft.image_qa) &&
     reviewGate.ok
   ) return;
 

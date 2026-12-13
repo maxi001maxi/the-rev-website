@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
-import {articleSceneIntent,planGroundedScene,evaluateSceneGrounding,semanticSimilarity,sceneGroundingPass,canonicalizeRecentFingerprint} from '../lib/editorialSceneGrounding.mjs';
+import {articleSceneIntent,planGroundedScene,evaluateSceneGrounding,semanticSimilarity,sceneGroundingPass,canonicalizeRecentFingerprint,ownerSceneAdoption} from '../lib/editorialSceneGrounding.mjs';
 import {hybridQaReady} from '../lib/editorialHybridImageFormat.mjs';
 const registry=JSON.parse(fs.readFileSync('editorial/automated-image-sources.json'));
 const source=id=>registry.sources.find(s=>s.source_id===id);
@@ -125,4 +125,19 @@ test('unknown object already in the real source does not fail, but an added one 
   assert.equal(run(valid.equipment,[...valid.equipment,unknown]).pass,false);
   assert.equal(run([...valid.equipment,unknown],[...valid.equipment,unknown,unknown]).pass,false);
   assert.equal(run([...valid.equipment,unknown],[...valid.equipment,{...unknown,zone:'reception'}]).pass,false);
+});
+
+test('owner adoption waives the scene verdict only for the exact approved asset',()=>{
+  const hashes={source:'s',scene:'c',thumbnail:'t',og:'o',gbp:'g'};
+  const scene_grounding={pass:false,errors:['recent_semantic_similarity'],asset_version:'grounded-x',inventory:{source_sha256:'s'},asset_hashes:hashes};
+  const owner_scene_adoption={approved_by:'owner',approved_at:'2026-12-13T00:00:00Z',asset_version:'grounded-x',waived_errors:['recent_semantic_similarity'],asset_hashes:hashes};
+  const qa={pass:false,asset_version:'grounded-x',scene_grounding,owner_scene_adoption};
+  assert.equal(sceneGroundingPass(qa),true);
+  const no=patch=>assert.equal(sceneGroundingPass({...qa,...patch}),false);
+  assert.equal(ownerSceneAdoption({...qa,owner_scene_adoption:undefined}),false);
+  no({manual_visual_rejection:true});
+  no({owner_scene_adoption:{...owner_scene_adoption,approved_by:'ai'}});
+  no({owner_scene_adoption:{...owner_scene_adoption,asset_hashes:{...hashes,thumbnail:'other'}}});
+  no({owner_scene_adoption:{...owner_scene_adoption,waived_errors:[]}});
+  no({asset_version:'grounded-y'});
 });

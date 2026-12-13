@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "cold-hands-feet-normal-body-temperature",
+  "asset_version": "reference-v26-grounded-auto-lobby-20260924-8f13de1d",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "手足だけ",
+        "冷たいのはなぜ"
+      ],
+      "text_preserved": true,
+      "font_size": 73,
+      "font_size_at_320": 19.466666666666665,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9951522568099799,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        127.28205128205128,
+        73
+      ],
+      "focus_line": 0,
+      "focus_text": "手足だけ",
+      "focus_scale": 1.7435897435897436,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9911146803635817,
+      "block_area_ratio": 0.15416651198238798,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.1484375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8784313725490196,
+      "fade_start": 603,
+      "fade_end": 740,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.841942402339893,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 196,
+          "right": 575.984375,
+          "bottom": 378,
+          "width": 511.984375
+        },
+        {
+          "left": 64,
+          "top": 364.546875,
+          "right": 580.125,
+          "bottom": 469.546875,
+          "width": 516.125
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg",
+      "asset_sha256": "482e915e8383021f0592beb8df35e587c4d88bb37e122827d841573f2d1ab8dd",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d-preview-320.jpg",
+          "sha256": "133499ec539856d4f367773559e75419b4457aee0e0be6527be196ab653d46fa"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d-preview-400.jpg",
+          "sha256": "23dbb4267c2b94567d1dd149bbafccecf4a2e05a2f4867a634a4df8c0c1dcba4"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "手足だけ",
+        "冷たいのはなぜ"
+      ],
+      "text_preserved": true,
+      "font_size": 73,
+      "font_size_at_320": 19.466666666666665,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9951522568099799,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        127.28205128205128,
+        73
+      ],
+      "focus_line": 0,
+      "focus_text": "手足だけ",
+      "focus_scale": 1.7435897435897436,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9911146803635817,
+      "block_area_ratio": 0.16517840569541567,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.1484375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8784313725490196,
+      "fade_start": 603,
+      "fade_end": 740,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.841942402339893,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 174,
+          "right": 575.984375,
+          "bottom": 356,
+          "width": 511.984375
+        },
+        {
+          "left": 64,
+          "top": 342.546875,
+          "right": 580.125,
+          "bottom": 447.546875,
+          "width": 516.125
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg",
+      "asset_sha256": "54adaa898cf6f34681b91e22401d214b4ea120e6b88a7fd1876f2abb8fc4cb29",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d-preview-320.jpg",
+          "sha256": "0636a085e744ea1fd523e459645264e6ddfec316f0e3ab23e2313be6538e2f26"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d-preview-400.jpg",
+          "sha256": "83f37a2c159489d03ce8477f4375152ab09c97475475ec35afa9e9c95fc1c7e5"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "手足だけ",
+        "冷たいのはなぜ"
+      ],
+      "text_preserved": true,
+      "font_size": 62,
+      "font_size_at_320": 16.533333333333335,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9401011439393195,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        102.11764705882354,
+        62
+      ],
+      "focus_line": 0,
+      "focus_text": "手足だけ",
+      "focus_scale": 1.647058823529412,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9948186673251066,
+      "block_area_ratio": 0.08260449170282153,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 431.90625,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9137254901960784,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.26079451179723,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 313,
+          "right": 470.921875,
+          "bottom": 460,
+          "width": 410.921875
+        },
+        {
+          "left": 60,
+          "top": 454.375,
+          "right": 498.34375,
+          "bottom": 543.375,
+          "width": 438.34375
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg",
+      "asset_sha256": "70c84acfbb80d588cdb8588e7f0ed74c6e0927b7163eaca474ad0b78088559eb",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d-preview-320.jpg",
+          "sha256": "adc427a724c4c10d6f2fefe1138e6fda5f32be3c35d810d2e646b9e2ef8d490d"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d-preview-400.jpg",
+          "sha256": "58b316cd069f687202fc673ee8249f3f8d6a9dc268db042781ad0d71909f4b90"
+        }
+      }
+    }
+  }
+}

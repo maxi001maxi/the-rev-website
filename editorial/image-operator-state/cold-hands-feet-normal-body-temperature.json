@@ -1,9 +1,8 @@
 {
   "slug": "cold-hands-feet-normal-body-temperature",
-  "status": "ERROR",
+  "status": "READY_CANDIDATE",
   "attempts_total": 3,
   "max_attempts": 3,
-  "last_error": "Source/Scene FAIL: source_unsupported_equipment:oxygen_room@rear_training_area, recent_semantic_similarity. 生成場面は受付の壁面ロゴ、植物、カウンター、奥のトレーニング設備と天井構造を保持しており、別施設には見えない。男性客が手を見つめて反対の手で触れる動作は、開始前の体調確認と手足の冷えという記事理由を自然に伝える。人物は一人だけで、貼り付け感、解剖学的不自然さ、医療行為や未確認機器の追加もない。",
   "last_qa": {
     "pass": false,
     "thumbnail_typography_visual": {
@@ -1741,6 +1740,12 @@
     }
   },
   "job_path": "editorial/hybrid-image-jobs/cold-hands-feet-normal-body-temperature.json",
-  "updated_at": "2026-12-13T05:07:27.434Z",
-  "asset_version": "reference-v26-grounded-auto-lobby-20260924-8f13de1d"
+  "updated_at": "2026-12-13T07:09:36.245Z",
+  "asset_version": "reference-v26-grounded-auto-lobby-20260924-8f13de1d",
+  "generated_scene_path": "assets/images/editorial-generated/cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d-scene.png",
+  "thumbnail": "assets/images/blog/thumb-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg",
+  "og_image": "assets/images/blog/og/og-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg",
+  "gbp_image": "assets/images/gbp/gbp-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg",
+  "qa_report_path": "editorial/image-qa/cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.json",
+  "error_before_owner_adoption": "Source/Scene FAIL: source_unsupported_equipment:oxygen_room@rear_training_area, recent_semantic_similarity. 生成場面は受付の壁面ロゴ、植物、カウンター、奥のトレーニング設備と天井構造を保持しており、別施設には見えない。男性客が手を見つめて反対の手で触れる動作は、開始前の体調確認と手足の冷えという記事理由を自然に伝える。人物は一人だけで、貼り付け感、解剖学的不自然さ、医療行為や未確認機器の追加もない。"
 }
