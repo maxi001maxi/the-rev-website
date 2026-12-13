@@ -306,7 +306,7 @@ jobs:
           set -euo pipefail
           BEFORE="${EVENT_BEFORE:-}"
           test "$BEFORE" != "0000000000000000000000000000000000000000"
-          git diff --name-only "$BEFORE" "$GITHUB_SHA" -- assets/images/ > .delta-assets
+          git diff --name-only "$BEFORE" "$GITHUB_SHA" -- assets/images/ | { grep -Ev '[.]typography[.]json$' || true; } > .delta-assets
           node scripts/xserver-asset-delta.mjs --mode prepare --before "$BEFORE" --paths .delta-assets
 
       - name: Preserve image delta rollback archive

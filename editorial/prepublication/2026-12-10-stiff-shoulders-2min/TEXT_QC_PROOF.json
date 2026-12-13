@@ -1,13 +1,13 @@
 {
   "schema": "editorial-text-qc-v1",
   "content_id": "BLOG-20261210-shoulder",
-  "body_sha256": "e50eb3bdbf54f71f82202734c50f9cdb36822ff5a5a3d2ded041d67f6e5535d2",
-  "evidence_sha256": "a671aa5ea0a6775fba534a06a03cf9893188530cca84d60ae5e247f284597ad3",
+  "body_sha256": "10c1e47b7f259757146d01416bd79bc01c2cde6ee496abffc158ac017854fbed",
+  "evidence_sha256": "c8e542567071c1d5cb7a12d1052b2f716c319ad9d56be2b5e3662d27d19248ff",
   "pass": true,
   "source_unverified": false,
   "issues": [],
   "total": 18,
-  "reviewer": "two separate subagent reviewers (re-scored): reader 84/100, sources+safety 91/100; the remaining requested fixes (bold markup, weekly-frequency wording) applied afterwards, not re-scored",
+  "reviewer": "owner removed the see-a-doctor section in the admin; source+safety subagent re-checked this exact body: 88/100, no factual errors, publishable, suggested (not required) one stop-if-pain sentence, not applied. Reader score 88 is from the previous version.",
   "external_ai_api_calls": 0,
-  "checked_at": "2026-12-10T07:09:26.690Z"
+  "checked_at": "2026-12-10T08:13:24.787Z"
 }

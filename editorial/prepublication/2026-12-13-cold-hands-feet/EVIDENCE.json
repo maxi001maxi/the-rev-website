@@ -1,0 +1,275 @@
+{
+  "theme_basis": [
+    {
+      "type": "search_console",
+      "query": "冷え性",
+      "period": "2026-11-13〜2026-12-10",
+      "url": "https://app.openseo.so/p/4f2d1d52-a883-4e1b-8239-63d571ad0e15/search-performance",
+      "note": "Search Consoleに冷えの流入はなし。根拠は Googleトレンド（日本・5年と90日、2026-12-13確認）で毎冬に山があること、Googleサジェストに具体的な問いがあること。全国向けの一般テーマで、体を動かす習慣から初回体験を案内する。基準は COLUMN_TOPIC_CRITERIA_V1、判定は切り口Aが11/13点"
+    }
+  ],
+  "search_console_status": "取得済み（2026-11-13〜12-10。冷え性に関する流入はなし）",
+  "lead_answer": "これは、体が中の熱を逃がさないようにしているときによく起きることです。",
+  "claims": [
+    {
+      "text": "体温は普通なのに、手足だけ冷たいのはなぜ？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体が熱を守るしくみと今日できること",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "体温は36度台なのに、指先と足先だけが冷たい。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "それは体が熱を逃がさないように手足の血の流れを絞っているからです。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "筋肉との関係、今日できること、医療機関に相談したい冷えの目安を、新大宮のジムがまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体温は36度台で熱もないのに、指先と足先だけがずっと冷たい。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "これは、体が中の熱を逃がさないようにしているときによく起きることです。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "寒いと体は、手足の皮膚に近い血管を細くして血の流れを減らし、体の外へ熱が逃げるのを抑えます。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "手足が冷たくなるのは、この仕組みによるものです（[テルモ体温研究所](https://www.terumo-taion.jp/health/basic/article02.html)）。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "手足は、家でいえば「窓」",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冬の夜、窓のカーテンを閉めると、窓ぎわはひんやりしても、部屋の真ん中は冷えにくくなりますよね。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "熱の出口をふさいで、中を守っているわけです。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "体にとって、その窓にあたるのが手足です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "手のひらや足の裏の皮膚には、熱を外へ運ぶための「近道」の血管がたくさんあります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4861183/"
+    },
+    {
+      "text": "この近道は、暑くも寒くもないと感じる範囲の中でも、寒いほうに寄るとまとめて閉じ、暑いほうに寄るとまとめて開くことが分かっています（[研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC4861183/)）。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4861183/"
+    },
+    {
+      "text": "手足が冷たい日の体は、カーテンを閉めて、中の熱を守っている。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "そう考えると、体温計の数字が普通でも手足だけ冷たいことに、納得がいきます。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋肉を増やせば、それで解決？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "「冷え性なら筋肉をつけましょう」という話は、よく見かけます。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ここは少し落ち着いて考えたいところです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "じっとしているときに筋肉が使うエネルギーは、1kgあたり1日13kcalほどです（[研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC2980962/)）。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC2980962/"
+    },
+    {
+      "text": "心臓や腎臓は、同じ1kgでその30倍以上。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC2980962/"
+    },
+    {
+      "text": "筋肉が1kg増えても、座っているだけなら差は小さいのです。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC2980962/"
+    },
+    {
+      "text": "筋肉が力を出すのは、動いているとき。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "寒いと体がブルブルふるえるのも、筋肉を動かして熱をつくり、体温を下げないための反応です。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "気にしたいのは筋肉の量に加えて、その筋肉を1日の中でどれだけ使っているか、です。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "今日からできること",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "いま冷たいときは、手袋や靴下に加えて、首やお腹まわりにも一枚足してみてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体の中心が寒いと感じていると、手足の血管は閉じたままになりやすいからです。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4861183/"
+    },
+    {
+      "text": "まず、座りっぱなしの時間を区切ってみてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "電話は立って受ける。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "エレベーターを待つ代わりに階段を使う。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "1回は短くても、1日の中に何度も散らせば、動く時間はそれなりに増えます。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "そのうえで、週に何回か、少しきついと感じる運動を入れる。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋トレはその代表です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "回数は、続けられるところからで十分です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "運動すれば冷えがなくなる、とまでは言えません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ひとりだと後回しになりやすい人は、決まった時間に通う場所を持つのも一つの手です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "こんな冷えは、先に医療機関へ",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冷たい物に触れたとき、指が突然真っ白、または紫色になる（[日本皮膚科学会](https://qa.dermatol.or.jp/qa7/s1_q10.html)）",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "寒がりに加えて、疲れやすさ、むくみ、体重の増加がある（[日本内分泌学会](https://www.j-endo.jp/modules/patient/index.php?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "content_id=38)）",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "足の冷えやしびれに加えて、しばらく歩くとふくらはぎが痛くなり、休むとまた歩ける（[国立循環器病研究センター](https://www.ncvc.go.jp/hospital/pub/knowledge/disease/arteriosclerosis-obliterans/)）",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "じっとしていても足が痛む、足の傷が治らないときは早めに受診を。",
+      "source": "[一次情報URL] https://www.ncvc.go.jp/hospital/pub/knowledge/disease/arteriosclerosis-obliterans/"
+    },
+    {
+      "text": "片方の足が急に冷たくなって痛むときは、すぐに救急へ（[関西労災病院](https://www.kansaih.johas.go.jp/junkankinaika/treatment/aso)）。",
+      "source": "[一次情報URL] https://www.kansaih.johas.go.jp/junkankinaika/treatment/aso"
+    },
+    {
+      "text": "当てはまるときは、運動を始める前に相談してください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "動く習慣を、ここから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "新大宮の{{fact:name.short}}は、トレーニングで体を動かす時間をつくるジムです。",
+      "source": "[facts.md] name.short"
+    },
+    {
+      "text": "運動から遠ざかっている方も、初回体験（{{fact:service.training}} {{fact:trial.training_minutes}} {{fact:trial.price}}）から始められます。",
+      "source": "[facts.md] service.training, trial.training_minutes, trial.price"
+    },
+    {
+      "text": "冷え対策とは別の話ですが、館内には{{fact:oxygen.name}}と{{fact:denba.name}}もあります。",
+      "source": "[facts.md] oxygen.name, denba.name"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_coldhands)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "{{fact:hours.weekday}}、{{fact:hours.weekend}}（定休日：{{fact:hours.closed}}）",
+      "source": "[facts.md] hours.weekday, hours.weekend, hours.closed"
+    },
+    {
+      "text": "{{fact:address.store}}／{{fact:access.station}}／{{fact:access.parking}}",
+      "source": "[facts.md] address.store, access.station, access.parking"
+    },
+    {
+      "text": "体温は普通、",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "手足だけ冷たい",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体温は普通なのに、手足だけ冷たい？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "それは、体が中の熱を守ろうとしているからかもしれません。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "寒いと体は手足の血の流れを絞って、熱が外へ逃げるのを抑えます。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "冬の夜に窓のカーテンを閉めるのと同じです🪟",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋肉は量に加えて、1日の中でどれだけ動かしているかも大事。",
+      "source": "[一次情報URL] https://www.terumo-taion.jp/health/basic/article02.html"
+    },
+    {
+      "text": "座りっぱなしの時間を区切ることから始めてみてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "指が急に真っ白になるなど、医療機関に相談したい冷えの目安も、コラムにまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}

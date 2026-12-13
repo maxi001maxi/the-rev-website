@@ -153,3 +153,25 @@ test('BLOG_FAST fails closed if a published article points to a missing image', 
     fs.rmSync(root, { recursive: true, force: true });
   }
 });
+
+test('manually adopted editorial images use the exact image delta, not a full deploy', () => {
+  const plan = classifyXserverDeploy({
+    commitMessage: 'Merge pull request #353 from x/column/alcohol-image',
+    hasBeforeSha: true,
+    changedFiles: [
+      'assets/images/blog/thumb-sample.jpg',
+      'assets/images/blog/thumb-sample.jpg.typography.json',
+      'assets/images/blog/og/og-sample.jpg',
+      'assets/images/gbp/gbp-sample.jpg',
+      'assets/images/editorial-generated/sample-scene.png',
+      'editorial/image-qa/sample.json'
+    ]
+  });
+  assert.equal(plan.mode, DEPLOY_MODE.FULL_DELTA);
+  assert.ok(!plan.publicImpactFiles.some((f) => f.endsWith('.typography.json')));
+});
+
+test('typography sidecar alone has no Xserver public impact', () => {
+  const plan = classifyXserverDeploy({ changedFiles: ['assets/images/blog/thumb-sample.jpg.typography.json'] });
+  assert.equal(plan.mode, DEPLOY_MODE.SKIP);
+});

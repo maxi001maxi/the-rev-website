@@ -1,0 +1,21 @@
+{
+  "content_id": "BLOG-20261213-cold",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "scores": {
+    "reader": 84,
+    "sources_safety": 95
+  },
+  "pass": true,
+  "reviewer": "independent source+safety subagent scored this exact body: reader 84/100, sources+safety 95/100, total 17/20, pass, no factual errors. Store facts were not re-checked by the reviewer (covered by the facts check).",
+  "total": 17,
+  "issues": [],
+  "source_unverified": false,
+  "body_sha256": "672a4abe34964539ceb78ed66ae23dac9b4f95879962e6551a7785cd63727353"
+}
