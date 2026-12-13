@@ -25,7 +25,9 @@ const GENERATION_MODEL = String(process.env.EDITORIAL_IMAGE_GENERATION_MODEL || 
 const QA_MODEL = String(process.env.EDITORIAL_IMAGE_QA_MODEL || 'gpt-5.6').trim();
 const MAX_TOTAL_ATTEMPTS = Math.max(
   1,
-  Math.min(POLICY.max_generation_attempts, Number(job?.max_generation_attempts || POLICY.max_generation_attempts))
+  Math.min(POLICY.max_generation_attempts, Number(job?.max_generation_attempts || POLICY.max_generation_attempts),
+    // The workflow cap (owner: one paid generation, then a person looks at the picture).
+    Number(process.env.EDITORIAL_IMAGE_MAX_ATTEMPTS || POLICY.max_generation_attempts))
 );
 
 if (!OPENAI_API_KEY) throw new Error('OPENAI_API_KEY is required.');
