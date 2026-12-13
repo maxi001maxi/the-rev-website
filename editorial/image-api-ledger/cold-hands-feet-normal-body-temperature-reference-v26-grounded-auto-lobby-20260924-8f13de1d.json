@@ -373,9 +373,33 @@
     {
       "sequence": 8,
       "kind": "qc",
-      "status": "STARTED",
+      "status": "COMPLETED",
       "at": "2026-12-13T05:06:48.059Z",
-      "confirmed_cost": null
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_b3415aa81ce74978b85ce9c68799721e",
+      "response_id": "resp_02b8b997c0b3efa5006b1e27e9831487d28d9e2a0ed1dd2b8a",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 18491,
+        "input_tokens_details": {
+          "cache_write_tokens": 18488,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18488
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2730,
+        "output_tokens_details": {
+          "reasoning_tokens": 1855
+        },
+        "total_tokens": 21221
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-13T05:07:10.643Z",
+      "estimated_cost_jpy": null
     }
   ],
   "confirmed_cost": null
