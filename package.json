@@ -13,6 +13,7 @@
     "test:phase-9": "node scripts/test-phase-9.mjs",
     "test:daily-editorial-contract": "node scripts/test-daily-editorial-contract.mjs",
     "test:daily-editorial-state-machine": "node scripts/test-daily-editorial-state-machine.mjs",
+    "test:column-auto-merge": "node --test scripts/test-column-auto-merge.mjs",
     "test:column-readability": "node --test scripts/test-column-readability.mjs",
     "test:daily-creator": "node scripts/test-daily-creator-integration.mjs",
     "test:supervisor-qc-recovery": "node scripts/test-supervisor-qc-recovery.mjs",

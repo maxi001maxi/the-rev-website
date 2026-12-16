@@ -67,6 +67,7 @@
 - 承認なしに、OpenAI 以外の画像生成サービスへ送らない。
 
 ## 5. 公開の流れと証拠
+- コラムの原稿と画像ジョブは `column-auto/<slug>` に push する。`column-auto-merge.yml` が検査して main へ入れ、画像生成を始める（2026-12-16 店長承認。公開は店長）。
 - 流れ: 管理画面 `/admin/articles/` → 下書き保存（Supabase `admin_article_drafts`）→ Review & Publish → `api/admin/publish.mjs` → GitHub `content/blog/{slug}.md` → GitHub Actions「Deploy to Xserver」→ 反映の確認。
 - 公開済み記事を再公開する時は、編集画面から入る（`from=editor`）。
 - GitHub のファイルを直接編集すると、Supabase の下書きとずれる。直接編集したら、その旨を下書き側へ反映する。
