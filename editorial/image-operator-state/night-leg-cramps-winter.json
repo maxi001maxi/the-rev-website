@@ -1,10 +1,14 @@
 {
   "slug": "night-leg-cramps-winter",
-  "status": "BLOCKED_PROVIDER_CREDITS",
+  "status": "READY_CANDIDATE",
   "attempts_total": 1,
   "max_attempts": 1,
-  "last_error": "OpenAI Responses API failed: HTTP 429 / You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
   "job_path": "editorial/hybrid-image-jobs/night-leg-cramps-winter.json",
-  "updated_at": "2026-12-16T04:26:29.174Z",
-  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-372606ea"
+  "generated_scene_path": "assets/images/editorial-generated/night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2-scene.png",
+  "thumbnail": "assets/images/blog/thumb-night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2.jpg",
+  "og_image": "assets/images/blog/og/og-night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2.jpg",
+  "gbp_image": "assets/images/gbp/gbp-night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2.jpg",
+  "qa_report_path": "editorial/image-qa/night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2.json",
+  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-372606ea-r2",
+  "updated_at": "2026-12-16T04:37:51.300Z"
 }
