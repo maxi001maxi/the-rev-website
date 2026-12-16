@@ -39,6 +39,9 @@ jobs:
           git fetch origin "$GITHUB_REF"
           echo "BASE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
           git merge --no-ff --no-edit "$GITHUB_SHA"
+          # 検査コードを実行する前に、原稿と画像ジョブ以外が変わっていないことを確かめる。
+          git diff --quiet "$BASE" HEAD -- . ':(exclude)editorial/prepublication' ':(exclude)editorial/hybrid-image-jobs' \
+            || { echo "::error::コラム以外のファイルがあります。PRで確認してください。"; exit 1; }
 
       - name: Check that only one column changed and it passes the gates
         id: check
