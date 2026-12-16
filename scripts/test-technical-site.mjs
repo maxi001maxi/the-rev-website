@@ -40,7 +40,7 @@ for(const name of ['index.html','solution.html']){
  const club=clubs[0];assert.equal(club['@id'],'https://therev-lab.com/#business');
  assert.equal(club.name,'THE REV. CONDITIONING LAB.');
  assert.equal(club.address.postalCode,'630-8001');assert.equal(club.address.addressCountry,'JP');
- assert.equal(club.openingHoursSpecification.length,4);assert.equal(club.priceRange,undefined);
+ assert.equal(club.openingHoursSpecification.length,2);assert.equal(club.priceRange,undefined);
  assert.equal(club.aggregateRating,undefined);assert.equal(club.potentialAction.target,'https://cl.gyms.jp/t/CC2237480443/');
  const anchors=[...html.matchAll(/<a\b[^>]*>/g)].map(x=>x[0]).filter(x=>x.includes('https://cl.gyms.jp/'));
  const expectedBookingAnchors={'index.html':11,'solution.html':7}[name];
