@@ -1,13 +1,13 @@
 {
   "schema": "editorial-text-qc-v1",
   "content_id": "BLOG-20261216-cramps",
-  "body_sha256": "0c24f49f5bdd0634b6b276f3602b8b0caafcbc64fb90d7a39116758a4c2e98f3",
-  "evidence_sha256": "eff8d90d74d4001ae9598853415ba55ccdd86f6611377db84c83e2cc5ef789db",
+  "body_sha256": "73247d21018d521e869806c017f861759d9cfa3ed2b7cb350fde9566c5425d07",
+  "evidence_sha256": "cfff6ceb67b65336f45aa3ff802dab0fe750b78bc00d6cbca2da4f72476c8f30",
   "pass": true,
   "source_unverified": false,
   "issues": [],
   "total": 18,
-  "reviewer": "independent source+safety subagent (opus, Europe PMC abstracts + MSD page opened) scored the revised body: reader 90/100, sources+safety 92/100, total 18/20, pass. Its 3 minor recommendations (reference label, gradual sensory loss in consult list, stretch/1-min marked as example) were applied afterwards; the final body was re-checked by cli check only, not re-scored. Two lay-reader subagents (50s inactive woman, 30s desk worker) read an earlier draft; their fixes applied. Store facts covered by the facts check.",
+  "reviewer": "rewritten body scored by an independent source+safety subagent (opus, source pages opened): 18/20 pass with one required wording fix (DVT sign: see a doctor the same day), applied afterwards and re-checked by cli only. The owner approved the rewritten style in chat; wording changed after that approval (answer in lead, bedding sentence, consult section, NHS frequency sentence).",
   "external_ai_api_calls": 0,
-  "checked_at": "2026-12-16T04:10:54.449273Z"
+  "checked_at": "2026-12-16T04:53:42.163032Z"
 }
