@@ -1,0 +1,301 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "大掃除 ぎっくり腰",
+      "period": "2026-12-17",
+      "url": "https://www.google.com/complete/search?client=firefox&hl=ja&q=%E5%A4%A7%E6%8E%83%E9%99%A4%20%E3%81%8E%E3%81%A3%E3%81%8F%E3%82%8A%E8%85%B0",
+      "note": "入力候補に「大掃除 ぎっくり腰」「大掃除 腰が痛い」。"
+    },
+    {
+      "type": "suggest",
+      "query": "ぎっくり腰 朝",
+      "period": "2026-12-17",
+      "url": "https://www.google.com/complete/search?client=firefox&hl=ja&q=%E3%81%8E%E3%81%A3%E3%81%8F%E3%82%8A%E8%85%B0%20%E6%9C%9D",
+      "note": "入力候補に「朝起きたら」「朝が一番痛い」など10件。"
+    },
+    {
+      "type": "suggest",
+      "query": "大掃除 順番",
+      "period": "2026-12-17",
+      "url": "https://www.google.com/complete/search?client=firefox&hl=ja&q=%E5%A4%A7%E6%8E%83%E9%99%A4%20%E9%A0%86%E7%95%AA",
+      "note": "入力候補に「順番 おすすめ」「順番 コツ」。検索量は12月に山（2025年12月4,400、OpenSEO）。"
+    }
+  ],
+  "search_console_status": "取得していない（当サイトの Search Console はテーマの根拠にしない決まりのため）",
+  "lead_answer": "床みがきは朝いちばんに始めないでください。",
+  "claims": [
+    {
+      "text": "大掃除のぎっくり腰が心配なら、床みがきは朝いちばんに始めない",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3589804"
+    },
+    {
+      "text": "起きたての背骨は水を含んでふくらみ、ゆうべより約2cm背が高くなっています。",
+      "source": "[一次情報URL] https://scilit.com/publications/54cf6a90b28c1186def73df917b79ed6"
+    },
+    {
+      "text": "大掃除で腰に負担をかけにくい順番と、床をみがくときの体の使い方、受診の目安を、新大宮のジムがまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "年末の大掃除で腰を痛めたくないなら、床みがきは朝いちばんに始めないでください。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3589804"
+    },
+    {
+      "text": "起きたての腰は、深い前かがみが苦手だからです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3589804"
+    },
+    {
+      "text": "まずは立ったまま手が届く所から。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "床と重い物は、起きて2時間ほどたってからに回しましょう。",
+      "source": "[一次情報URL] https://stacks.cdc.gov/view/cdc/230416"
+    },
+    {
+      "text": "朝のあなたは、ゆうべより背が高い",
+      "source": "[一次情報URL] https://scilit.com/publications/54cf6a90b28c1186def73df917b79ed6"
+    },
+    {
+      "text": "背骨の骨と骨の間には、水をたっぷり含んだクッション（椎間板）がはさまっています。",
+      "source": "[一次情報URL] https://pubs.rsna.org/doi/abs/10.1148/radiology.188.2.8327677"
+    },
+    {
+      "text": "昼間は体の重みで、クッションの水が少しずつ押し出されます。",
+      "source": "[一次情報URL] https://pubs.rsna.org/doi/abs/10.1148/radiology.188.2.8327677"
+    },
+    {
+      "text": "横になって眠ると重みが抜け、今度は水を吸い戻してふくらみます。",
+      "source": "[一次情報URL] https://pubs.rsna.org/doi/abs/10.1148/radiology.188.2.8327677"
+    },
+    {
+      "text": "だから朝は、夜より背が高い。",
+      "source": "[一次情報URL] https://scilit.com/publications/54cf6a90b28c1186def73df917b79ed6"
+    },
+    {
+      "text": "その差は、平均で約2cmです。",
+      "source": "[一次情報URL] https://scilit.com/publications/54cf6a90b28c1186def73df917b79ed6"
+    },
+    {
+      "text": "ふくらんだクッションは、空気を入れたての浮き輪に似ています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ぱんぱんの浮き輪は、二つに折ろうとしても、なかなか曲がりません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "朝の背骨も前に曲がりにくく、無理に深くかがむと、クッションに強い力がかかると考えられています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3589804"
+    },
+    {
+      "text": "ただ、背が縮む分の半分以上は、起きて最初の1時間に起こります。",
+      "source": "[一次情報URL] https://scilit.com/publications/54cf6a90b28c1186def73df917b79ed6"
+    },
+    {
+      "text": "朝ごはんを食べて身じたくをするうちに、浮き輪の空気は少しずつ抜けていくわけです🎈",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "掃除の順番は「高さ」で決める",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ほこりは上から下へ落ちるので、掃除も上からが基本です。",
+      "source": "[一次情報URL] https://panasonic.jp/life/housework/100062.html"
+    },
+    {
+      "text": "これが、朝の腰にも都合がいい。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "起きて最初は、目の高さ。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "棚、鏡、窓の真ん中あたり",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体が動いてきたら、腰の高さ。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "台所の調理台、テーブル、洗面台",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "2時間ほどたったら、床と重い物。",
+      "source": "[一次情報URL] https://stacks.cdc.gov/view/cdc/230416"
+    },
+    {
+      "text": "床みがき、お風呂場、家具の移動",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "7時に起きた日なら、床は9時すぎからです。",
+      "source": "[一次情報URL] https://stacks.cdc.gov/view/cdc/230416"
+    },
+    {
+      "text": "2時間は、朝の体の変わり方から考えた目安です。",
+      "source": "[一次情報URL] https://stacks.cdc.gov/view/cdc/230416"
+    },
+    {
+      "text": "過ぎれば何をしても平気、という線ではありません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "だから、床での体の使い方も変えておきましょう。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "床では、片ひざと片手をつく",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/11303000/001376471.pdf"
+    },
+    {
+      "text": "立ったまま腰を折ると、上半身の重さを腰で支え続けることになります。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/11303000/001376471.pdf"
+    },
+    {
+      "text": "片ひざを床につき、ぞうきんを持っていない手も床へ。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/11303000/001376471.pdf"
+    },
+    {
+      "text": "重さを、ひざと腕にも分けてもらいます🧽",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/11303000/001376471.pdf"
+    },
+    {
+      "text": "遠くまで手を伸ばさず、体ごと進む。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/11303000/001376471.pdf"
+    },
+    {
+      "text": "一か所終わったら、いったん立ち上がる。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "重い物は、腰を落として体に引き寄せ、脚の力で立ち上がります。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/08-%E9%AA%A8%E3%80%81%E9%96%A2%E7%AF%80%E3%80%81%E7%AD%8B%E8%82%89%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B0%E7%97%9B%E3%81%A8%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF/%E8%85%B0%E7%97%9B"
+    },
+    {
+      "text": "向きを変えるときは、腰をひねらず、足から。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/08-%E9%AA%A8%E3%80%81%E9%96%A2%E7%AF%80%E3%80%81%E7%AD%8B%E8%82%89%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B0%E7%97%9B%E3%81%A8%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF/%E8%85%B0%E7%97%9B"
+    },
+    {
+      "text": "掃除をやめて、受診してほしいとき",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/08-%E9%AA%A8%E3%80%81%E9%96%A2%E7%AF%80%E3%80%81%E7%AD%8B%E8%82%89%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B0%E7%97%9B%E3%81%A8%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF/%E8%85%B0%E7%97%9B"
+    },
+    {
+      "text": "途中で腰が痛くなったら、その日の掃除はおしまいです。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/08-%E9%AA%A8%E3%80%81%E9%96%A2%E7%AF%80%E3%80%81%E7%AD%8B%E8%82%89%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B0%E7%97%9B%E3%81%A8%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF/%E8%85%B0%E7%97%9B"
+    },
+    {
+      "text": "脚がしびれる、力が入らない、尿や便が出にくい・もれる、熱がある。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/08-%E9%AA%A8%E3%80%81%E9%96%A2%E7%AF%80%E3%80%81%E7%AD%8B%E8%82%89%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B0%E7%97%9B%E3%81%A8%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF/%E8%85%B0%E7%97%9B"
+    },
+    {
+      "text": "腰の痛みにこうした症状が重なるときは、すぐに医療機関へ。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/08-%E9%AA%A8%E3%80%81%E9%96%A2%E7%AF%80%E3%80%81%E7%AD%8B%E8%82%89%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B0%E7%97%9B%E3%81%A8%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF/%E8%85%B0%E7%97%9B"
+    },
+    {
+      "text": "参考：[朝と夕方の背骨の曲がりやすさと負担（Adamsほか）](https://pubmed.ncbi.nlm.nih.gov/3589804)／[1日の身長の変化（Tyrrellほか）](https://scilit.com/publications/54cf6a90b28c1186def73df917b79ed6)／[椎間板の水分の朝と夕方の違い（Radiology）](https://pubs.rsna.org/doi/abs/10.1148/radiology.188.2.8327677)／[起床後2時間の腰の負担を減らす取り組み（CDC）](https://stacks.cdc.gov/view/cdc/230416)／[厚生労働省「職場における腰痛予防対策指針」](https://www.mhlw.go.jp/content/11303000/001376471.pdf)／[MSDマニュアル家庭版「腰痛」](https://www.msdmanuals.com/ja-jp/home/08-%E9%AA%A8%E3%80%81%E9%96%A2%E7%AF%80%E3%80%81%E7%AD%8B%E8%82%89%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B0%E7%97%9B%E3%81%A8%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF/%E8%85%B0%E7%97%9B)／[パナソニック「大掃除のコツ」](https://panasonic.jp/life/housework/100062.html)",
+      "source": "[一次情報URL] https://stacks.cdc.gov/view/cdc/230416"
+    },
+    {
+      "text": "新大宮のジムから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "かがむ、持ち上げる、立ち上がる。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "大掃除の動きは、筋トレで練習する動きとよく似ています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "自分のかがみ方は自分では見えにくいもの。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}でも、{{fact:session.posture_check}}。",
+      "source": "[facts.md] name.short, session.posture_check"
+    },
+    {
+      "text": "何を見るのかは[姿勢チェックのコラム](/blog/personal-gym-posture-check/)に、腰に不安がある方が伝えておきたいことは[初回の体調の伝え方](/blog/personal-gym-first-session-pain-health-history/)にまとめています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "初回体験は、{{fact:service.training}}が{{fact:trial.training_minutes}} {{fact:trial.price}}。",
+      "source": "[facts.md] service.training, trial.training_minutes, trial.price"
+    },
+    {
+      "text": "{{fact:access.station}}、{{fact:access.parking}}です。",
+      "source": "[facts.md] access.station, access.parking"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_cleaning)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "明日の朝は、目の高さの棚からどうぞ。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "大掃除の床は",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "朝を避けて",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "大掃除、床みがきは朝いちばんにしない",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3589804"
+    },
+    {
+      "text": "大掃除、朝から一気に床まで終わらせたくなりますよね。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "でも、床みがきは少し後に回すのがおすすめです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "眠っている間に背骨のクッションが水を吸ってふくらむので、朝の体は、ゆうべより平均で約2cm背が高い。",
+      "source": "[一次情報URL] https://scilit.com/publications/54cf6a90b28c1186def73df917b79ed6"
+    },
+    {
+      "text": "そのぶん、起きたての腰は深い前かがみが苦手です。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3589804"
+    },
+    {
+      "text": "まずは立ったまま届く棚や鏡から。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "床と重い物は、起きて2時間ほどたってから。",
+      "source": "[一次情報URL] https://stacks.cdc.gov/view/cdc/230416"
+    },
+    {
+      "text": "床では片ひざをついて、空いた手も床へ🧽",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/11303000/001376471.pdf"
+    },
+    {
+      "text": "高さで決める掃除の順番と、すぐに受診してほしい症状は、コラムにまとめました📖",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/08-%E9%AA%A8%E3%80%81%E9%96%A2%E7%AF%80%E3%80%81%E7%AD%8B%E8%82%89%E3%81%AE%E7%97%85%E6%B0%97/%E8%85%B0%E7%97%9B%E3%81%A8%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF/%E8%85%B0%E7%97%9B"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}

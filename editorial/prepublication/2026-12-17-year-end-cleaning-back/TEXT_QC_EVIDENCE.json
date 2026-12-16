@@ -1,0 +1,14 @@
+{
+  "content_id": "BLOG-20261217-cleaning",
+  "status": "PENDING_FINAL_QC",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "body_sha256": "c178f95936a401a4915fd3fda2ee7d2610e37f068ca1b376af7a371ce6683875",
+  "note": "機械チェックのみ合格。最終品質チェック係（関所2）は画像の後に行う。"
+}

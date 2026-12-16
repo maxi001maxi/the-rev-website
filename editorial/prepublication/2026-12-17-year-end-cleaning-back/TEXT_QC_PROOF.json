@@ -1,0 +1,15 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261217-cleaning",
+  "body_sha256": "c178f95936a401a4915fd3fda2ee7d2610e37f068ca1b376af7a371ce6683875",
+  "evidence_sha256": "c6ed918cdee06fd9d11593b8d838a0b06482decea4db14017e2d4130666721d2",
+  "pass": false,
+  "source_unverified": true,
+  "issues": [
+    "関所2（最終品質チェック係）が未実施"
+  ],
+  "total": null,
+  "reviewer": "PENDING: 最終品質チェック係の判定前。機械チェックのみ合格",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-16T22:00:18.730202Z"
+}
