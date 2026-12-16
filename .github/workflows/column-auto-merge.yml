@@ -1,0 +1,59 @@
+name: Column Auto Merge
+
+# column-auto/** に push したコラムを、検査に通れば main へ入れて画像生成を始める（2026-12-16 店長承認）。
+# 入れられるのは 1記事分の原稿フォルダと画像ジョブだけ。公開（Review & Publish）は店長が行う。
+on:
+  push:
+    branches: ['column-auto/**']
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: column-auto-merge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Merge the column branch locally
+        run: |
+          set -euo pipefail
+          git config user.name "column-auto-merge"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "$GITHUB_REF"
+          echo "BASE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          git merge --no-ff --no-edit "$GITHUB_SHA"
+          # 検査コードを実行する前に、原稿と画像ジョブ以外が変わっていないことを確かめる。
+          git diff --quiet "$BASE" HEAD -- . ':(exclude)editorial/prepublication' ':(exclude)editorial/hybrid-image-jobs' \
+            || { echo "::error::コラム以外のファイルがあります。PRで確認してください。"; exit 1; }
+
+      - name: Check that only one column changed and it passes the gates
+        id: check
+        run: node scripts/column-auto-merge-check.mjs "$BASE" "$GITHUB_SHA"
+
+      - name: Push to main
+        run: git push origin HEAD:main
+
+      # GITHUB_TOKEN の push は他のワークフローを起動しないため、画像生成を明示的に呼ぶ。
+      - name: Start image generation for this column only
+        if: steps.check.outputs.job_path != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JOB_PATH: ${{ steps.check.outputs.job_path }}
+        run: gh workflow run auto-editorial-hybrid-images.yml --ref main -f job_path="$JOB_PATH"
