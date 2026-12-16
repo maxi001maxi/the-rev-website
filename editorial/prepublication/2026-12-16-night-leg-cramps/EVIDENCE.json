@@ -1,191 +1,155 @@
 {
   "theme_basis": [
     {
-      "type": "search_console",
-      "query": "足がつる 冬",
-      "period": "2026-06-13〜2026-12-13",
-      "url": "https://app.openseo.so/p/4f2d1d52-a883-4e1b-8239-63d571ad0e15/search-performance",
-      "note": "当サイトのSearch Consoleでは足のつり関連の表示は0件。店長指示（2026-12-16）により、需要は世間の検索で判断した: Googleサジェスト（12/16取得）で「足がつる 冬 → 夜中／寝てる時／脱水／水分不足」「こむら返り 予防 → 寝る前／ストレッチ／サプリ」「足 つる マグネシウム」など冬・予防・サプリの言い回しが多数。既存記事52本に足のつりの記事は0件。根拠と反対意見の検討は story-shots/topic-selection/2026-12-16-v2.md の追記。店長承認済み。Googleトレンドは429で未確認"
+      "type": "suggest",
+      "query": "足がつる 冬 / こむら返り 予防",
+      "period": "2026-12-16",
+      "url": "https://www.google.com/complete/search?client=firefox&hl=ja&q=%E8%B6%B3%E3%81%8C%E3%81%A4%E3%82%8B",
+      "note": "Googleサジェストで「足がつる 冬 → 夜中／寝てる時」「こむら返り 予防 → 寝る前／ストレッチ」を確認（12/16）。当サイトのSearch Consoleは需要の根拠にしていない。"
     }
   ],
   "search_console_status": "取得済み（2026-06-13〜12-13。足のつりに関する表示は0件。店長指示によりテーマの根拠にはしていない）",
-  "lead_answer": "足のつり（こむら返り）の薬の処方や検索は、冬より夏のほうが多かったという調査があり、冷えだけが原因とは言い切れません。",
+  "lead_answer": "寝ている間に下を向く「つま先」が、関係しているかもしれません。",
   "claims": [
     {
-      "text": "冬の夜中に足がつるのはなぜ？",
+      "text": "夜中に足がつるのは、「下を向いたつま先」のせいかもしれない",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC3361473/"
+    },
+    {
+      "text": "明け方にふくらはぎがギュッと固まるのはなぜ？",
       "source": "[事実なし]"
     },
     {
-      "text": "サプリより先に、寝る前の1分",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "寝ている間のつま先の向きと掛け布団の話から、寝る前の1分のストレッチ、つったときの伸ばし方まで、新大宮のジムがまとめました。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "足のつり（こむら返り）の薬の処方や検索は、実は冬より夏に多いという海外の調査があります。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
-    },
-    {
-      "text": "マグネシウムのサプリより先に試したい寝る前のストレッチと、医療機関に相談したいつり方の目安を、新大宮のジムがまとめました。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32956536/"
-    },
-    {
-      "text": "明け方、布団の中で伸びをした瞬間、ふくらはぎがギュッと固まり、声も出せずに収まるのを待つ。",
+      "text": "明け方、ふくらはぎが「ギュッ」と固まって飛び起きる。",
       "source": "[事実なし]"
     },
     {
-      "text": "寒い朝だと「冷えたせいかな」と思いますよね。",
+      "text": "つま先がピンと伸びたまま戻らず、声も出ない。",
       "source": "[事実なし]"
     },
     {
-      "text": "ところが、足のつり（こむら返り）の薬の処方や検索は、冬より夏のほうが多かったという調査があり、冷えだけが原因とは言い切れません。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "寝ている間に下を向く「つま先」が、関係しているかもしれません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC3361473/"
     },
     {
-      "text": "薬も検索も、多いのは夏",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "寝ている間、ふくらはぎは「縮んだまま」",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC3361473/"
     },
     {
-      "text": "調べたのはカナダの研究チームです。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "寝ている間、足首は力が抜けて、つま先が自然と下を向きます。",
+      "source": "[一次情報URL] https://my.clevelandclinic.org/health/diseases/14170-leg-cramps"
     },
     {
-      "text": "見たのは、ある州で50歳以上の人に出された足のつりの薬の数。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "冬の掛け布団がきつく足先を押さえていると、つま先は下を向いたままになりがちです。",
+      "source": "[一次情報URL] https://www.bannerhealth.com/healthcareblog/advise-me/7-ways-to-prevent-night-leg-cramps"
     },
     {
-      "text": "それに、アメリカとオーストラリアでの「足のつり」の検索数です。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "するとふくらはぎは、長いあいだ「縮んだまま」になります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC3361473/"
     },
     {
-      "text": "どちらも真夏に多く、真冬に少なく、真夏は真冬のおよそ2倍でした。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "筋肉には「縮め」という信号と、「張りすぎだから、ゆるめ」というブレーキの信号があります。",
+      "source": "[一次情報URL] https://www.gssiweb.org/sports-science-exchange/article/exercise-associated-muscle-cramp"
     },
     {
-      "text": "なぜ夏なのかは、研究者もまだ分からないとしています。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "ブレーキのセンサーは筋肉の端の腱にあり、引っ張られると働きます。",
+      "source": "[一次情報URL] https://www.gssiweb.org/sports-science-exchange/article/exercise-associated-muscle-cramp"
     },
     {
-      "text": "日本でも同じかは分かっていません。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "ところが筋肉が縮んだままだと腱がたるみ、ブレーキがかかりにくい。",
+      "source": "[一次情報URL] https://www.gssiweb.org/sports-science-exchange/article/exercise-associated-muscle-cramp"
     },
     {
-      "text": "それでも、冷えのせいと決めつけるのは早そうです。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "そこへ「縮め」の信号が重なると止められず、筋肉が勝手に固まってしまう。",
+      "source": "[一次情報URL] https://www.gssiweb.org/sports-science-exchange/article/exercise-associated-muscle-cramp"
     },
     {
-      "text": "医療事典のMSDマニュアルは、夜の足のつりの多くは、はっきりした理由のない、害の少ないものだとしています。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "これが足がつる仕組みの一つと考えられています。",
+      "source": "[一次情報URL] https://www.gssiweb.org/sports-science-exchange/article/exercise-associated-muscle-cramp"
     },
     {
-      "text": "起きやすくする要因に挙がっているのは、脱水や血液中のミネラルの不足、そしてふくらはぎの筋肉の張り。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "つったときにふくらはぎを伸ばすと治まりやすいのも、腱が引っ張られてブレーキが戻るからだと考えられています。",
+      "source": "[一次情報URL] https://www.gssiweb.org/sports-science-exchange/article/exercise-associated-muscle-cramp"
     },
     {
-      "text": "張りの理由には、ストレッチ不足や運動不足が書かれています。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "寝る前の1分でできること",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "中高年に多いものの、若い人にも起こるそうです。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "壁に両手をつき、片脚を一歩うしろへ引く。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "冬でも夏でも、まず目を向けたいのはこの張りです。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "うしろ脚のかかとを床につけたまま、体をゆっくり前へ。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "サプリの前に、布団の前",
+      "text": "ふくらはぎが伸びたら2〜3秒止めて、戻す。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
+    },
+    {
+      "text": "左右交互に数回ずつ。",
       "source": "[事実なし]"
     },
     {
-      "text": "「足がつる」で調べると、マグネシウムのサプリがたくさん出てきます。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32956536/"
+      "text": "英国の公的な医療サイトNHSは、寝る前を含めて1日3回を勧めています。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "ところが主に60代の人の試験をまとめると、マグネシウムと効き目のない薬（偽薬）とで、つる回数にほとんど差がありませんでした。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32956536/"
+      "text": "まずは寝る前の1分から。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "妊娠中のつりは、結果が分かれていて、まだはっきりしません。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32956536/"
+      "text": "布団に入ったら、足元の掛け布団を少しゆるめ、つま先が押されないすき間を作っておきましょう。",
+      "source": "[一次情報URL] https://www.bannerhealth.com/healthcareblog/advise-me/7-ways-to-prevent-night-leg-cramps"
     },
     {
-      "text": "すでに飲んでいる人は、続けるかどうかを医師や薬剤師に相談してみてください。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32956536/"
-    },
-    {
-      "text": "それより試しやすいのが、寝る直前のストレッチです。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
-    },
-    {
-      "text": "布団に入る前に、ふくらはぎと太ももの裏を、痛くない程度にゆっくり伸ばす。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/22341378/"
-    },
-    {
-      "text": "ふくらはぎは、たとえば壁に手をついて片足を後ろに引き、かかとを床につけたまま。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
-    },
-    {
-      "text": "太ももの裏は、座って片脚を前に伸ばし、背すじを伸ばしたまま体を少し前へ倒します。",
+      "text": "つってしまったら",
       "source": "[事実なし]"
     },
     {
-      "text": "左右合わせて1分ほどを目安に、始めてみてください。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "脚をまっすぐ伸ばし、つま先をすね側へゆっくり引き寄せます。",
+      "source": "[一次情報URL] https://my.clevelandclinic.org/health/diseases/14170-leg-cramps"
     },
     {
-      "text": "夜中につってしまったときも、伸ばすのが基本です。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "手が届かなければ、タオルを足裏に掛けて引いても大丈夫です。",
+      "source": "[事実なし]"
     },
     {
-      "text": "手でつま先を自分のほうへ引っぱると、ふくらはぎが伸びて、収まりやすくなります。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "つま先をさらに下へ伸ばすと、ふくらはぎはもっと縮むので避けましょう。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC3361473/"
     },
     {
-      "text": "55歳を超える80人を2組に分けた試験では、6週間、毎晩寝る直前にふくらはぎと太もも裏を伸ばした組のほうが、つる回数も痛みも少なくなっていました。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/22341378/"
+      "text": "原因がはっきりしないつりも多くあります。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "対象は年配の人なので、若い人に同じだけ効くかは分かりません。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/22341378/"
+      "text": "足のつりで眠れない夜が続く、脚のしびれやむくみがある、薬を飲み始めてからつるようになった（薬は自己判断でやめないでください）。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "ストレッチで様子を見ないほうがいいとき",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "そんなときは医師や薬剤師に相談を。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "足だけでなく、腕やおなか・背中の筋肉もつる。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "10分以上おさまらない、我慢できないほど痛むときは、その日のうちに受診してください。",
+      "source": "[一次情報URL] https://my.clevelandclinic.org/health/diseases/14170-leg-cramps"
     },
     {
-      "text": "筋肉がぴくぴくする。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "片脚だけが急に腫れて痛む、赤く熱をもつときは、その日のうちに受診を。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
     },
     {
-      "text": "力が入りにくい。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "息苦しさや胸の痛みもあれば、すぐに119番へ。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
     },
     {
-      "text": "つったとき以外も感覚が鈍い。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
-    },
-    {
-      "text": "利尿薬を飲んだ後につる。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
-    },
-    {
-      "text": "こうしたときは、伸ばして様子を見るより、医療機関に相談してください。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
-    },
-    {
-      "text": "急に力が入らない・感覚がなくなった、症状が重い、吐いたり下したり汗を大量にかいたりした後につる。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
-    },
-    {
-      "text": "そんなときは、すぐに受診を。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
-    },
-    {
-      "text": "参考：[足のつりの処方・検索の季節差（Garrisonほか、2015年）](https://pubmed.ncbi.nlm.nih.gov/25623650/)／[マグネシウムの試験のまとめ（コクラン、2020年）](https://pubmed.ncbi.nlm.nih.gov/32956536/)／[寝る前のストレッチの試験（Hallegraeffほか、2012年）](https://pubmed.ncbi.nlm.nih.gov/22341378/)／[MSDマニュアル家庭版「筋肉のけいれん」](https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93)",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "参考：[NHS「Leg cramps」](https://www.nhs.uk/conditions/leg-cramps/)／[Cleveland Clinic「Leg Cramps」](https://my.clevelandclinic.org/health/diseases/14170-leg-cramps)／[GSSI「運動で起こる筋けいれん」](https://www.gssiweb.org/sports-science-exchange/article/exercise-associated-muscle-cramp)／[NHS「DVT」](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/)／[Banner Health「夜の足のつり」](https://www.bannerhealth.com/healthcareblog/advise-me/7-ways-to-prevent-night-leg-cramps)／[夜のこむら返りの患者調査](https://pmc.ncbi.nlm.nih.gov/articles/PMC3361473/)",
+      "source": "[事実なし]"
     },
     {
       "text": "新大宮のジムから",
@@ -224,44 +188,48 @@
       "source": "[facts.md] address.store, access.station, access.parking"
     },
     {
-      "text": "夜中の足のつり、",
+      "text": "夜中の足つり",
       "source": "[事実なし]"
     },
     {
-      "text": "実は夏に多い",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "寝る前の1分",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "冬の夜中に足がつる？",
+      "text": "夜中に足がつるのはなぜ？",
       "source": "[事実なし]"
     },
     {
-      "text": "明け方、布団の中でふくらはぎがギュッ。",
+      "text": "明け方、ふくらはぎがギュッと固まって目が覚める。",
       "source": "[事実なし]"
     },
     {
-      "text": "寒い朝だと、つい冷えのせいにしたくなりますよね。",
+      "text": "寝ている間の「つま先の向き」が関係しているかもしれません。",
       "source": "[事実なし]"
     },
     {
-      "text": "ところがカナダの研究チームの調査では、足のつりの薬の処方も検索も冬より夏のほうが多く、真夏は真冬のおよそ2倍でした。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25623650/"
+      "text": "眠っている足は力が抜けて、つま先が下向きに。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC3361473/"
     },
     {
-      "text": "「足がつる」で調べると出てくるマグネシウムのサプリも、主に60代の方を対象にした試験のまとめでは、つる回数にほとんど差がありませんでした。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32956536/"
+      "text": "冬の掛け布団がきつく足先を押さえると、ふくらはぎは縮んだままになりがちです。",
+      "source": "[一次情報URL] https://www.bannerhealth.com/healthcareblog/advise-me/7-ways-to-prevent-night-leg-cramps"
     },
     {
-      "text": "それより今夜から試しやすいのが、布団に入る直前に、ふくらはぎと太ももの裏をゆっくり伸ばすこと🌙",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/22341378/"
+      "text": "縮んだ筋肉は、力をゆるめるブレーキがかかりにくいと考えられています。",
+      "source": "[一次情報URL] https://www.gssiweb.org/sports-science-exchange/article/exercise-associated-muscle-cramp"
     },
     {
-      "text": "腕やおなかもつる、力が入りにくい、急に感覚がなくなったといったときは、伸ばして様子を見ずに医療機関へ。",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "今夜は布団に入る前に、壁に手をついてふくらはぎを1分ほど伸ばしてみてください🌙 足元の掛け布団を少しゆるめるのもおすすめです。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
     },
     {
-      "text": "相談したいつり方の目安も、コラムにまとめました📖",
-      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/09-%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97/%E8%84%B3-%E8%84%8A%E9%AB%84-%E6%9C%AB%E6%A2%A2%E7%A5%9E%E7%B5%8C%E3%81%AE%E7%97%85%E6%B0%97%E3%81%AE%E7%97%87%E7%8A%B6/%E7%AD%8B%E8%82%89%E3%81%AE%E3%81%91%E3%81%84%E3%82%8C%E3%82%93"
+      "text": "眠れないほど続く、しびれやむくみがあるときは、医療機関に相談を。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/leg-cramps/"
+    },
+    {
+      "text": "仕組みと、つった瞬間の伸ばし方はコラムにまとめました📖",
+      "source": "[事実なし]"
     },
     {
       "text": "[BLOG_URL]",

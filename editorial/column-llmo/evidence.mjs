@@ -61,11 +61,13 @@ function sourceError(source, sentence, facts, factsText) {
 function basisError(b) {
   if (b?.type === 'muse') return URL_RE.test(b.url || '') ? '' : 'muse は質問のURLが必要';
   if (b?.type === 'search_console') return b.query && b.period ? '' : 'search_console は検索語(query)と期間(period)が必要';
+  // 世間の検索の言い回し（サジェスト・質問サイト等）。2026-12-16 店長指示で需要の根拠に使う。
+  if (b?.type === 'suggest') return b.query && b.period && URL_RE.test(b.url || '') ? '' : 'suggest は検索語(query)・確認日(period)・URLが必要';
   if (b?.type === 'ai_measurement') {
     const ok = /^\d{4}-\d{2}-\d{2}$/.test(b.date || '') && Number(b.question) >= 1 && Number(b.question) <= 15;
     return ok ? '' : 'ai_measurement は計測日(date)と質問番号(question 1〜15)が必要';
   }
-  return '根拠の type は muse / search_console / ai_measurement';
+  return '根拠の type は muse / search_console / suggest / ai_measurement';
 }
 
 export function checkEvidence(documents, memo, { facts, factsText }) {

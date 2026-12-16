@@ -9,11 +9,10 @@
     "llmo_answers_in_lead": true
   },
   "scores": {
-    "reader": 90,
-    "sources_safety": 92
+    "sources_safety_out_of_20": 18
   },
   "pass": true,
-  "reviewer": "independent source+safety subagent (opus, Europe PMC abstracts + MSD page opened) scored the revised body: reader 90/100, sources+safety 92/100, total 18/20, pass. Its 3 minor recommendations (reference label, gradual sensory loss in consult list, stretch/1-min marked as example) were applied afterwards; the final body was re-checked by cli check only, not re-scored. Two lay-reader subagents (50s inactive woman, 30s desk worker) read an earlier draft; their fixes applied. Store facts covered by the facts check.",
+  "reviewer": "rewritten body scored by an independent source+safety subagent (opus, source pages opened): 18/20 pass with one required wording fix (DVT sign: see a doctor the same day), applied afterwards and re-checked by cli only. The owner approved the rewritten style in chat; wording changed after that approval (answer in lead, bedding sentence, consult section, NHS frequency sentence).",
   "total": 18,
   "issues": [],
   "source_unverified": false,

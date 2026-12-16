@@ -116,6 +116,7 @@ test('数字のある文は「事実なし」にできない', () => {
 test('テーマの根拠が空・冒頭に答えが無いと不合格', () => {
   assert.equal(evid(filled({ theme_basis: [] })).checks.llmo_theme_has_basis, false);
   assert.equal(evid(filled({ theme_basis: [{ type: 'muse' }] })).checks.llmo_theme_has_basis, false);
+  assert.equal(evid(filled({ theme_basis: [{ type: 'suggest', query: '足がつる', period: '2026-12-16' }] })).checks.llmo_theme_has_basis, false);
   assert.equal(evid(filled({ lead_answer: '本文のどこにも無い答えの文です。' })).checks.llmo_answers_in_lead, false);
 });
 

@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-16T04:10:39.910Z",
+  "checked_at": "2026-12-16T04:53:29.425Z",
   "updating": null,
   "mode": "warn",
   "run": "manual",
   "completed": true,
-  "canon_source": "private",
+  "canon_source": "fallback",
   "unresolved_placeholders": [],
   "pass": true,
   "checks": {
