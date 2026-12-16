@@ -12,34 +12,24 @@ function folder(body, qc) {
   if (qc) fs.writeFileSync(path.join(dir, 'TEXT_QC_EVIDENCE.json'), JSON.stringify(typeof qc === 'function' ? qc(dir) : qc));
   return dir;
 }
-const good = (dir) => ({ reader: { score: 80, would_read_again: true, reviewer: 'sub', body_sha256: bodySha(dir) }, sources: { score: 85 } });
+const good = (dir) => ({ final_qc: { score: 84, publish_ready: true, reviewer: 'opus-final', sources_opened: true, fixed: ['見出しを直した'], body_sha256: bodySha(dir) } });
 
-test('採点がそろい、本文が採点時のままなら合格', () => {
+test('最終チェックが80点以上・公開可・出典照合済み・本文そのままなら合格', () => {
   assert.deepEqual(gate(folder('本文', good)), []);
 });
-test('読者採点が無ければ不合格（出典の点だけでは進めない）', () => {
-  const errs = gate(folder('本文', { scores: { sources_safety_out_of_20: 18 } }));
-  assert.ok(errs.some((e) => e.includes('読者')));
+test('最終チェックの記録が無ければ不合格（旧形式の採点だけでは進めない）', () => {
+  assert.ok(gate(folder('本文', { scores: { sources_safety_out_of_20: 18 } }))[0].includes('final_qc'));
 });
-test('75点未満・「また読みたい」なしは不合格', () => {
-  const errs = gate(folder('本文', (d) => ({ ...good(d), reader: { ...good(d).reader, score: 59, would_read_again: false } })));
+test('80点未満・公開不可は不合格', () => {
+  const errs = gate(folder('本文', (d) => ({ final_qc: { ...good(d).final_qc, score: 72, publish_ready: false } })));
   assert.equal(errs.length, 2);
 });
-test('採点のあとに本文を直したら不合格（採点し直しが要る）', () => {
+test('出典を開いていなければ不合格', () => {
+  const errs = gate(folder('本文', (d) => ({ final_qc: { ...good(d).final_qc, sources_opened: false } })));
+  assert.ok(errs.some((e) => e.includes('出典')));
+});
+test('係の合格後に本文を変えたら不合格', () => {
   const dir = folder('本文', good);
   fs.writeFileSync(path.join(dir, 'ARTICLE.json'), JSON.stringify({ body_markdown: '本文を直した' }));
-  assert.ok(gate(dir).some((e) => e.includes('採点し直す')));
-});
-test('旧形式の出典20点満点は100点換算で読む', () => {
-  const errs = gate(folder('本文', (d) => ({ reader: good(d).reader, scores: { sources_safety_out_of_20: 18 } })));
-  assert.deepEqual(errs, []);
-});
-test('出典の文言修正だけなら、出典係の再確認つきで読者点を引き継げる', () => {
-  const dir = folder('本文', good);
-  const qc = JSON.parse(fs.readFileSync(path.join(dir, 'TEXT_QC_EVIDENCE.json'), 'utf8'));
-  fs.writeFileSync(path.join(dir, 'ARTICLE.json'), JSON.stringify({ body_markdown: '本文（受診の目安を直した）' }));
-  qc.reader.carry_over_reason = '出典係の必須指摘の文言修正のみ。冒頭・構成・発見は不変';
-  qc.sources.body_sha256 = bodySha(dir);
-  fs.writeFileSync(path.join(dir, 'TEXT_QC_EVIDENCE.json'), JSON.stringify(qc));
-  assert.deepEqual(gate(dir), []);
+  assert.ok(gate(dir).some((e) => e.includes('見せ直す')));
 });
