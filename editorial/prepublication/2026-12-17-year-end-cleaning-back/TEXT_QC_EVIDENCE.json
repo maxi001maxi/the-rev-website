@@ -1,6 +1,5 @@
 {
   "content_id": "BLOG-20261217-cleaning",
-  "status": "PENDING_FINAL_QC",
   "checks": {
     "llmo_facts_match": true,
     "llmo_no_duplicate_theme": true,
@@ -9,6 +8,28 @@
     "llmo_evidence_complete": true,
     "llmo_answers_in_lead": true
   },
-  "body_sha256": "7a92a87b269a7bdb5ea34f5ae868da9830772ed3ec68a19089377d5eec340b99",
-  "note": "機械チェックのみ合格。最終品質チェック係（関所2）は画像の後に行う。"
+  "body_sha256": "f9a7246f2e72cecad293066e2fb4ec0584c2da0d0bac426c61e40537b2015aea",
+  "final_qc": {
+    "score": 81,
+    "publish_ready": true,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）",
+    "sources_opened": true,
+    "sources_opened_count": 7,
+    "fixed": [
+      "冒頭3文を検索の3つの意図（腰を痛めないコツ／順番／痛くなったら）に一度で答える形に直した（『腰の負担はぐっと減らせます』という約束めいた締めを削除し、片ひざ・痛くなったら切り上げるを冒頭に入れた）",
+      "本文に狙う語『ぎっくり腰』が1回も無かったため、対処の見出しを『ぎっくり腰かな、と思ったら』に変え、本文にも『ぎくっとしたり』を追加",
+      "説明文に『ぎっくり腰』『高さで決める』を入れた（build.py）",
+      "出典ずれの修正: MSDは回復のために『歩く』とは書いていないため、『軽く歩くところから戻しましょう』→『痛みの出ない範囲で、ふだんの動きを少しずつ戻しましょう』（MSD『軽い運動を続けるように勧めています』に一致）",
+      "注意文（2時間は目安…）の文末の🎈を外し、意味の合う🧹を『上から始める』の文末へ移した（注意を装飾しない）",
+      "ev.py の根拠パターンに『ふだんの動き』『ぎくっと』を追加し、EVIDENCE.json を再生成。proof.py pending・読みやすさチェックとも合格"
+    ],
+    "breakdown": {
+      "読みたくなるか・発見があるか": 23,
+      "この店の人が書いた感じ": 10,
+      "冒頭で答える・検索とAIの回答（SEO/LLMO/GEO）": 18,
+      "事実と出典": 18,
+      "画像・GBP・ストーリーの仕上がり": 12
+    },
+    "body_sha256": "1bbcd4be66e1a031567e903d96e90bfee504e4065de0e7fc1f994ec6fd007c3b"
+  }
 }

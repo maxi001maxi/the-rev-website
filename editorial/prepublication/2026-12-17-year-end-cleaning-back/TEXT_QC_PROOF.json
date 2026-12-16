@@ -1,15 +1,13 @@
 {
   "schema": "editorial-text-qc-v1",
   "content_id": "BLOG-20261217-cleaning",
-  "body_sha256": "7a92a87b269a7bdb5ea34f5ae868da9830772ed3ec68a19089377d5eec340b99",
-  "evidence_sha256": "e2e46c121ef4db00fe4f9dd6fd9875fe1000a42fece5bbe8e6ff3c68d2059939",
-  "pass": false,
-  "source_unverified": true,
-  "issues": [
-    "関所2（最終品質チェック係）が未実施"
-  ],
-  "total": null,
-  "reviewer": "PENDING: 最終品質チェック係の判定前。機械チェックのみ合格",
+  "body_sha256": "f9a7246f2e72cecad293066e2fb4ec0584c2da0d0bac426c61e40537b2015aea",
+  "evidence_sha256": "3f0d76d2b6552ea706722f0d3bbe296f1686e3dc2d7f1c97cb48a658737d0635",
+  "pass": true,
+  "source_unverified": false,
+  "issues": [],
+  "total": 16,
+  "reviewer": "最終品質チェック係（Opus サブエージェント・書いた本体とは別）: 81/100（20点換算 16）。出典URLを開いて照合",
   "external_ai_api_calls": 0,
-  "checked_at": "2026-12-16T23:21:19.201588Z"
+  "checked_at": "2026-12-16T23:28:30.531148Z"
 }
