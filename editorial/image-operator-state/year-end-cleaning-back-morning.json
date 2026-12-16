@@ -1,0 +1,14 @@
+{
+  "slug": "year-end-cleaning-back-morning",
+  "status": "READY_CANDIDATE",
+  "attempts_total": 1,
+  "max_attempts": 1,
+  "job_path": "editorial/hybrid-image-jobs/year-end-cleaning-back-morning.json",
+  "generated_scene_path": "assets/images/editorial-generated/year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c-scene.png",
+  "thumbnail": "assets/images/blog/thumb-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg",
+  "og_image": "assets/images/blog/og/og-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg",
+  "gbp_image": "assets/images/gbp/gbp-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg",
+  "qa_report_path": "editorial/image-qa/year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.json",
+  "asset_version": "reference-v26-grounded-auto-4387-75-f4dfc84c",
+  "updated_at": "2026-12-16T23:24:13.008Z"
+}
