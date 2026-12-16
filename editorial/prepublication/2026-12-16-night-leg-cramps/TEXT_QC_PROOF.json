@@ -1,0 +1,13 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261216-cramps",
+  "body_sha256": "0c24f49f5bdd0634b6b276f3602b8b0caafcbc64fb90d7a39116758a4c2e98f3",
+  "evidence_sha256": "eff8d90d74d4001ae9598853415ba55ccdd86f6611377db84c83e2cc5ef789db",
+  "pass": true,
+  "source_unverified": false,
+  "issues": [],
+  "total": 18,
+  "reviewer": "independent source+safety subagent (opus, Europe PMC abstracts + MSD page opened) scored the revised body: reader 90/100, sources+safety 92/100, total 18/20, pass. Its 3 minor recommendations (reference label, gradual sensory loss in consult list, stretch/1-min marked as example) were applied afterwards; the final body was re-checked by cli check only, not re-scored. Two lay-reader subagents (50s inactive woman, 30s desk worker) read an earlier draft; their fixes applied. Store facts covered by the facts check.",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-16T04:10:54.449273Z"
+}

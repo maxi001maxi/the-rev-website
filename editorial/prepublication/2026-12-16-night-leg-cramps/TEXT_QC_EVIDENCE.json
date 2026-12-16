@@ -1,0 +1,21 @@
+{
+  "content_id": "BLOG-20261216-cramps",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "scores": {
+    "reader": 90,
+    "sources_safety": 92
+  },
+  "pass": true,
+  "reviewer": "independent source+safety subagent (opus, Europe PMC abstracts + MSD page opened) scored the revised body: reader 90/100, sources+safety 92/100, total 18/20, pass. Its 3 minor recommendations (reference label, gradual sensory loss in consult list, stretch/1-min marked as example) were applied afterwards; the final body was re-checked by cli check only, not re-scored. Two lay-reader subagents (50s inactive woman, 30s desk worker) read an earlier draft; their fixes applied. Store facts covered by the facts check.",
+  "total": 18,
+  "issues": [],
+  "source_unverified": false,
+  "body_sha256": "0c24f49f5bdd0634b6b276f3602b8b0caafcbc64fb90d7a39116758a4c2e98f3"
+}
