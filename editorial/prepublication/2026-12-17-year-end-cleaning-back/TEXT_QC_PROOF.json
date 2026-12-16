@@ -1,8 +1,8 @@
 {
   "schema": "editorial-text-qc-v1",
   "content_id": "BLOG-20261217-cleaning",
-  "body_sha256": "c178f95936a401a4915fd3fda2ee7d2610e37f068ca1b376af7a371ce6683875",
-  "evidence_sha256": "c6ed918cdee06fd9d11593b8d838a0b06482decea4db14017e2d4130666721d2",
+  "body_sha256": "7a92a87b269a7bdb5ea34f5ae868da9830772ed3ec68a19089377d5eec340b99",
+  "evidence_sha256": "e2e46c121ef4db00fe4f9dd6fd9875fe1000a42fece5bbe8e6ff3c68d2059939",
   "pass": false,
   "source_unverified": true,
   "issues": [
@@ -11,5 +11,5 @@
   "total": null,
   "reviewer": "PENDING: 最終品質チェック係の判定前。機械チェックのみ合格",
   "external_ai_api_calls": 0,
-  "checked_at": "2026-12-16T22:00:18.730202Z"
+  "checked_at": "2026-12-16T23:21:19.201588Z"
 }
