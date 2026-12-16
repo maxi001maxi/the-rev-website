@@ -12,10 +12,10 @@
 | access.parking_entry | 国道24号線側からは直接入れないため、川沿いの道路側からお入りください | 確認済み | access.html | 川沿い道路側からお入りください |
 | access.bike | 自転車・バイク置き場あり | 確認済み | access.html | 自転車・バイク置き場あり |
 | access.parking_count | （駐車できる台数） | 未確認 | - | - |
-| hours.weekday | 火・水・木 9:00–13:00／15:00–19:00 | 確認済み | access.html | 火・水・木 9:00〜13:00 / 15:00〜19:00 |
-| hours.weekend | 土・日 9:00–13:00／14:00–18:00 | 確認済み | access.html | 土・日 9:00〜13:00 / 14:00〜18:00 |
-| hours.closed | 月曜日・金曜日 | 確認済み | access.html | 月曜日・金曜日 |
-| hours.holidays | （祝日の扱い） | 未確認 | - | - |
+| hours.weekday | 月〜金 9:00–20:00 | 確認済み | access.html | 月〜金 9:00〜20:00 |
+| hours.weekend | 土・日・祝 9:00–19:00 | 確認済み | access.html | 土・日・祝 9:00〜19:00 |
+| hours.closed | なし（完全予約制） | 確認済み | access.html | なし（完全予約制） |
+| hours.holidays | 土・日と同じ（9:00–19:00） | 確認済み（店長 2026-12-14） | access.html | 土・日・祝 9:00〜19:00 |
 | booking.policy | 完全予約制 | 確認済み | access.html | 完全予約制 |
 | booking.method | 外部予約サイトでメニューと日時を選びます | 確認済み | index.html | 予約は外部サイトでメニューと日時を選びます |
 | booking.url | https://cl.gyms.jp/t/CC2237480443/ | 確認済み | index.html | https://cl.gyms.jp/t/CC2237480443/ |
