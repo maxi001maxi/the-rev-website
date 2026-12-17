@@ -143,8 +143,16 @@ assert.match(mainJs, /eventName !== 'reserve_click'.*destination_type === 'reser
 assert.ok(!mainJs.includes('health_condition'));
 assert.ok(!mainJs.includes('injury_or_medical_information'));
 
-assert.match(homeHtml, /data-faq-id=/);
-assert.match(homeHtml, /data-faq-topic=/);
+const faqStart = homeHtml.indexOf('<section id="faq"');
+assert.ok(faqStart >= 0, 'TOP must keep its FAQ section.');
+const faqItems = homeHtml.slice(faqStart, homeHtml.indexOf('</section>', faqStart)).match(/<details[^>]*>/g) || [];
+assert.ok(faqItems.length > 0, 'TOP FAQ must have items.');
+for (const item of faqItems) {
+  assert.match(item, /data-faq-id="[a-z-]+"/);
+  assert.match(item, /data-faq-topic="[a-z-]+"/);
+}
+assert.equal(new Set(faqItems.map((item) => item.match(/data-faq-id="([^"]+)"/)[1])).size, faqItems.length, 'FAQ ids must be unique.');
+assert.ok(mainJs.includes("details[data-faq-id]"), 'main.js must track native <details> FAQ opens.');
 
 assert.match(buildBlog, /event: 'article_view'/);
 assert.match(buildBlog, /event_version: 'e1_v1'/);
