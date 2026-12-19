@@ -1,0 +1,236 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "winter-exercise-hydration-thirst",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "冬の運動",
+        "喉の渇きと",
+        "水分補給"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.7150661501892649,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        128.7128712871287,
+        78,
+        92.03999999999999
+      ],
+      "focus_line": 0,
+      "focus_text": "冬の運動",
+      "focus_scale": 1.6501650165016502,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974497810357958,
+      "block_area_ratio": 0.23730530924837276,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.296875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 604,
+      "fade_end": 741,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 131,
+          "right": 581.9375,
+          "bottom": 316,
+          "width": 517.9375
+        },
+        {
+          "left": 64,
+          "top": 301.15625,
+          "right": 457.90625,
+          "bottom": 413.15625,
+          "width": 393.90625
+        },
+        {
+          "left": 64,
+          "top": 404.515625,
+          "right": 435.25,
+          "bottom": 536.515625,
+          "width": 371.25
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg",
+      "asset_sha256": "2a719db0476a343fd7eed13801a5654f457c5f8f1659ee30cab20eb38399d797",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad-preview-320.jpg",
+          "sha256": "0145e453d822af42bca494bb1d799f9289b2d25c6a3dc0cfea7a097aaaf00627"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad-preview-400.jpg",
+          "sha256": "dddd2b14e1e3ca7363e06a37cf1a357240692ec0c6135af55544107515616c68"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "冬の運動",
+        "喉の渇きと",
+        "水分補給"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.7150661501892649,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        128.7128712871287,
+        78,
+        92.03999999999999
+      ],
+      "focus_line": 0,
+      "focus_text": "冬の運動",
+      "focus_scale": 1.6501650165016502,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974497810357958,
+      "block_area_ratio": 0.25425568848039937,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.296875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 604,
+      "fade_end": 741,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 109,
+          "right": 581.9375,
+          "bottom": 294,
+          "width": 517.9375
+        },
+        {
+          "left": 64,
+          "top": 279.15625,
+          "right": 457.90625,
+          "bottom": 391.15625,
+          "width": 393.90625
+        },
+        {
+          "left": 64,
+          "top": 382.515625,
+          "right": 435.25,
+          "bottom": 514.515625,
+          "width": 371.25
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg",
+      "asset_sha256": "d40b595502fa8de6a2a25e9adbdba71b901f45e5fe6eb2aadf508ffe772765c3",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad-preview-320.jpg",
+          "sha256": "07f16312398549226aa4e1c45fd340b06e947fb0637127fe4119355cf5e072aa"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad-preview-400.jpg",
+          "sha256": "b7e272bfb9e16426a2d135037a96065e49c4392698d178e77378f86e369e6019"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "冬の運動",
+        "喉の渇きと",
+        "水分補給"
+      ],
+      "text_preserved": true,
+      "font_size": 68,
+      "font_size_at_320": 18.133333333333333,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.699281603663308,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        108.91089108910892,
+        68,
+        76.16000000000001
+      ],
+      "focus_line": 0,
+      "focus_text": "冬の運動",
+      "focus_scale": 1.6016307513104253,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974826994723398,
+      "block_area_ratio": 0.1314264271125367,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 431.703125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9215686274509803,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.356830663826178,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 252,
+          "right": 498.359375,
+          "bottom": 408,
+          "width": 438.359375
+        },
+        {
+          "left": 60,
+          "top": 400.96875,
+          "right": 403.40625,
+          "bottom": 497.96875,
+          "width": 343.40625
+        },
+        {
+          "left": 60,
+          "top": 495.125,
+          "right": 367.359375,
+          "bottom": 605.125,
+          "width": 307.359375
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg",
+      "asset_sha256": "f4418d2f8eb7ebd14b48f124cc15437c1410690cbdc2a31f5e436a69f5b3b36d",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad-preview-320.jpg",
+          "sha256": "2a413ad4a1f224d48efa7ce19c3b82010c2e24aeb846bf83dd15a091a160f111"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad-preview-400.jpg",
+          "sha256": "18d6e35dea987aa72a7d20fe73d3aae9c0d5ad1b806de2b0d3716abfde7725e1"
+        }
+      }
+    }
+  }
+}

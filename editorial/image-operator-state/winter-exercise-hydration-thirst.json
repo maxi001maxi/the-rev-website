@@ -1,0 +1,14 @@
+{
+  "slug": "winter-exercise-hydration-thirst",
+  "status": "READY_CANDIDATE",
+  "attempts_total": 1,
+  "max_attempts": 1,
+  "job_path": "editorial/hybrid-image-jobs/winter-exercise-hydration-thirst.json",
+  "generated_scene_path": "assets/images/editorial-generated/winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad-scene.png",
+  "thumbnail": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg",
+  "og_image": "assets/images/blog/og/og-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg",
+  "gbp_image": "assets/images/gbp/gbp-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg",
+  "qa_report_path": "editorial/image-qa/winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.json",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad",
+  "updated_at": "2026-12-19T01:23:44.812Z"
+}
