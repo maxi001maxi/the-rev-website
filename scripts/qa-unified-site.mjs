@@ -7,8 +7,8 @@ import os from 'node:os';
 import assert from 'node:assert/strict';
 import {ready as paintReady,traverse,scrollDocument} from '../lib/browserPaintQa.mjs';
 const out=path.resolve(process.env.QA_OUT || 'qa-out/browser');fs.mkdirSync(out,{recursive:true});
-const routes=['/','/solution.html','/trainer.html','/price.html','/blog/','/access.html'];
-const targets=['/#service','/solution.html','/trainer.html','/price.html','/blog/','/#trial','/access.html'];
+const routes=['/','/conditioning60.html','/solution.html','/trainer.html','/price.html','/blog/','/access.html'];
+const targets=['/#service','/conditioning60.html','/solution.html','/trainer.html','/price.html','/blog/','/#trial','/access.html'];
 const sizes=[[1440,900],[1920,1080],[1366,768],[390,844],[375,812],[360,800],[768,1024]];
 let server, snapshotRoot;
 let base=process.env.BASE_URL;
@@ -122,13 +122,13 @@ async function runSize([width,height]){
   record('booking/attributes',size,route,JSON.stringify(bookings));
  }
  await page.goto(base+'/');await ready();
- for(const key of ['boxing','recovery','training']){
-  await page.locator('#tab-'+key).click();assert.equal(await page.locator('#tab-'+key).getAttribute('aria-selected'),'true');assert.ok(await page.locator('#trial-'+key).isVisible());
+ for(const index of [1,2,0]){
+  const tab=page.locator('#trial-tab-'+index);await tab.click();assert.equal(await tab.getAttribute('aria-selected'),'true');assert.ok(await page.locator('#'+await tab.getAttribute('aria-controls')).isVisible());
  }
- await page.locator('#tab-training').press('ArrowRight');assert.equal(await page.locator('#tab-boxing').getAttribute('aria-selected'),'true');
- await page.locator('#tab-boxing').press('End');assert.equal(await page.locator('#tab-recovery').getAttribute('aria-selected'),'true');
+ await page.locator('#trial-tab-0').press('ArrowRight');assert.equal(await page.locator('#trial-tab-1').getAttribute('aria-selected'),'true');
+ await page.locator('#trial-tab-1').press('End');assert.equal(await page.locator('#trial-tab-2').getAttribute('aria-selected'),'true');
  await page.locator('#trial').scrollIntoViewIfNeeded();const trialShot=`top-trial-${size}.png`;await page.screenshot({path:path.join(out,trialShot)});screenshots.push(trialShot);
- const next=page.getByRole('button',{name:'次の声へ'});await next.click();await page.waitForFunction(()=>document.getElementById('voice-rail').scrollLeft>0);record('top/tabs/keyboard/voices',size,'/','All three tab panels, arrow/End key, voice rail');
+ const next=page.getByRole('button',{name:'次の声'});await next.click();await page.waitForFunction(()=>document.querySelector('[data-vtrack]').scrollLeft>0);record('top/tabs/keyboard/voices',size,'/','All three tab panels, arrow/End key, voice rail');
  await page.goto(base+'/solution.html');await ready();const denba=page.locator('.rv-denba-render');if(await denba.count()){await denba.first().scrollIntoViewIfNeeded();await page.waitForFunction(()=>{const im=document.querySelector('.rv-denba-render');return im.complete&&im.naturalWidth>0;});await denba.first().evaluate(im=>im.decode());const file=`recovery-denba-${size}.png`;await page.screenshot({path:path.join(out,file)});screenshots.push(file);}
  const summary=page.locator('summary').first();await summary.click();assert.ok(await summary.evaluate(el=>el.parentElement.open));await summary.click();record('recovery/details',size,'/solution.html','Native expandable research note');
  await page.goto(base+'/solution.html#recovery-precautions');await ready();assert.ok(await page.locator('#recovery-precautions').count());record('recovery/legacy-anchor',size,'/solution.html','Existing article safety link retained');
