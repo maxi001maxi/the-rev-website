@@ -65,6 +65,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="stylesheet" href="/assets/css/unified-header-v7.css">
 <script defer src="/assets/js/unified-navigation.js"></script>
 <link rel="stylesheet" href="/assets/css/site-fonts.css">
+<link rel="stylesheet" href="/assets/css/price-redesign.css">
+<script defer src="/assets/js/price-redesign.js"></script>
 </head>
 <body class="header-tone-dark">
 <!-- Google Tag Manager (noscript) -->
@@ -99,199 +101,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </div>
 </header>
-<main id="main-content">
-<!-- ===================== PAGE HEAD ===================== -->
-<section class="section page-head" data-screen-label="ページ見出し">
-<div class="wrap">
-<a class="page-back reveal" href="/"><span class="a"></span>Back to Top</a>
-<p class="eyebrow reveal d1" style="margin-top:clamp(28px,3.5vw,44px);">Pricing</p>
-<h1 class="page-display reveal d2" style="font-size:clamp(28px,4.2vw,50px); line-height:1.5;">メニュー・料金のご案内</h1>
-<p class="page-sub reveal d3">トレーニング・ボクシング・リカバリー・メニュー作成まで、目的別に。</p>
-</div>
+<main id="main-content" class="rev-price">
+<div class="rp-wrap">
+<section class="rp-intro" aria-labelledby="rp-title">
+<p class="rp-en">Pricing</p>
+<h1 id="rp-title">メニュー・料金</h1>
+<p>目的や生活に合わせて、自分に合った通い方を。</p>
+<nav class="rp-jump" aria-label="料金カテゴリー"><a href="#cat-trial">初回体験</a><a href="#rp-regular">継続プラン</a><a href="#cat-boxing">ボクシング</a><a href="#cat-recovery">リカバリー回数券</a><a href="#cat-design">メニュー作成</a></nav>
 </section>
-<!-- ===================== PRICING DETAIL ===================== -->
-<section class="section pricing-detail" data-screen-label="料金詳細">
-<div class="wrap">
-<div class="price-intro reveal">
-<p>THE REV. のすべてのメニューを、目的別に整理しました。まずは体験から。継続のパーソナルトレーニング、他ジム併用の方向けのメニュー設計、そして酸素ルーム＋DENBAのリカバリーまで、単体でも組み合わせてもお選びいただけます。</p>
-</div>
-<p class="price-note-top reveal d1">＊表示価格はすべて<strong>税込総額</strong>です。<br>＊「1回あたり」は税込単価です。＊メニューは単体でもご利用いただけます。最適な組み合わせはカウンセリング時にご提案します。</p>
-<nav aria-label="料金カテゴリー" class="price-catnav reveal d1">
-<a href="#cat-trial">体験</a>
-<a href="#cat-conditioning60">コンディショニング60</a>
-<a href="#cat-training">トレーニング</a>
-<a href="#cat-boxing">ボクシング</a>
-<a href="#cat-recovery">リカバリー</a>
-<a href="#cat-design">メニュー作成</a>
-</nav>
-<!-- 01 TRIAL -->
-<div class="price-cat price-cat--hero reveal" id="cat-trial" data-track-section="pricing_trial" data-experiment-id="REV-EXP-2026-001" data-experiment-variant="control" data-experiment-surface="pricing_trial">
-<div class="price-cat-head">
-<span class="price-cat-num">01</span>
-<div class="price-cat-titles">
-<h2>まずは体験<span class="en">Trial</span></h2>
-<p>はじめての方へ。目的に合わせて、3種類の体験メニューからお選びいただけます。入会金不要。</p>
-</div>
-</div>
-<div class="price-table">
-<div class="price-row">
-<div class="pname"><span class="ptag">First Step</span>初回体験<small>体験後の入会を強制することはありません</small></div>
-<div class="pval">¥3,300<span>税込</span></div>
-</div>
-</div>
-<ul class="trial-menu-list">
-<li>パーソナルトレーニング：60分</li>
-<li>パーソナルボクシング：50分</li>
-<li>リカバリー（酸素ルーム＋DENBA）：45分</li>
-</ul>
-<p class="hero-note">各 ¥3,300（税込）／入会金不要。上記3種類の予約枠はいずれも60分です。最新の内容は予約画面でご確認ください。</p>
-<p class="hero-note"><a href="/conditioning60.html#trial">Conditioning60の初回体験（90分・3,300円）はLINEで相談 →</a></p>
+<section class="rp-trial" id="cat-trial" aria-labelledby="rp-trial-title" data-track-section="pricing_trial" data-experiment-id="REV-EXP-2026-001" data-experiment-variant="control" data-experiment-surface="pricing_trial">
+<div class="rp-trial-lead"><p class="rp-en">First Trial</p><h2 id="rp-trial-title">まずは、体験から。</h2><p>初回は入会金不要。体験後の入会を強制することはありません。</p><div class="rp-trial-price"><span>各</span><strong>3,300</strong><span>円（税込）</span></div></div>
+<div class="rp-trial-options">
+<ul><li><span>パーソナルトレーニング</span><b>60分</b></li><li><span>パーソナルボクシング</span><b>50分</b></li><li><span>リカバリー（酸素ルーム＋DENBA）</span><b>45分</b></li></ul>
 <div class="trial-cta"><a class="cta" href="https://cl.gyms.jp/t/CC2237480443/?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=trial&amp;utm_content=pricing_trial" data-track="reserve_click" data-placement="pricing_trial" target="_blank" rel="noopener">上記3種類の体験を予約する<span class="arrow"></span></a><p class="cta-note">外部予約ページへ移動します</p></div>
-</div>
-<!-- 02 ADMISSION -->
-<div class="price-cat reveal" id="cat-admission">
-<div class="price-cat-head">
-<span class="price-cat-num">02</span>
-<div class="price-cat-titles">
-<h2>ご入会<span class="en">Admission</span></h2>
-<p>月額パーソナルトレーニングをご契約の方が対象です。初回のみ。</p>
-</div>
-</div>
-<div class="price-table">
-<div class="price-row">
-<div class="pname">基本入会金<small>初回測定・プログラム設計を含む／姿勢分析・ボディスキャン・体組成測定・カウンセリング・個別プログラム設計・カルテ作成</small></div>
-<div class="pval">¥22,000<span>税込</span></div>
-</div>
-</div>
-<p class="price-cat-foot">※上記22,000円の入会金は、月額パーソナルトレーニングをご契約の方が対象となります。Conditioning60の入会金は専用料金をご確認ください。</p>
-</div>
-<div class="price-cat price-cat--tint reveal" id="cat-conditioning60">
-<div class="price-cat-head"><div class="price-cat-titles"><h2>コンディショニング60<span class="en">Conditioning60</span></h2><p>個別トレーニング30分＋酸素ルーム30分枠（入退室等を含む）。</p></div></div>
-<div class="price-table">
-<div class="price-row price-row--rec"><div class="pname">月4回プラン<small>全4回利用時 1回あたり ¥5,500</small></div><div class="pval">¥22,000<span>／月・税込</span></div></div>
-<div class="price-row"><div class="pname">入会金<small>Conditioning60専用</small></div><div class="pval">¥11,000<span>税込</span></div></div>
-<div class="price-row"><div class="pname">初回体験<small>90分・体験時入会金不要</small></div><div class="pval">¥3,300<span>税込</span></div></div>
-</div><p class="price-cat-foot"><a href="/conditioning60.html">内容・初回体験のご案内 →</a></p>
-</div>
-<!-- 03 PERSONAL TRAINING -->
-<div class="price-cat price-cat--tint reveal" id="cat-training">
-<div class="price-cat-head">
-<span class="price-cat-num">03</span>
-<div class="price-cat-titles">
-<h2>パーソナルトレーニング<span class="en">Personal Training</span></h2>
-<p>目的や身体の状態に合わせて進める、マンツーマンの継続指導。※要入会</p>
-</div>
-</div>
-<div class="price-table">
-<div class="price-row">
-<div class="pname">月2回コース<small>60分／回</small></div>
-<div class="pval">¥17,600<span>／月　1回あたり ¥8,800</span></div>
-</div>
-<div class="price-row price-row--rec">
-<div class="pname"><span class="ptag">THE REV. 推奨の基本プラン</span>月4回コース<small>60分／回</small></div>
-<div class="pval">¥30,800<span>／月　1回あたり ¥7,700</span></div>
-</div>
-<div class="price-row">
-<div class="pname"><span class="ptag">Option</span>食事アドバイス<small>1日1回を目安にフィードバック／月額プラン契約者限定</small></div>
-<div class="pval">¥4,400<span>／月</span></div>
-</div>
-</div>
-<p class="price-cat-foot">※食事アドバイスは単独でのお申込みはできません。月額プランの終了に伴い、本オプションも終了します。</p>
-</div>
-<!-- 04 BOXING -->
-<div class="price-cat reveal" id="cat-boxing">
-<div class="price-cat-head">
-<span class="price-cat-num">04</span>
-<div class="price-cat-titles">
-<h2>パーソナルボクシング<span class="en">Boxing</span></h2>
-<p>プロ経験者によるマンツーマン指導。入会金不要。</p>
-</div>
-</div>
-<div class="price-table">
-<div class="price-row">
-<div class="pname">5回券</div>
-<div class="pval">¥29,700<span>1回あたり ¥5,940</span></div>
-</div>
-<div class="price-row">
-<div class="pname">10回券</div>
-<div class="pval">¥55,000<span>1回あたり ¥5,500</span></div>
-</div>
-</div>
-<p class="price-cat-foot">※有効期限：5回券は購入日から6ヶ月、10回券は購入日から1年です。</p>
-</div>
-<!-- 05 CONDITIONING -->
-<div class="price-cat price-cat--tint reveal" id="cat-recovery">
-<div class="price-cat-head">
-<span class="price-cat-num">05</span>
-<div class="price-cat-titles">
-<h2>コンディショニング<span class="en">Conditioning</span></h2>
-<p>酸素ルーム × DENBA 一体型空間。着衣のまま、室内で過ごしていただけます。入会金不要。</p>
-</div>
-</div>
-<div class="price-table">
-<div class="cond-matrix" role="table" aria-label="コンディショニング料金表">
-<div class="cm-head" role="row">
-<span role="columnheader">時間</span>
-<span role="columnheader">都度利用</span>
-<span role="columnheader">5回券</span>
-<span role="columnheader">10回券</span>
-</div>
-<div class="cm-row" role="row">
-<span class="cm-dur" role="rowheader">30<small>分</small></span>
-<span class="cm-cell" role="cell"><b>¥3,300</b></span>
-<span class="cm-cell" role="cell"><b>¥14,850</b><i>1回 ¥2,970</i></span>
-<span class="cm-cell" role="cell"><b>¥27,500</b><i>1回 ¥2,750</i></span>
-</div>
-<div class="cm-row is-rec" role="row">
-<span class="cm-dur" role="rowheader">60<small>分</small><em>推奨</em></span>
-<span class="cm-cell" role="cell"><b>¥5,500</b></span>
-<span class="cm-cell" role="cell"><b>¥22,000</b><i>1回 ¥4,400</i></span>
-<span class="cm-cell" role="cell"><b>¥38,500</b><i>1回 ¥3,850</i></span>
-</div>
-<div class="cm-row" role="row">
-<span class="cm-dur" role="rowheader">90<small>分</small></span>
-<span class="cm-cell" role="cell"><b>¥7,700</b></span>
-<span class="cm-cell" role="cell"><b>¥33,000</b><i>1回 ¥6,600</i></span>
-<span class="cm-cell" role="cell"><b>¥60,500</b><i>1回 ¥6,050</i></span>
-</div>
-</div>
-<p class="cm-note">表示はすべて税込価格です。</p>
-</div>
-<p class="price-cat-foot">※有効期限：5回券は購入日から3ヶ月、10回券は購入日から6ヶ月です。<br>※コンディショニングは入会金不要でご利用いただけます。</p>
-</div>
-<!-- 06 PROGRAM DESIGN -->
-<div class="price-cat reveal" id="cat-design">
-<div class="price-cat-head">
-<span class="price-cat-num">06</span>
-<div class="price-cat-titles">
-<h2>メニュー作成・定期見直し<span class="en">Program Design</span></h2>
-<p>他ジム併用の方向け。プログラム設計と定期的な見直しを行います。入会金不要。</p>
-</div>
-</div>
-<div class="price-table">
-<div class="price-row">
-<div class="pname">メニュー作成 初回（90分）<small>ヒアリング30分＋指導60分</small></div>
-<div class="pval">¥19,800<span>税込</span></div>
-</div>
-<div class="price-row">
-<div class="pname">メニュー作成 2回目以降（60分）<small>プログラム更新・フォームチェック</small></div>
-<div class="pval">¥16,500<span>税込</span></div>
-</div>
-<div class="price-row">
-<div class="pname">定期見直し 年4回コース<small>3ヶ月に1回の定期見直し／LINEサポート付き</small></div>
-<div class="pval">¥60,500<span>1年目　1回あたり ¥15,125</span></div>
-</div>
-</div>
-<p class="price-cat-foot">※年間チケットの有効期限は、購入日または更新日から1年間です。<br>※本サービスは定期的な見直しを目的としているため、未利用分を契約終了前に連続して消化することはできません。ご利用間隔は、年4回コースでは原則3ヶ月を目安とし、目的や進捗に応じて調整いたします。<br>※LINEサポート：年間チケットの有効期間中、プログラムの実施、フォーム、種目選択、負荷設定等に関するご質問を公式LINEで受け付けます。返信は営業時間内に行い、即時返信を保証するものではありません。</p>
-</div>
+<p class="rp-note">上記3種類の予約枠はいずれも60分です。予約画面で内容をご確認ください。</p>
+<div class="rp-trial-special"><div><strong>コンディショニング60</strong><span>初回90分</span></div><a href="/conditioning60.html#trial">体験の詳細・LINE相談 <span aria-hidden="true">↗</span></a></div>
 </div></section>
-<!-- ===================== BOTTOM CTA ===================== -->
+<section class="rp-section" id="rp-regular" aria-labelledby="rp-regular-title">
+<div class="rp-section-heading"><div><p class="rp-en">Find Your Plan</p><h2 id="rp-regular-title">目的で選ぶ、継続プラン。</h2></div><p>表示価格はすべて税込です。</p></div>
+<div class="rp-plans">
+<article class="rp-plan" id="cat-training"><p class="rp-intent">トレーニングに集中したい方</p><h3>パーソナル<br class="rp-desktop-br">トレーニング</h3><p class="rp-time">個別指導 <b>60分</b></p><div class="rp-plan-rate"><span>月4回</span><p><b>7,700</b>円<small> / 回</small></p><span>月額 30,800円</span></div><p class="rp-note">全4回利用時の1回あたり</p><div class="rp-plan-alt">月2回 <b>17,600円</b><small>全2回利用時 8,800円／回</small></div><p class="rp-admission" id="cat-admission">入会金 <b>22,000円</b></p><a class="rp-link" href="#rp-training-more">入会金・オプションの詳細 <span aria-hidden="true">↓</span></a></article>
+<article class="rp-plan rp-plan-feature" id="cat-conditioning60"><p class="rp-intent">運動も休養も大切にしたい方</p><h3>コンディショニング60</h3><p class="rp-time">個別指導 <b>30分</b> ＋ 酸素ルーム <b>30分枠</b></p><div class="rp-plan-rate"><span>月4回</span><p><b>5,500</b>円<small> / 回</small></p><span>月額 22,000円</span></div><p class="rp-note">全4回利用時の1回あたり</p><div class="rp-plan-alt rp-plan-description">鍛える時間と、休養の時間をひとつに。<small>酸素ルーム枠は入退室等を含みます。</small></div><p class="rp-admission">入会金 <b>11,000円</b></p><a class="rp-link" href="/conditioning60.html">コンディショニング60の詳細 <span aria-hidden="true">↗</span></a></article>
+<article class="rp-plan" id="rp-recovery-summary"><p class="rp-intent">休養の時間を習慣にしたい方</p><h3>リカバリー</h3><p class="rp-time">酸素ルーム × DENBA</p><!-- RECOVERY_PREVIEW_SLOT --><div class="rp-plan-rate"><span>60分・10回券</span><p><b>3,850</b>円<small> / 回</small></p><span>回数券 38,500円</span></div><p class="rp-note">全10回利用時の1回あたり</p><div class="rp-plan-alt">60分 都度利用 <b>5,500円</b><small>30分・60分・90分から選択</small></div><p class="rp-admission">入会金 <b>不要</b></p><a class="rp-link" href="#cat-recovery">都度利用・回数券の料金 <span aria-hidden="true">↓</span></a></article>
+</div>
+<div class="rp-training-more" id="rp-training-more"><details><summary>パーソナルトレーニングの入会金・オプション</summary><div class="rp-details-content"><p>入会金22,000円には、初回測定・プログラム設計（姿勢分析、ボディスキャン、体組成測定、カウンセリング、個別プログラム設計、カルテ作成）が含まれます。</p><div class="rp-row"><div><h4>食事アドバイス</h4><p>1日1回を目安にフィードバック。月額パーソナルトレーニング契約者限定。</p></div><div class="rp-money"><b>4,400</b><span>円</span><small>／月</small></div></div><p class="rp-note">単独申込み不可。月額プラン終了に伴い本オプションも終了します。</p></div></details></div>
+</section>
+<section class="rp-section rp-recovery" id="cat-recovery" aria-labelledby="rp-recovery-title">
+<div class="rp-section-heading"><div><p class="rp-en">Recovery</p><h2 id="rp-recovery-title">リカバリー</h2><p>酸素ルーム × DENBA。着衣のまま、室内で過ごしていただけます。入会金不要。</p></div><a class="rp-link" href="/solution.html">サービスの詳細 ↗</a></div>
+<div class="rp-recovery-body"><div class="rp-recovery-selector"><h3>利用時間を選ぶ</h3><div class="rp-segments" aria-label="リカバリー利用時間" hidden><button type="button" data-duration-button="30" aria-controls="rp-duration-30" aria-pressed="false">30<span>分</span></button><button type="button" data-duration-button="60" aria-controls="rp-duration-60" aria-pressed="true">60<span>分</span></button><button type="button" data-duration-button="90" aria-controls="rp-duration-90" aria-pressed="false">90<span>分</span></button></div><p class="rp-note">5回券：購入日から3ヶ月有効<br>10回券：購入日から6ヶ月有効</p></div><div class="rp-duration-list"><div class="rp-duration" id="rp-duration-30" data-duration="30"><h4 class="rp-duration-title">30分の料金</h4><div class="rp-row"><div><h4>都度利用</h4></div><div class="rp-money"><b>3,300</b><span>円</span></div></div><div class="rp-row"><div><h4>5回券</h4></div><div class="rp-money"><b>14,850</b><span>円</span><small>1回 2,970円</small></div></div><div class="rp-row"><div><h4>10回券</h4></div><div class="rp-money"><b>27,500</b><span>円</span><small>1回 2,750円</small></div></div></div><div class="rp-duration" id="rp-duration-60" data-duration="60"><h4 class="rp-duration-title">60分の料金</h4><div class="rp-row"><div><h4>都度利用</h4></div><div class="rp-money"><b>5,500</b><span>円</span></div></div><div class="rp-row"><div><h4>5回券</h4></div><div class="rp-money"><b>22,000</b><span>円</span><small>1回 4,400円</small></div></div><div class="rp-row"><div><h4>10回券</h4></div><div class="rp-money"><b>38,500</b><span>円</span><small>1回 3,850円</small></div></div></div><div class="rp-duration" id="rp-duration-90" data-duration="90"><h4 class="rp-duration-title">90分の料金</h4><div class="rp-row"><div><h4>都度利用</h4></div><div class="rp-money"><b>7,700</b><span>円</span></div></div><div class="rp-row"><div><h4>5回券</h4></div><div class="rp-money"><b>33,000</b><span>円</span><small>1回 6,600円</small></div></div><div class="rp-row"><div><h4>10回券</h4></div><div class="rp-money"><b>60,500</b><span>円</span><small>1回 6,050円</small></div></div></div></div></div>
+</section>
+<section class="rp-section rp-other" aria-label="その他のサービス">
+<article id="cat-boxing"><p class="rp-en">Boxing</p><h2>パーソナルボクシング</h2><p>プロ経験者によるマンツーマン指導。入会金不要。</p><div class="rp-row"><div><h4>5回券</h4></div><div class="rp-money"><b>29,700</b><span>円</span><small>1回 5,940円</small></div></div><div class="rp-row"><div><h4>10回券</h4></div><div class="rp-money"><b>55,000</b><span>円</span><small>1回 5,500円</small></div></div><p class="rp-note">有効期限：5回券は購入日から6ヶ月、10回券は購入日から1年。</p></article>
+<article id="cat-design"><p class="rp-en">Program Design</p><h2>メニュー作成・定期見直し</h2><p>他ジム併用の方向け。入会金不要。</p><div class="rp-row"><div><h4>初回 90分</h4><p>ヒアリング30分＋指導60分</p></div><div class="rp-money"><b>19,800</b><span>円</span></div></div><div class="rp-row"><div><h4>2回目以降 60分</h4><p>プログラム更新・フォームチェック</p></div><div class="rp-money"><b>16,500</b><span>円</span></div></div><div class="rp-row"><div><h4>年4回コース</h4><p>3ヶ月に1回の定期見直し・LINEサポート付き</p></div><div class="rp-money"><b>60,500</b><span>円</span><small>1回 15,125円（1年目）</small></div></div><details><summary>年間コースのご利用条件</summary><p class="rp-note">※年間チケットの有効期限は、購入日または更新日から1年間です。<br>※本サービスは定期的な見直しを目的としているため、未利用分を契約終了前に連続して消化することはできません。ご利用間隔は、年4回コースでは原則3ヶ月を目安とし、目的や進捗に応じて調整いたします。<br>※LINEサポート：年間チケットの有効期間中、プログラムの実施、フォーム、種目選択、負荷設定等に関するご質問を公式LINEで受け付けます。返信は営業時間内に行い、即時返信を保証するものではありません。</p></details></article>
+</section>
+</div>
 <section class="section bottom-cta" data-screen-label="最終CTA">
 <div class="wrap">
-<p class="eyebrow center reveal">Reservation</p>
-<h2 class="h-sec reveal d1">プランの相談から、<br>始めましょう。</h2>
-<a class="cta reveal d1" href="https://cl.gyms.jp/t/CC2237480443/?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=trial&amp;utm_content=pricing_page" data-track="reserve_click" data-placement="pricing_bottom" rel="noopener" target="_blank" aria-label="予約ページを新しいタブで開く">初回体験を予約する<span class="arrow"></span></a>
-<p class="cta-note reveal d2" style="margin-top:18px;">外部予約ページへ移動します</p>
+<p class="eyebrow center">Reservation</p>
+<h2 class="h-sec">プランの相談から、<br>始めましょう。</h2>
+<a class="cta" href="https://cl.gyms.jp/t/CC2237480443/?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=trial&amp;utm_content=pricing_page" data-track="reserve_click" data-placement="pricing_bottom" rel="noopener" target="_blank" aria-label="予約ページを新しいタブで開く">初回体験を予約する<span class="arrow"></span></a>
+<p class="cta-note" style="margin-top:18px;">外部予約ページへ移動します</p>
 </div>
 </section>
 </main>
