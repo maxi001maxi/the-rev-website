@@ -1,0 +1,179 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "冬 水分補給（Google Trends 関連検索語）",
+      "period": "2026-12-19",
+      "url": "https://trends.google.co.jp/trends/explore?date=today%205-y&geo=JP&q=%E7%AB%8B%E3%81%A1%E3%81%A3%E3%81%B1%E3%81%AA%E3%81%97,%E9%9A%8E%E6%AE%B5%20%E8%86%9D,%E5%86%AC%20%E6%B0%B4%E5%88%86%E8%A3%9C%E7%B5%A6,%E9%95%B7%E8%B7%9D%E9%9B%A2%20%E8%BB%8A%20%E7%96%B2%E3%82%8C%E3%82%8B",
+      "note": "Google Trends 日本5年・90日で冬水分の季節性・直近上昇を確認。type=suggest は世間の検索語の分類として用いるが、Googleサジェスト自体はアクセス制限で未取得。"
+    }
+  ],
+  "search_console_status": "取得せず（店長決定により当サイトGSCは需要の判定に使用しない）",
+  "lead_answer": "寒い場所では皮膚の近くの血管が縮み、血液の分布が変わることで、水分が減っていても喉の渇きを感じにくくなることがあります。",
+  "claims": [
+    {
+      "text": "冬、運動しても喉が渇きにくいのはなぜ？",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "冬の散歩や筋トレで喉が渇きにくい理由を、寒さによる血液の分布の変化から解説。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "運動前後の水分補給のタイミングや注意点も紹介します。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冬の散歩やトレーニングから帰って水筒を見たら、ほとんど減っていなかった。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "そんな日はありませんか？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "寒い場所では皮膚の近くの血管が縮み、血液の分布が変わることで、水分が減っていても喉の渇きを感じにくくなることがあります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "寒いと、血液は体の中心へ",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "冬に手先が冷たくなるのは、皮膚の近くの血管が縮んで、そこを流れる血液が減るためです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "体の表面から熱が逃げるのを抑えています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "この変化で体の中心にある血管の血液量が増えると、水分を調節する体の仕組みがその変化を感知し、喉の渇きが弱まると考えられています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "体全体の水分が増えたわけではないのに、渇きの感覚だけが小さくなることがあるんです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "これは寒い環境で起こりうる変化で、暖房の効いた室内でも必ず起きるわけではありません。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "水筒を開けるタイミングを決めておく",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+    },
+    {
+      "text": "冬も呼吸や皮膚から水分が失われます。",
+      "source": "[一次情報URL] https://www.hosp.gifu-u.ac.jp/guide/ubune/2026/11/04/post_42.html"
+    },
+    {
+      "text": "運動して汗をかけば、その分も失われます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+    },
+    {
+      "text": "運動を始める前に、水分をとり忘れていないか確認してみてください。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+    },
+    {
+      "text": "水筒は手の届くところに置いて、種目の合間に休むときや運動が終わったときにも、少しずつ飲めるようにしておきましょう。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+    },
+    {
+      "text": "必要な量は汗の量や体調によって違うので、無理に水筒を飲み干す必要はありません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+    },
+    {
+      "text": "尿の色が濃い、口が乾く、体がだるい。",
+      "source": "[一次情報URL] https://www.hosp.gifu-u.ac.jp/guide/ubune/2026/11/04/post_42.html"
+    },
+    {
+      "text": "こうした変化は水分不足のサインかもしれません。",
+      "source": "[一次情報URL] https://www.hosp.gifu-u.ac.jp/guide/ubune/2026/11/04/post_42.html"
+    },
+    {
+      "text": "めまいが出たら運動を中断し、休んでも続く場合は速やかに医療機関へ。",
+      "source": "[一次情報URL] https://www.nhs.uk/conditions/dehydration/"
+    },
+    {
+      "text": "意識がもうろうとする、急に立てないほどのめまいがある場合は119番へ連絡してください。",
+      "source": "[一次情報URL] https://www.fdma.go.jp/laws/tutatsu/items/804b3720c39af58d6dfea787400048b215e3d69e.pdf#page=29"
+    },
+    {
+      "text": "医師から水分摂取量の指示を受けている方は、その指示を優先してください。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/content/001759191.pdf#page=13"
+    },
+    {
+      "text": "喉が渇くまで待たず、飲めるタイミングを作っておく。",
+      "source": "[一次情報URL] https://www.hosp.gifu-u.ac.jp/guide/ubune/2026/11/04/post_42.html"
+    },
+    {
+      "text": "まずは次の運動から意識してみてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "参考：[寒冷環境での口渇に関する原著論文（Kenefickら、2004）](https://pubmed.ncbi.nlm.nih.gov/15354034/)／[岐阜大学医学部附属病院「冬の隠れ脱水」](https://www.hosp.gifu-u.ac.jp/guide/ubune/2026/11/04/post_42.html)／[NATA 水分補給に関する声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/)／[NHS「Dehydration」](https://www.nhs.uk/conditions/dehydration/)／[消防庁 救急車利用の目安](https://www.fdma.go.jp/laws/tutatsu/items/804b3720c39af58d6dfea787400048b215e3d69e.pdf#page=29)／[厚生労働省 水分摂取の管理](https://www.mhlw.go.jp/content/001759191.pdf#page=13)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮で運動を始める方へ",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:name.short}}の{{fact:service.training}}は1回{{fact:training.session_minutes}}。",
+      "source": "[facts.md] name.short, service.training, training.session_minutes"
+    },
+    {
+      "text": "{{fact:session.posture_check}}。",
+      "source": "[facts.md] session.posture_check"
+    },
+    {
+      "text": "運動から遠ざかっていて、運動量や体調が不安な方も、まずは初回体験（{{fact:trial.price}}）で相談してみてください。",
+      "source": "[facts.md] trial.price"
+    },
+    {
+      "text": "[初回体験の空き日時を見る]({{fact:booking.url}})",
+      "source": "[facts.md] booking.url"
+    },
+    {
+      "text": "冬の運動",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "喉の渇きと水分補給",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冬の運動、喉が渇かないのはなぜ？",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "散歩やトレーニングが終わって、水筒がほとんど減っていなかったことはありませんか？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "寒い場所では皮膚の近くの血管が縮み、血液の分布が変わります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "その影響で、水分が不足していても喉の渇きを感じにくくなることがあります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/15354034/"
+    },
+    {
+      "text": "そこで、次の運動では水筒を手の届くところへ。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+    },
+    {
+      "text": "運動前に飲み忘れを確認し、種目の合間や終わったときにも少しずつ飲めるようにしてみてください💧 汗の量や体調によって必要な水分は違うので、無理に飲み干す必要はありません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+    },
+    {
+      "text": "寒い季節の喉の渇きと水分補給について、コラムにまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}
