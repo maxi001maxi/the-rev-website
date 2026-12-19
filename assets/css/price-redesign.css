@@ -51,3 +51,36 @@
 @media(min-width:760px){.rp3-wrap{padding:66px 0 80px}.rp3-trial{grid-template-columns:1fr 1.4fr;gap:45px;padding:34px 40px;align-items:center}.rp3-trial-duration{border-top:0;padding-top:0}.rp3-nav{grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-bottom:42px}.rp3-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:start}.rp3-card{padding:28px 30px}.rp3-recovery{grid-column:1/-1}.rp3-durations{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.rp3 #cat-design{margin-top:26px;max-width:calc(50% - 13px)}.rp3-value b{font-size:33px}}
 @media(max-width:360px){.rp3-wrap{width:calc(100% - 28px)}.rp3-card{padding:22px 16px}.rp3-trial{padding:20px 16px}.rp3-value small{max-width:140px}}
 @media(min-width:1000px){.rp3-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}.rp3-grid>.rp3-card:not(.rp3-recovery){padding:26px 22px}.rp3-recovery{grid-column:1/-1}.rp3 #cat-design{max-width:100%;width:calc(66.666% - 7px)}}
+
+/* Revision 3: monthly plans first; native radio selector works without JS. */
+.rp3 .rp4-heading{font-size:clamp(23px,3vw,29px);margin:0 0 17px}
+.rp3 .rp4-secondary{margin-top:40px}
+.rp3 .rp4-secondary .rp3-card{margin-top:0!important;max-width:none!important;width:auto!important}
+.rp3 .rp4-recovery-body{display:grid;gap:26px;align-items:start}
+.rp3 .rp4-monthly{background:#eee8dc;border:1px solid #d9d0be;border-radius:7px;padding:22px 18px;margin:0}
+.rp3 .rp4-monthly h3{font-family:inherit;font-size:19px;margin-bottom:6px}
+.rp3 .rp4-allowance{font-size:16px;font-weight:600;color:#514c44;margin:0 0 13px}
+.rp3 .rp4-month-amount{display:flex;gap:5px;align-items:baseline;flex-wrap:nowrap;line-height:1.1}
+.rp3 .rp4-month-amount strong{font-family:Jost,Arial,sans-serif;font-weight:500;font-size:clamp(47px,7.9vw,69px);letter-spacing:-.04em}
+.rp3 .rp4-month-amount span{font-size:16px;white-space:nowrap}
+.rp3 .rp4-per-use{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-bottom:1px solid #cec3ae;padding:12px 0 14px;font-size:14px}
+.rp3 .rp4-per-use b{font-family:Jost,Arial,sans-serif;font-size:29px;line-height:1;font-weight:500}
+.rp3 .rp4-saving{padding-top:14px;display:grid;gap:4px;font-size:13px;color:var(--rp3-muted)}
+.rp3 .rp4-saving strong{font-size:19px;color:#6d5031;font-weight:600}
+.rp3 .rp4-monthly .rp3-note{font-size:12px}
+.rp3 .rp4-ticket h3{font-family:inherit;font-size:19px;margin:0 0 13px}
+.rp3 .rp4-select{border:0;padding:0;margin:0;min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;position:relative}
+.rp3 .rp4-select input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;opacity:0}
+.rp3 .rp4-select label{display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid #ccc3b3;border-radius:5px;background:#f9f8f4;font-weight:600;font-size:16px;color:var(--rp3-ink);cursor:pointer;gap:3px}
+.rp3 .rp4-select label b{font-family:Jost,Arial,sans-serif;font-size:23px;font-weight:500}
+.rp3 .rp4-select input:checked+label{background:#292723;color:#fff;border-color:#292723}
+.rp3 .rp4-select input:focus-visible+label{outline:2px solid #806a49;outline-offset:3px}
+.rp3 .rp4-select .rp3-durations{grid-column:1/-1;display:block;margin-top:8px}
+.rp3 .rp4-select .rp3-duration{display:none}
+.rp3 #rp4-30:checked~.rp3-durations #rp-duration-30,.rp3 #rp4-60:checked~.rp3-durations #rp-duration-60,.rp3 #rp4-90:checked~.rp3-durations #rp-duration-90{display:block}
+.rp3 .rp4-select .rp3-duration h3{display:none}
+.rp3 .rp4-select .rp3-rate{padding:11px 0}
+.rp3 .rp4-select .rp3-rate:first-of-type{border-top:1px solid var(--rp3-line)}
+.rp3 .rp4-select legend{font-size:14px;font-weight:600;margin-bottom:9px;color:var(--rp3-muted)}
+@media(min-width:760px){.rp3 .rp3-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.rp3 .rp4-recovery-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}.rp3 .rp4-recovery-body:not(:has(.rp4-monthly)){grid-template-columns:1fr}.rp3 .rp4-monthly{padding:26px}.rp3 .rp4-secondary .rp3-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.rp3 .rp4-monthly{padding:18px 13px}.rp3 .rp4-month-amount strong{font-size:43px}}
