@@ -70,8 +70,8 @@ async function runSize([width,height]){
   // Traverse the whole document so lazy assets and scrolled header states are exercised.
   await traverse(page);
   await scrollDocument(page,600);
-  await page.waitForFunction(()=>/scrolled/.test(document.querySelector('header').className));
-  const headerState=await page.locator('header').getAttribute('class');
+  await page.waitForFunction(()=>/scrolled/.test(document.querySelector('#site-header').className));
+  const headerState=await page.locator('#site-header').getAttribute('class');
   assert.ok(/scrolled/.test(headerState),'header switches background on scroll');
   record('scroll/header',size,route,headerState);
   const layout=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,badImages:[...document.images].filter(im=>im.getClientRects().length&&getComputedStyle(im).visibility!=='hidden'&&im.complete&&im.naturalWidth===0).map(im=>im.getAttribute('src')),duplicates:[...document.querySelectorAll('[id]')].map(el=>el.id).filter((id,i,all)=>all.indexOf(id)!==i)}));
