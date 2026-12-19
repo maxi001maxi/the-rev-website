@@ -1,0 +1,21 @@
+{
+  "content_id": "BLOG-20261219-winter-hydration",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "scores": {
+    "reader_100": 88,
+    "sources_llmo_100": 89
+  },
+  "reviewer": "Independent GPT simulated reader and source/LLMO reviewers; source URLs opened; revised lead, hydration action, medical guidance, local CTA after scoring; not independently re-scored.",
+  "pass": true,
+  "issues": [],
+  "source_unverified": false,
+  "total": 88,
+  "body_sha256": "b7a3329bb68da9a41a4e43aac6de6c6d3d70124b39e16f920825d7326bc7df33"
+}
