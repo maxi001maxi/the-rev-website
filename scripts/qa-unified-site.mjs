@@ -80,10 +80,11 @@ async function runSize([width,height]){
   await scrollDocument(page,0);
   const shot=`${slug(route)}-${size}.png`;await page.screenshot({path:path.join(out,shot)});screenshots.push(shot);
   // Every menu from every source page; round trip by actual browser history.
-  for(const target of targets){
+  for(const menuTarget of targets){
+   const target=route==='/conditioning60.html'&&menuTarget==='/#trial'?'#trial':menuTarget;
    const prior = page.url();
    await clickMenu(target);
-   const actual=new URL(page.url());const expected=new URL(target,base);
+   const actual=new URL(page.url());const expected=new URL(target,prior);
    assert.equal(actual.pathname,expected.pathname);assert.equal(actual.hash,expected.hash);
    if(expected.hash){
     const id=expected.hash.slice(1);await page.locator('[id="'+id+'"]').waitFor({state:'attached'});
@@ -118,8 +119,17 @@ async function runSize([width,height]){
    assert.ok(await item.evaluate(el=>el===document.activeElement));record('desktop/hover/focus',size,route,'PASS');
   }
   const bookings=await page.locator('a[href^="https://cl.gyms.jp/"]').evaluateAll(a=>a.map(el=>({href:el.href,track:el.dataset.track,placement:el.dataset.placement,target:el.target})));
-  assert.ok(bookings.length>0);assert.ok(bookings.every(b=>b.href.startsWith('https://cl.gyms.jp/t/CC2237480443/')));
-  record('booking/attributes',size,route,JSON.stringify(bookings));
+  if(route==='/conditioning60.html'){
+   const line=page.locator('#trial a[data-track="line_click"]');
+   assert.equal(await line.count(),1);
+   assert.equal(await line.getAttribute('href'),'https://lin.ee/UXE0bLd');
+   assert.equal(await line.getAttribute('target'),'_blank');
+   assert.equal(await line.getAttribute('data-placement'),'conditioning60_trial');
+   record('booking/attributes',size,route,'Conditioning60: official LINE consultation CTA');
+  }else{
+   assert.ok(bookings.length>0);assert.ok(bookings.every(b=>b.href.startsWith('https://cl.gyms.jp/t/CC2237480443/')));
+   record('booking/attributes',size,route,JSON.stringify(bookings));
+  }
  }
  await page.goto(base+'/');await ready();
  for(const index of [1,2,0]){
