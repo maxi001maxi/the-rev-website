@@ -166,7 +166,8 @@ test('S-U. sitemap and RSS', () => {
   assert.ok(!locs.some(l => /\/page\/\d+\//.test(l)));
   assert.ok(!locs.some(l => l.includes('self-training-form-check')));
   for (const a of published.filter(x => !x.noindex)) assert.ok(locs.includes(a.canonical || `${SITE}/blog/${a.slug}/`), a.slug);
-  assert.equal(locs.length, 8 + 1 + 5 + published.filter(a => !a.noindex).length);
+  assert.ok(locs.includes(`${SITE}/conditioning60.html`));
+  assert.equal(locs.length, 9 + 1 + 5 + published.filter(a => !a.noindex).length);
   const rss = read('blog/feed.xml');
   assert.ok(rss.startsWith('<?xml') && rss.includes('<rss version="2.0"') && rss.trimEnd().endsWith('</rss>'));
   assert.ok(!rss.includes('self-training-form-check'));

@@ -30,7 +30,7 @@ concurrency:
 jobs:
   static-and-browser:
     if: github.event.action != 'edited'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -60,7 +60,7 @@ jobs:
       matrix:
         scope: [behavior, visual]
     if: github.event.action != 'edited'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -84,7 +84,7 @@ jobs:
 
   deployed-browser:
     if: github.event.action == 'edited' && contains(github.event.pull_request.body, 'REV_PREVIEW_QA')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4

@@ -9,9 +9,11 @@ import {
 const html = fs.readFileSync('price.html','utf8');
 assert.match(
   html,
-  /id="cat-trial" data-track-section="pricing_trial" data-experiment-id="REV-EXP-2026-001" data-experiment-variant="control" data-experiment-surface="pricing_trial"/
+  /id="cat-trial"[^>]*data-track-section="pricing_trial" data-experiment-id="REV-EXP-2026-001" data-experiment-variant="control" data-experiment-surface="pricing_trial"/
 );
-assert.match(html,/各 ¥3,300（税込）／入会金不要。予約枠はいずれも60分です。最新の内容は予約画面でご確認ください。/);
+assert.match(html,/初回<\/span><b>2,200<\/b><span>円<\/span>/);
+assert.match(html,/入会金不要・体験後の入会は任意/);
+assert.match(html,/リカバリー 45分（予約枠60分）/);
 assert.match(
   html,
   /utm_content=pricing_trial" data-track="reserve_click" data-placement="pricing_trial"/
