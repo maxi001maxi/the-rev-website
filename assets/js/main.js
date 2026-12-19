@@ -353,6 +353,7 @@
   function trackingPageType() {
     var p = (window.location.pathname || '/').replace(/\/index\.html$/, '/');
     if (p === '/') return 'home';
+    if (/\/conditioning60\.html$/.test(p)) return 'conditioning60';
     if (/\/price\.html$/.test(p)) return 'price';
     if (/\/trainer\.html$/.test(p)) return 'trainer';
     if (/\/solution\.html$/.test(p)) return 'recovery';

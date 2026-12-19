@@ -6,7 +6,7 @@ import path from 'node:path';
 const preview = process.env.VERCEL_ENV === 'preview' || process.env.REV_STAGE_FULL_SITE === '1';
 const dist=path.resolve('dist');
 const routes={ '/':'index.html','/solution.html':'solution.html','/trainer.html':'trainer.html',
-  '/price.html':'price.html','/blog/':'blog/index.html','/access.html':'access.html'};
+  '/conditioning60.html':'conditioning60.html','/price.html':'price.html','/blog/':'blog/index.html','/access.html':'access.html'};
 const read=(relative)=>{const full=path.join(dist,relative);if(!fs.existsSync(full)) throw new Error('Missing: '+relative);
   const s=fs.readFileSync(full,'utf8');if(!s.includes('</html>')) throw new Error('Truncated HTML: '+relative);return s;};
 const pages=Object.fromEntries(Object.entries(routes).map(([route,file])=>[route,read(file)]));
@@ -21,13 +21,13 @@ for(const [route,html] of Object.entries(pages)){
   if(/<x-dc\b|text\/x-dc|rev-integrated-navigate|parent\.postMessage/.test(html))throw new Error('Prototype runtime leaked: '+route);
 }
 if(!rec.includes('id="recovery-precautions"'))throw new Error('Existing article safety anchor missing');
-const labels=['サービス','リカバリー','トレーナー','料金','コラム','初回体験','アクセス'];
+const labels=['コンディショニング60','サービス','リカバリー','トレーナー','料金','コラム','初回体験','アクセス'];
 for(const [route,s] of Object.entries(pages)){
   const h=s.match(/<header\b[^>]*>[\s\S]*?<\/header>/i)?.[0];
   if(!h)throw new Error('Header missing: '+route);
   for(const label of labels)if(!h.includes(label))throw new Error('Missing navigation label: '+label+' '+route);
   const a=[...h.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/gi)].map(m=>m[1].replace(/&amp;/g,'&'));
-  for(const target of ['/solution.html','/trainer.html','/price.html','/blog/','/access.html']){
+  for(const target of ['/conditioning60.html','/solution.html','/trainer.html','/price.html','/blog/','/access.html']){
     if(route===target)continue;
     if(!a.some(href=>href===target))throw new Error('Broken header route '+route+' -> '+target);
   }
@@ -37,6 +37,11 @@ for(const [route,s] of Object.entries(pages)){
   if(route!=='/' && route!=='/solution.html' && !s.includes('unified-header-v7.css'))
     throw new Error('Shared header stylesheet absent: '+route);
 }
+const c60=pages['/conditioning60.html'];
+if(!c60.includes('id="wf-plan-track"') || !c60.includes('id="rev-motion-js"') || !c60.includes('data-placement="conditioning60_trial"') || c60.includes('booking.showModal'))throw new Error('Conditioning60 interactions missing or preview booking remains');
+if(!top.includes('id="conditioning60"') || !pages['/price.html'].includes('id="cat-conditioning60"'))throw new Error('Conditioning60 entry/price missing');
+if(!fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8').includes('https://therev-lab.com/conditioning60.html'))throw new Error('Conditioning60 sitemap missing');
+for(const match of c60.matchAll(/\/assets\/(?:images|fonts|approved-v7-v8)\/[a-zA-Z0-9_./-]+\.(?:webp|png|jpg|woff2)/g))if(!fs.existsSync(path.join(dist,match[0])))throw new Error('Missing Conditioning60 asset '+match[0]);
 const css=path.join(dist,'assets/css/unified-header-v7.css');
 if(!fs.existsSync(css))throw new Error('Shared CSS is missing from distribution');
-console.log('[stage-qa] PASS: 6 real pages, linked headers, anchors, booking, environment-specific robots and CSS');
+console.log('[stage-qa] PASS: 7 real pages, linked headers, anchors, booking, environment-specific robots and CSS');
