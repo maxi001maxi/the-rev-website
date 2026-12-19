@@ -56,7 +56,7 @@ async function runSize([width,height]){
   else{
    const opener=page.locator('#menu-toggle,.nav-toggle');await opener.click();
    const dialog=page.locator('[role="dialog"][aria-hidden="false"]');await dialog.waitFor({state:'visible'});
-   await dialog.locator('a[href="'+target+'"]').click();
+   await dialog.locator('nav a[href="'+target+'"]').click();
   }
   await ready();
  }
