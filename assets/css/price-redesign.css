@@ -183,3 +183,5 @@
 @media(max-width:430px){.rp5 .rp5-conditioning h3{font-size:18px;letter-spacing:-.055em}.rp5 .rp5-conditioning{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}}
 
 .rp5 .rp5-training .rp5-photo{object-position:49% 48%}.rp5 .rp5-conditioning .rp5-photo{object-position:47% 49%}.rp5 .rp5-image-note{font-size:12px;line-height:1.65;color:#625e54;margin:12px 0 0}
+
+.rp5 .rp5-training .rp5-photo{object-position:45% 45%}.rp5 .rp5-conditioning .rp5-photo{object-position:55% 35%}
