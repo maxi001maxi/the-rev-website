@@ -58,7 +58,7 @@ for(const name of ['index.html','solution.html']){
 }
 const main=fs.readFileSync('assets/js/main.js','utf8');
 const tracking=main.slice(main.indexOf('  var TRACK_EVENT_VERSION'),main.indexOf('  /* ---------- 起動'));
-for(const [pathname,expected] of Object.entries({'/':'home','/index.html':'home','/blog/':'blog_index','/blog/index.html':'blog_index','/blog/page/2/':'blog_index','/blog/category/training/index.html':'blog_category','/blog/an-article/index.html':'blog_article','/price.html':'price','/solution.html':'recovery'})){
+for(const [pathname,expected] of Object.entries({'/':'home','/index.html':'home','/blog/':'blog_index','/blog/index.html':'blog_index','/blog/page/2/':'blog_index','/blog/category/training/index.html':'blog_category','/blog/an-article/index.html':'blog_article','/conditioning60.html':'conditioning60','/price.html':'price','/solution.html':'recovery'})){
  const listeners=[];const window={location:{pathname,hostname:'therev-lab.com'},dataLayer:[]};
  const document={documentElement:{getAttribute:()=>null},querySelector:()=>null,addEventListener:(_,cb)=>listeners.push(cb)};
  const ctx=vm.createContext({window,document,Map});

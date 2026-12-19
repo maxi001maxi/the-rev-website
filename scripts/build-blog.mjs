@@ -587,6 +587,7 @@ function buildSitemap(published) {
     { loc: `${SITE_URL}/`, priority: '1.0' },
     { loc: `${SITE_URL}/solution.html`, priority: '0.9' },
     { loc: `${SITE_URL}/price.html`, priority: '0.9' },
+    { loc: `${SITE_URL}/conditioning60.html`, priority: '0.9' },
     { loc: `${SITE_URL}/access.html`, priority: '0.8' },
     { loc: `${SITE_URL}/trainer.html`, priority: '0.8' },
     { loc: `${SITE_URL}/legal.html`, priority: '0.4' },
@@ -622,6 +623,10 @@ function buildAnalyticsPageCatalog(published) {
     '/': {
       title: 'トップページ',
       summary: 'THE REV.のサービス全体を案内する入口ページです。'
+    },
+    '/conditioning60.html': {
+      title: 'コンディショニング60',
+      summary: '個別トレーニング30分と酸素ルーム30分枠の月4回プラン・初回体験案内です。'
     },
     '/price.html': {
       title: '料金・プラン',

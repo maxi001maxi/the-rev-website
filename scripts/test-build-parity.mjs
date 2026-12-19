@@ -21,7 +21,8 @@ for(const mode of ['production','preview']){
  const log=execFileSync('npm',['run','vercel-build'],{env:{...process.env,VERCEL:'0',VERCEL_ENV:mode,REV_STAGE_FULL_SITE:'0'},encoding:'utf8'});
  fs.writeFileSync(path.join(out,'build-'+mode+'.log'),log);builds[mode]=snapshot();
  const top=fs.readFileSync('dist/index.html','utf8'),rec=fs.readFileSync('dist/solution.html','utf8');
- assert.match(top,/ちゃんと向き合う時間/);assert.match(rec,/DENBA/);
+ assert.match(top,/今の動きを見て、/);assert.match(top,/\/conditioning60\.html/);assert.match(rec,/DENBA/);
+ const c60=fs.readFileSync('dist/conditioning60.html','utf8');assert.match(c60,/初回体験90分2,200円/);assert.match(c60,/https:\/\/lin\.ee\/UXE0bLd/);
  assert.ok(!/<x-dc|\{\{|text\/x-dc|rev-integrated-navigate/.test(top+rec));
  assert.ok((fs.readFileSync('dist/robots.txt','utf8').includes('Disallow: /\n'))===(mode==='preview'));
 }
