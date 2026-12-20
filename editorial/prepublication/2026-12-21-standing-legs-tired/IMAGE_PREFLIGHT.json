@@ -1,0 +1,16 @@
+{
+  "status": "PASS_BEFORE_MODEL",
+  "pass": true,
+  "strict": true,
+  "no_api_calls": true,
+  "source_id": "the-rev-evolgear-20260922",
+  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-f8bdf18b",
+  "customer_presentation": "male",
+  "scene": "before_start / training_area / rest / medium_seated_portrait",
+  "history_compared": 12,
+  "history_unknown": 0,
+  "pending_jobs_included": ["#368 floor-rack-wide", "#369 reception-denba", "#372 oxyroom", "#373 lobby"],
+  "note": "RULEBOOK §12 の落とし穴に従い、統合待ち4本の画像ジョブと仮の履歴行を一時的に置いて作成し、作成後に削除（コミットしない）。仮の履歴なしでは #369 と同じ reception-denba が選ばれていた。ジョブ内 automation.recent_articles の統合待ち4本の checkedAt は仮の値（2026-12-20T20〜23時）。validate-hybrid-image-jobs.mjs 合格。生成0回",
+  "errors": [],
+  "warnings": []
+}

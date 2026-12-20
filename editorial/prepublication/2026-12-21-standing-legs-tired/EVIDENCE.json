@@ -1,0 +1,270 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "歩くよりも立っているだけの方がしんどい",
+      "period": "2026-12-21",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12298382342",
+      "note": "テーマの根拠のみ（質問サイトの実際の言い回し。Googleの入力候補ではない）"
+    },
+    {
+      "type": "suggest",
+      "query": "立ちっぱなし 足が疲れる 歩くより なぜ",
+      "period": "2026-12-21",
+      "url": "https://www.archelis.com/tachishigoto-mikata/why-standing-is-exhausting/",
+      "note": "日本指定の検索で上位に同じ問いの記事が複数（アーケリス・目黒外科・神戸大学整形外科など）。需要の傍証。Googleの入力候補とトレンドは当日取得できず"
+    }
+  ],
+  "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
+  "lead_answer": "立ちっぱなしが歩くより足にこたえるのは、ふくらはぎの「ポンプ」が止まったまま、体を支える仕事だけが続くからです。",
+  "claims": [
+    {
+      "text": "立ちっぱなしで足が疲れるのはなぜ？",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "歩いた日より重い理由と、立ち方の変え方",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "歩いた日より、じっと立っていた日のほうが足が重いのはなぜ？",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "ふくらはぎの「ポンプ」が止まったまま、体を支える仕事だけが続くからです。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "座って休むだけでは戻りきらない理由と、台所や行列でできる過ごし方を、新大宮のジムがまとめました。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26048874/"
+    },
+    {
+      "text": "駅から家まで歩いた日より、台所やレジの列でじっと立っていた日のほうが、夕方の足が重い。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "立ちっぱなしが歩くより足にこたえるのは、ふくらはぎの「ポンプ」が止まったまま、体を支える仕事だけが続くからです。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "歩いているあいだ、ふくらはぎは縮んではゆるむを繰り返し、そのたびに足の血液を心臓のほうへ押し戻しています。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "じっと立つとこの動きが止まり、血液と水分が足にたまりやすくなります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "ふくらはぎは、冬の灯油ポンプ",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "ストーブに灯油を入れる、あの手動ポンプを思い出してください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "赤い部分を握って、ゆるめて。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "その繰り返しで灯油が上がってきます。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "握ったまま止めても、灯油は少しも上がりません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ふくらはぎも同じです。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "歩くと縮む・ゆるむが交互に来るので、血液を送りながら、筋肉も少しずつ休めます。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "じっと立っているあいだも、足の筋肉は倒れないように小さな力で体を支えています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "握りかけのまま止めたポンプと同じで、灯油は上がらず、手だけが疲れていく。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "夕方の足がむくんで重いのは、これが何時間も続いたからです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "座って休めば、元どおり？",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/29648891/"
+    },
+    {
+      "text": "5時間の立ち作業をまねた実験では、じっと休んでも動いて休んでも、休憩の入れ方を変えても、足の疲れ方にはっきりした差は出ませんでした。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/29648891/"
+    },
+    {
+      "text": "同じような立ち作業のあと、30分休んでだるさが消えた時点でも、測ると足の筋の力はまだ落ちたままでした。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26048874/"
+    },
+    {
+      "text": "だるさが消えても、足が元に戻ったとは限りません。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26048874/"
+    },
+    {
+      "text": "休憩の取り方を工夫するより、「じっと立っている時間」そのものを短くするほうが大事だと考えられます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/29648891/"
+    },
+    {
+      "text": "長く立つ日にできること",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "作業の区切りを合図に、足首を10回。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "鍋を火にかけたら、列が一人進んだら、かかととつま先を交互に上げ下げします。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "座ってできる作業は座ってする。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/29648891/"
+    },
+    {
+      "text": "野菜の皮むきや袋詰めは椅子で。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "用事は歩いて済ませる。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "ゴミをまとめる、冷蔵庫に取りに行く。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "止まった時間を、歩く時間に置き換えます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "終わったら、足を心臓より少し高くして横になる。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "クッションを重ねて10〜15cmほどが目安です🌿",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "ある日突然、片方の足だけがパンパンに腫れて強く痛むときは、すぐに医療機関を受診してください。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "足の血管が浮き出る、足首まわりの皮膚の色が変わる、だるさで眠れない日が続く場合も、血管外科への相談をおすすめします。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "座りっぱなしの日の過ごし方は[座り仕事は30分ごとに立つべき？",
+      "source": "[一次情報URL] https://therev-lab.com/blog/desk-work-stand-every-30-minutes/"
+    },
+    {
+      "text": "](/blog/desk-work-stand-every-30-minutes/)に、ふくらはぎが夜につるときのことは[夜中に足がつるのは](/blog/night-leg-cramps-winter/)にまとめています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "新大宮のジムから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:name.short}}は、奈良・新大宮のパーソナルジムです。",
+      "source": "[facts.md] name.short"
+    },
+    {
+      "text": "{{fact:session.posture_check}}。",
+      "source": "[facts.md] session.posture_check"
+    },
+    {
+      "text": "長く立つことが多い方は、初回のときにそのことも教えてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "初回体験は、パーソナルトレーニング{{fact:trial.training_minutes}}で{{fact:trial.price}}です。",
+      "source": "[facts.md] trial.training_minutes, trial.price"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_standinglegs)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "{{fact:address.store}}／{{fact:access.station}}／{{fact:access.parking}}",
+      "source": "[facts.md] address.store, access.station, access.parking"
+    },
+    {
+      "text": "参考：[Wall et al.（2020）](https://pubmed.ncbi.nlm.nih.gov/32009579/)／[Garcia et al.（2018）](https://pubmed.ncbi.nlm.nih.gov/29648891/)／[Garcia et al.（2015）](https://pubmed.ncbi.nlm.nih.gov/26048874/)／[西の京病院 血管外科センター](https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "立ちっぱなし",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "足が重い理由",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "立ちっぱなしで足が重いのはなぜ？",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "歩き回った日より、台所や列でじっと立っていた日のほうが、夕方の足が重い。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "そんな日はありませんか。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "歩くとふくらはぎが縮んだりゆるんだりして、足の血液を上へ送り返しています。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "じっと立つと、その動きが止まったまま。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "体を支える仕事だけが続き、血液や水分も足にたまりやすくなります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/32009579/"
+    },
+    {
+      "text": "座って休んでだるさが消えても、足の筋の力はまだ戻りきっていないことがあります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26048874/"
+    },
+    {
+      "text": "だから大事なのは、休憩を増やすことより「じっと立つ時間」を短くすること。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/29648891/"
+    },
+    {
+      "text": "鍋を火にかけたら、列が一人進んだら、足首を10回動かしてみてください🍲",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "片足だけ急に腫れて痛むときは、早めに医療機関へ。",
+      "source": "[一次情報URL] https://www.nishinokyo.or.jp/n_contents/sinryouka/index009/column/test01.html"
+    },
+    {
+      "text": "仕組みと、長く立つ日の過ごし方はコラムにまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}

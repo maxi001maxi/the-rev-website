@@ -1,0 +1,53 @@
+{
+  "content_id": "BLOG-20261221-standing-legs",
+  "status": "TEXT_QC_PASS_IMAGE_PENDING",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "gate1": {
+    "reviewer": "関所1 テーマ確認（別の Opus サブエージェント）",
+    "result": "通過（条件つき）"
+  },
+  "final_qc": {
+    "score": 82,
+    "publish_ready": true,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）",
+    "sources_opened": true,
+    "breakdown": {
+      "読みたくなる・発見": 25,
+      "この店の人らしさ": 9,
+      "冒頭の答え・SEO/LLMO/GEO": 18,
+      "事実と出典": 18,
+      "画像・GBP・ストーリー": 12
+    },
+    "image_note": "画像は未生成のため未評価（見出し文言・GBP文・ストーリー文言のみで評価）。生成後に本体が目で確認する",
+    "fixed": [
+      "冒頭2段落目を、主語と理由が1文で完結する答えに置き換え（AIの回答に引用されやすい形）",
+      "「体を支える小さな力は入ったまま」を削除（32009579 で腓腹筋の活動は連続ではないため、言い過ぎ）",
+      "2本の実験を1文にまとめていたのを2文に分け、29648891（休憩の型で差なし）と26048874（30分後もだるさは消えたが筋の力は低下したまま）の範囲に合わせた",
+      "「このためです」の締めの重複を解消",
+      "説明文に答えとこの記事だけの発見を入れて書き直し",
+      "GBP文に「座って休んでだるさが消えても、力は戻りきっていないことがある」を追加",
+      "ストーリーの白い枠の文言を発見が伝わる形に変更"
+    ],
+    "body_sha256": "8fe39620ac70e9d5faf3016a75c4a39cc969ab33e1ead56ee68b6909b15d36f1"
+  },
+  "post_fix_by_main": [
+    "GBP文の「支える力は入りっぱなし」を「体を支える仕事だけが続き」に変更（係が本文で直した言い過ぎと同じ点。本文は変更なし）"
+  ],
+  "pending": [
+    "画像生成（店長がPRを統合すると自動生成、上限3回）・目視確認",
+    "サムネイル・GBP画像・ストーリー縦画像の書き出し",
+    "CMS下書き投入・NOT_PUBLISHED の読み戻し",
+    "22_GBP_POST への1行"
+  ],
+  "publish_ready": false,
+  "reason": "本文・GBP・ストーリー文言は合格。画像が未生成のため下書きは未投入",
+  "scientific_limits": "一次情報は欧州の実験室での模擬の立ち作業（26〜60人、4.5〜5時間）。家事の立ち時間に同じ大きさで当てはまるとは言えない",
+  "body_sha256_checked": "d0d536deaa2aebd2fcc58dd76b5df9aede78c1c2cede236414ee9715b863f444"
+}
