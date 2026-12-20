@@ -1,0 +1,51 @@
+{
+  "content_id": "BLOG-20261220-training-30-vs-60",
+  "status": "MANUAL_DRAFT_ONLY",
+  "checks": {
+    "llmo_facts_match": "manual_verified_canon_and_site_source",
+    "llmo_no_duplicate_theme": "manual_partial_overlap_new_service_comparison",
+    "llmo_no_hours_contradiction": "manual_pass",
+    "llmo_theme_has_basis": "manual_verified_question",
+    "llmo_evidence_complete": "not_machine_verified",
+    "llmo_answers_in_lead": "manual_pass"
+  },
+  "independent_review": {
+    "reader": {
+      "before": 85,
+      "after": 93,
+      "breakdown": [
+        25,
+        23,
+        23,
+        22
+      ]
+    },
+    "source_llmo": {
+      "before": 88,
+      "after": 94,
+      "breakdown": [
+        20,
+        19,
+        20,
+        27,
+        8
+      ]
+    },
+    "note": "修正箇所を提示して再採点。実顧客ではない。全文保存後の機械チェックは未実行。"
+  },
+  "fixed": [
+    "同じ60分の来店枠と明記",
+    "初心者にも60分が合う場合を記載",
+    "筋力の向上に限定し週単位の運動量を追加",
+    "設定23分と初回体験90分、詳細ページを記載"
+  ],
+  "pending": [
+    "column-llmo verify-facts と check",
+    "column-draft-gate",
+    "画像ジョブ・生成・Visual QC",
+    "CMS下書き投入・状態読み戻し",
+    "GBPシート登録"
+  ],
+  "publish_ready": false,
+  "reason": "ローカルGit取得がTLSエラーで失敗。画像生成・CMS投入の正式検証は未実行。"
+}
