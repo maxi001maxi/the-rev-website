@@ -1,51 +1,53 @@
 {
   "content_id": "BLOG-20261220-training-30-vs-60",
-  "status": "MANUAL_DRAFT_ONLY",
+  "status": "TEXT_QC_PASS_IMAGE_PENDING",
   "checks": {
-    "llmo_facts_match": "manual_verified_canon_and_site_source",
-    "llmo_no_duplicate_theme": "manual_partial_overlap_new_service_comparison",
-    "llmo_no_hours_contradiction": "manual_pass",
-    "llmo_theme_has_basis": "manual_verified_question",
-    "llmo_evidence_complete": "not_machine_verified",
-    "llmo_answers_in_lead": "manual_pass"
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
   },
   "independent_review": {
     "reader": {
       "before": 85,
-      "after": 93,
+      "after": 92,
       "breakdown": [
         25,
         23,
-        23,
+        22,
         22
-      ]
+      ],
+      "would_read_again": true
     },
     "source_llmo": {
       "before": 88,
-      "after": 94,
+      "after": 95,
       "breakdown": [
         20,
         19,
         20,
         27,
-        8
+        9
       ]
     },
-    "note": "修正箇所を提示して再採点。実顧客ではない。全文保存後の機械チェックは未実行。"
+    "note": "最終差し込み版の本文・GBP全文を独立したGPT2名が再採点。研究を開き確認。画像未評価。"
   },
   "fixed": [
     "同じ60分の来店枠と明記",
     "初心者にも60分が合う場合を記載",
     "筋力の向上に限定し週単位の運動量を追加",
-    "設定23分と初回体験90分、詳細ページを記載"
+    "設定23分と初回体験90分、詳細ページを記載",
+    "正式検査で汎用トレーニング時間比較を地域の他店比較と誤認したため、題は維持しメタの地域キーワードを外し、地域名は本文に残した。週何回記事とは主問いが異なることを本文で確認。CTAタイプを既定personal-trainingへ修正。初心者記事に内部リンク。"
   ],
   "pending": [
-    "column-llmo verify-facts と check",
-    "column-draft-gate",
-    "画像ジョブ・生成・Visual QC",
+    "画像生成・Visual QC",
     "CMS下書き投入・状態読み戻し",
     "GBPシート登録"
   ],
   "publish_ready": false,
-  "reason": "ローカルGit取得がTLSエラーで失敗。画像生成・CMS投入の正式検証は未実行。"
+  "reason": "本文機械検証は全6項目合格。画像未生成・最終画像含む検査未実施。",
+  "scientific_limits": "30分と60分の直接比較なし、正式GRADEなし、メタ回帰の対象者は平均25歳、男性中心。",
+  "body_sha256": "8ec5bee719fddb2495bde611f2e1e9d3d982ecb19dc0488dab9b717b5e7dc9a9"
 }

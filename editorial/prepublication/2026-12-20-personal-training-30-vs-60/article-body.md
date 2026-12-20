@@ -6,7 +6,7 @@
 
 30分でトレーニングが終わると、なんとなく物足りなく感じるかもしれません。
 
-でも、筋肉は何分ジムにいたかを数えているわけではありません。
+でも、筋肉は何分運動したかを数えているわけではありません。
 
 普段より少し負荷のかかる動きを繰り返すと、身体はその刺激に適応していきます。その積み重ねが、少しずつ筋力の向上につながります。
 
@@ -52,5 +52,7 @@
 コンディショニング60の初回体験は、{{fact:conditioning60.trial_minutes}}・{{fact:trial.price}}です。
 
 [コンディショニング60の詳細・初回体験はこちら](/conditioning60.html)
+
+運動を始めたばかりの方は、[初心者の筋トレは何種目から始める？](/blog/beginner-strength-training-few-exercises-frequency/)も参考にしてください。
 
 参考：[Iversen et al.（2021）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/)／[Pelland et al.（2026）](https://link.springer.com/article/10.1007/s40279-025-02344-w)
