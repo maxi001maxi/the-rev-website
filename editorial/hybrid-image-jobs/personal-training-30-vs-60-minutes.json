@@ -28,8 +28,8 @@
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
   "qa_report_path": "editorial/image-qa/personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.json",
-  "generation_model": "gpt-image-hybrid",
-  "qa_model": "gpt-5.6-sol-visual-qc",
+  "generation_model": "chatgpt-built-in-recovered-existing-image",
+  "qa_model": "ChatGPT current conversation visual review pending",
   "publish_requires_human_approval": true,
   "policy": {
     "generated_customer_allowed": true,
@@ -234,7 +234,7 @@
     }
   },
   "automation": {
-    "mode": "unattended-github-actions-v1",
+    "mode": "chatgpt-work-manual-no-paid-api",
     "require_complete_semantic_preflight": true,
     "production_recovery_version": "v0.8.2",
     "editorial_text_qc": {
@@ -1341,7 +1341,8 @@
       "female",
       "male",
       "female"
-    ]
+    ],
+    "recovery_note": "ChatGPT built-in generation, no paid AI API. Original image exists; local Chromium unavailable. Canonical rendering and visual QA pending."
   },
   "max_generation_attempts": 3
 }

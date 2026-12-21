@@ -1,0 +1,13 @@
+{
+  "slug": "personal-training-30-vs-60-minutes",
+  "status": "PREPARING",
+  "asset_version": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+  "job_path": "editorial/hybrid-image-jobs/personal-training-30-vs-60-minutes.json",
+  "thumbnail": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+  "og_image": "assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+  "gbp_image": "assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+  "qa_report_path": "editorial/image-qa/personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.json",
+  "xserver_verified": false,
+  "actual_operator": "ChatGPT built-in generation, no paid AI API",
+  "reason": "Canonical deterministic overlay and independent visual QC pending; draft is NOT_PUBLISHED."
+}
