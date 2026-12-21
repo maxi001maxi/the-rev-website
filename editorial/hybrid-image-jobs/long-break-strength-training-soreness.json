@@ -1,0 +1,635 @@
+{
+  "slug": "long-break-strength-training-soreness",
+  "article_title": "久しぶりの筋トレで筋肉痛がひどい。何日で治る？次の1回の重さと回数",
+  "category_label": "TRAINING",
+  "column_label": "COLUMN",
+  "image_headline_short": "久々の筋トレ\n筋肉痛の理由",
+  "image_style_template": "rev-column-reference-v2",
+  "policy_revision": "editorial-thumbnail-v2.4",
+  "layout_template_id": "rev-column-v24-fixed-overlay-v1",
+  "design_revision": "editorial-thumbnail-v2.6-human-first",
+  "layout_variant": "human-first-v1",
+  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-floor-rack-low-20261119\",\"source_sha256\":\"ffd7aec55d34824335ce907aac1bfcc17abf8315fdb916cb992bcbb638d868b8\",\"scene_type\":\"exercise\",\"location_type\":\"training_area\",\"human_action\":\"strength_exercise\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"training_execution\",\"article_intent\":\"training_execution\",\"required_equipment\":[],\"subject_zone\":\"training_area\",\"article_specific_directive\":\"\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.5,\"matches\":[{\"slug\":\"personal-training-30-vs-60-minutes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"winter-exercise-hydration-thirst\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"year-end-cleaning-back-morning\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"night-leg-cramps-winter\",\"score\":0.3333333333333333,\"equal\":[\"location_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"cold-hands-feet-normal-body-temperature\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"stiff-shoulders-2-minute-band-exercise\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"alcohol-strength-training-next-day\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"exercise-immunity-cold-flu-return\",\"score\":0.5,\"equal\":[\"scene_type\",\"location_type\",\"human_action\"],\"hard_exclusion\":false},{\"slug\":\"denba-health-gymnast-mat-the-rev\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"lat-pulldown-arms-tire-elbow-path\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"nara-boxing-ticket-irregular-schedule\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"strength-training-rest-day-needed\",\"score\":0.3333333333333333,\"equal\":[\"location_type\",\"composition_type\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"ffd7aec55d34824335ce907aac1bfcc17abf8315fdb916cb992bcbb638d868b8\",\"primary_location\":\"training_area\",\"subject_zone\":\"training_area\",\"visible_equipment\":[{\"object\":\"training_rack\",\"zone\":\"training_area\"},{\"object\":\"cable_machine\",\"zone\":\"training_area\"},{\"object\":\"barbell\",\"zone\":\"training_area\"},{\"object\":\"weight_plates\",\"zone\":\"training_area\"},{\"object\":\"training_bench\",\"zone\":\"training_area\"},{\"object\":\"dumbbell\",\"zone\":\"training_area\"},{\"object\":\"dumbbells\",\"zone\":\"training_area\"},{\"object\":\"medical_device\",\"zone\":\"training_area\"}],\"allowed_generated_actions\":[\"prepare\",\"rest\",\"observing_real_equipment\",\"rack_adjustment\",\"cable_operation\",\"barbell_operation\",\"strength_exercise\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"facility_selection\",\"health_before_start\",\"readiness\",\"training_start\",\"training_execution\",\"training_progress\",\"recovery\"],\"verification\":{\"method\":\"owner-supplied JPEG of Drive HEIC + visual inspection by Claude\",\"verified_at\":\"2026-11-19\",\"note\":\"店長が撮影したIMG_1310（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be strength_exercise in training_area; visual role training_execution.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
+  "generated_customer_count": 1,
+  "customer_presentation": "male",
+  "generated_scene_path": "assets/images/editorial-generated/long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4-scene.png",
+  "style_references": [
+    "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
+    "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
+  ],
+  "render_version": "rev-column-reference-v2.3-hybrid",
+  "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4",
+  "thumbnail": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4.jpg",
+  "og_image": "assets/images/blog/og/og-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4.jpg",
+  "gbp_image": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4.jpg",
+  "gbp_image_required": true,
+  "gbp_image_width": 1200,
+  "gbp_image_height": 900,
+  "gbp_image_aspect_ratio": "4:3",
+  "qa_report_path": "editorial/image-qa/long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4.json",
+  "generation_model": "gpt-image-hybrid",
+  "qa_model": "gpt-5.6-sol-visual-qc",
+  "publish_requires_human_approval": true,
+  "policy": {
+    "generated_customer_allowed": true,
+    "generated_customer_required": true,
+    "generated_customer_default_count": 1,
+    "generated_customer_max_count": 1,
+    "customer_presentation": "male",
+    "human_visual_attention_share_target": "60-70%",
+    "background_role": "secondary-recognizable-the-rev-soft-blur",
+    "facility_only_thumbnail_forbidden": true,
+    "fixed_overlay_required": true,
+    "gbp_image_required": true,
+    "gbp_image_ratio": "4:3",
+    "layout_template_id": "rev-column-v24-fixed-overlay-v1",
+    "policy_revision": "editorial-thumbnail-v2.4",
+    "design_revision": "editorial-thumbnail-v2.6-human-first",
+    "layout_variant": "human-first-v1",
+    "trainer_present_forbidden": true,
+    "unknown_trainer_forbidden": true,
+    "non_customer_people_forbidden": true,
+    "customer_only_or_no_people_required": true,
+    "real_the_rev_background_required": true,
+    "scene_aware_integration_required_for_exercise": true,
+    "isolated_person_cutout_composite_forbidden_for_exercise": true,
+    "preferred_high_motion_model_class": "FLUX Kontext/Pro or equivalent scene-aware photoreal editor",
+    "unavailable_high_motion_provider_policy": "simplify scene or keep PREPARING; never silently accept a cutout composite",
+    "realism_qc_version": "v1",
+    "source_scope": "specified-drive-root-only",
+    "drive_root_folder_id": "1I2qrLVBSlnC035b6U6z76dtyHXNc-6iG",
+    "recent_reference_window": 4,
+    "selection_policy": "relevance-first-lineage-recency-v2",
+    "publish_boundary": "REVIEW_AND_PUBLISH",
+    "scene_plausibility_version": "the-rev-scene-plausibility-v1"
+  },
+  "background_source": {
+    "drive_file_id": "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+    "cached_frame_drive_file_id": "",
+    "origin_video_file_id": "",
+    "origin_video_file_name": "IMG_1310.HEIC",
+    "frame_position_ratio": null,
+    "selection_reason": "ダンベル（フリーウェイト）とラック・ケーブル（マシン側）が同時に写る。フリーウェイトとマシンの比較記事の背景に向く。",
+    "treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed"
+  },
+  "scene_plausibility_version": "the-rev-scene-plausibility-v1",
+  "scene_grounding_version": "the-rev-source-scene-v1",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-floor-rack-low-20261119",
+    "source_sha256": "ffd7aec55d34824335ce907aac1bfcc17abf8315fdb916cb992bcbb638d868b8",
+    "scene_type": "exercise",
+    "location_type": "training_area",
+    "human_action": "strength_exercise",
+    "composition_type": "medium_three_quarter_portrait",
+    "visual_role": "training_execution",
+    "article_intent": "training_execution",
+    "required_equipment": [],
+    "subject_zone": "training_area",
+    "article_specific_directive": "",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.5,
+      "matches": [
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-boxing-ticket-irregular-schedule",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-rest-day-needed",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "source_scene_inventory": {
+    "version": "the-rev-source-scene-v1",
+    "source_sha256": "ffd7aec55d34824335ce907aac1bfcc17abf8315fdb916cb992bcbb638d868b8",
+    "primary_location": "training_area",
+    "subject_zone": "training_area",
+    "visible_equipment": [
+      {
+        "object": "training_rack",
+        "zone": "training_area"
+      },
+      {
+        "object": "cable_machine",
+        "zone": "training_area"
+      },
+      {
+        "object": "barbell",
+        "zone": "training_area"
+      },
+      {
+        "object": "weight_plates",
+        "zone": "training_area"
+      },
+      {
+        "object": "training_bench",
+        "zone": "training_area"
+      },
+      {
+        "object": "dumbbell",
+        "zone": "training_area"
+      },
+      {
+        "object": "dumbbells",
+        "zone": "training_area"
+      },
+      {
+        "object": "medical_device",
+        "zone": "training_area"
+      }
+    ],
+    "allowed_generated_actions": [
+      "prepare",
+      "rest",
+      "observing_real_equipment",
+      "rack_adjustment",
+      "cable_operation",
+      "barbell_operation",
+      "strength_exercise"
+    ],
+    "forbidden_generated_objects": [
+      "medical_device",
+      "unverified_training_equipment"
+    ],
+    "suitable_article_intents": [
+      "facility_selection",
+      "health_before_start",
+      "readiness",
+      "training_start",
+      "training_execution",
+      "training_progress",
+      "recovery"
+    ],
+    "verification": {
+      "method": "owner-supplied JPEG of Drive HEIC + visual inspection by Claude",
+      "verified_at": "2026-11-19",
+      "note": "店長が撮影したIMG_1310（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。"
+    }
+  },
+  "automation": {
+    "mode": "unattended-github-actions-v1",
+    "require_complete_semantic_preflight": true,
+    "production_recovery_version": "v0.8.2",
+    "editorial_text_qc": null,
+    "source_registry": "editorial/automated-image-sources.json",
+    "selected_source_id": "the-rev-floor-rack-low-20261119",
+    "source_repo_path": "assets/images/editorial-sources/floor-rack-low-IMG1310-20261119.jpg",
+    "recent_similarity_window": 4,
+    "recent_articles": [
+      {
+        "slug": "personal-training-30-vs-60-minutes",
+        "checkedAt": "2026-12-21T12:18:31.972Z",
+        "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-lobby.jpg",
+        "assetVersion": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+        "imageHeadlineShort": "筋トレ30分\n意味はある？",
+        "customerPresentation": "female",
+        "articleTitle": "パーソナルトレーニングは30分でも意味がある？60分との選び方",
+        "sceneFingerprint": {
+          "scene_type": "personal_choice",
+          "location_type": "reception",
+          "human_action": "compare_notes",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "deciding_own_start",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg"
+      },
+      {
+        "slug": "winter-exercise-hydration-thirst",
+        "checkedAt": "2026-12-19T01:23:44.691Z",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad",
+        "imageHeadlineShort": "冬の運動\n喉の渇きと水分補給",
+        "customerPresentation": "female",
+        "articleTitle": "冬、運動しても喉が渇きにくいのはなぜ？",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg"
+      },
+      {
+        "slug": "year-end-cleaning-back-morning",
+        "checkedAt": "2026-12-16T23:24:12.655Z",
+        "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+        "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+        "contentReference": "drive://1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI/IMG_4387.MOV",
+        "assetVersion": "reference-v26-grounded-auto-4387-75-f4dfc84c",
+        "imageHeadlineShort": "大掃除の床は\n朝を避けて",
+        "customerPresentation": "male",
+        "articleTitle": "大掃除のぎっくり腰が心配なら、床みがきは朝いちばんに始めない",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "wide_full_body",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg"
+      },
+      {
+        "slug": "night-leg-cramps-winter",
+        "checkedAt": "2026-12-16T04:37:51.122Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-372606ea-r2",
+        "imageHeadlineShort": "夜中の足つり\n寝る前の1分",
+        "customerPresentation": "female",
+        "articleTitle": "冬の夜中に足がつるのはなぜ？ サプリより先に、寝る前の1分",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "rest",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2.jpg"
+      }
+    ],
+    "recent_semantic_articles": [
+      {
+        "slug": "personal-training-30-vs-60-minutes",
+        "checkedAt": "2026-12-21T12:18:31.972Z",
+        "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-lobby.jpg",
+        "assetVersion": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+        "imageHeadlineShort": "筋トレ30分\n意味はある？",
+        "customerPresentation": "female",
+        "articleTitle": "パーソナルトレーニングは30分でも意味がある？60分との選び方",
+        "sceneFingerprint": {
+          "scene_type": "personal_choice",
+          "location_type": "reception",
+          "human_action": "compare_notes",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "deciding_own_start",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg"
+      },
+      {
+        "slug": "winter-exercise-hydration-thirst",
+        "checkedAt": "2026-12-19T01:23:44.691Z",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad",
+        "imageHeadlineShort": "冬の運動\n喉の渇きと水分補給",
+        "customerPresentation": "female",
+        "articleTitle": "冬、運動しても喉が渇きにくいのはなぜ？",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg"
+      },
+      {
+        "slug": "year-end-cleaning-back-morning",
+        "checkedAt": "2026-12-16T23:24:12.655Z",
+        "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+        "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+        "contentReference": "drive://1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI/IMG_4387.MOV",
+        "assetVersion": "reference-v26-grounded-auto-4387-75-f4dfc84c",
+        "imageHeadlineShort": "大掃除の床は\n朝を避けて",
+        "customerPresentation": "male",
+        "articleTitle": "大掃除のぎっくり腰が心配なら、床みがきは朝いちばんに始めない",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "wide_full_body",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg"
+      },
+      {
+        "slug": "night-leg-cramps-winter",
+        "checkedAt": "2026-12-16T04:37:51.122Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-372606ea-r2",
+        "imageHeadlineShort": "夜中の足つり\n寝る前の1分",
+        "customerPresentation": "female",
+        "articleTitle": "冬の夜中に足がつるのはなぜ？ サプリより先に、寝る前の1分",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "rest",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2.jpg"
+      },
+      {
+        "slug": "cold-hands-feet-normal-body-temperature",
+        "checkedAt": "2026-12-13T05:07:27.292Z",
+        "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+        "originVideoFileId": "",
+        "contentReference": "drive://1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7/AI_SOURCE_photo-lobby_20260924.jpg",
+        "assetVersion": "reference-v26-grounded-auto-lobby-20260924-8f13de1d",
+        "imageHeadlineShort": "手足だけ\n冷たいのはなぜ",
+        "customerPresentation": "male",
+        "articleTitle": "体温は普通なのに、手足だけ冷たいのはなぜ？体が熱を守るしくみと今日できること",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "reception",
+          "human_action": "prepare",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg"
+      },
+      {
+        "slug": "stiff-shoulders-2-minute-band-exercise",
+        "checkedAt": "2026-12-10T07:25:48.820Z",
+        "driveFileId": "1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh",
+        "originVideoFileId": "",
+        "contentReference": "drive://1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh/IMG_1302.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-reception-denba-20261119-35bbd264",
+        "imageHeadlineShort": "肩こりは\n鍛えて軽くできる？",
+        "customerPresentation": "female",
+        "articleTitle": "肩こりは鍛えて軽くできる？1日2分のチューブ運動を調べた研究",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "reception",
+          "human_action": "rest",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg"
+      },
+      {
+        "slug": "alcohol-strength-training-next-day",
+        "checkedAt": "2026-12-09T02:42:23.526Z",
+        "driveFileId": "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+        "originVideoFileId": "",
+        "contentReference": "drive://1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO/IMG_1310.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c",
+        "imageHeadlineShort": "飲み会と筋トレ、\n両立できる？",
+        "customerPresentation": "male",
+        "articleTitle": "お酒を飲んだら筋トレは無駄？飲み会疲れでも続けるコツ",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "wide_full_body",
+          "visual_role": "checking_readiness",
+          "article_intent": "readiness"
+        },
+        "thumbnail": "assets/images/blog/thumb-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c.jpg"
+      },
+      {
+        "slug": "exercise-immunity-cold-flu-return",
+        "checkedAt": "2026-12-08T01:25:20.053Z",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff",
+        "imageHeadlineShort": "運動してれば、\n風邪ひかない？",
+        "customerPresentation": "female",
+        "articleTitle": "運動していれば風邪をひかないは本当？熱で落ちた筋力の戻し方まで",
+        "sceneFingerprint": {
+          "scene_type": "exercise",
+          "location_type": "training_area",
+          "human_action": "strength_exercise",
+          "composition_type": "wide_full_body",
+          "visual_role": "movement_progress",
+          "article_intent": "training_progress"
+        },
+        "thumbnail": "assets/images/blog/thumb-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.jpg"
+      },
+      {
+        "slug": "denba-health-gymnast-mat-the-rev",
+        "checkedAt": "2026-12-06T08:51:29.521Z",
+        "driveFileId": "13lMHSE0-VX5X7ECMNX3xgkUJBufngVuE",
+        "originVideoFileId": "",
+        "contentReference": "drive://13lMHSE0-VX5X7ECMNX3xgkUJBufngVuE/AI_SOURCE_photo-solution-denba_20260924.jpg",
+        "assetVersion": "reference-v26-grounded-auto-denba-20260924-78e24e66-r2",
+        "imageHeadlineShort": "金メダル選手が、\n手放せない。",
+        "customerPresentation": "male",
+        "articleTitle": "金メダルの体操選手が「手放せない」と言うマット「DENBA」。新大宮にあります",
+        "sceneFingerprint": {
+          "scene_type": "equipment_orientation",
+          "location_type": "reception",
+          "human_action": "observing_real_equipment",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "component_relationship",
+          "article_intent": "equipment_explanation"
+        },
+        "thumbnail": "assets/images/blog/thumb-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.jpg"
+      },
+      {
+        "slug": "lat-pulldown-arms-tire-elbow-path",
+        "checkedAt": "2026-12-05T01:38:01.387Z",
+        "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+        "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+        "contentReference": "assets/images/editorial-source/drive/AI_FRAME_IMG_4387_75.jpg",
+        "assetVersion": "reference-v26-grounded-4387-75-20261205-work-r2",
+        "imageHeadlineShort": "腕から疲れる\n肘を見よう",
+        "customerPresentation": "female",
+        "articleTitle": "背中の筋トレで腕が先に疲れる？ バーより肘を見るラットプルダウン",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "close_action_portrait",
+          "visual_role": "movement_progress",
+          "article_intent": "readiness"
+        },
+        "thumbnail": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg"
+      },
+      {
+        "slug": "nara-boxing-ticket-irregular-schedule",
+        "checkedAt": "2026-12-03T06:23:42.180Z",
+        "driveFileId": "owner-chat-upload-20261203",
+        "originVideoFileId": "",
+        "contentReference": "drive://owner-chat-upload-20261203/boxing-studio-owner-upload-20261203.jpg",
+        "assetVersion": "reference-v26-grounded-boxing-studio-20261203-work-r1",
+        "imageHeadlineShort": "回数券で、\nミット打ち。",
+        "customerPresentation": "male",
+        "articleTitle": "奈良でボクシングを始めたい。毎週通えるか不安な人の回数券の選び方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "boxing_area",
+          "human_action": "boxing_stance",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "safe_first_step",
+          "article_intent": "boxing_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg"
+      },
+      {
+        "slug": "strength-training-rest-day-needed",
+        "checkedAt": "2026-12-02T08:31:24.428Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2",
+        "imageHeadlineShort": "休む日も、\n筋トレのうち。",
+        "customerPresentation": "male",
+        "articleTitle": "筋トレの休息日は必要？週に何日休むか、迷ったときの決め方",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-strength-training-rest-day-needed-reference-v26-grounded-auto-evolgear-20260922-55bfccd1-r2.jpg"
+      }
+    ],
+    "repeated_due_to_relevance": false,
+    "repeat_distance": null,
+    "recent_thumbnail_copy_window": 25,
+    "recent_thumbnail_headlines": [
+      "筋トレ30分\n意味はある？",
+      "冬の運動\n喉の渇きと水分補給",
+      "大掃除の床は\n朝を避けて",
+      "夜中の足つり\n寝る前の1分",
+      "手足だけ\n冷たいのはなぜ",
+      "肩こりは\n鍛えて軽くできる？",
+      "飲み会と筋トレ、\n両立できる？",
+      "運動してれば、\n風邪ひかない？",
+      "金メダル選手が、\n手放せない。",
+      "腕から疲れる\n肘を見よう",
+      "回数券で、\nミット打ち。",
+      "回数券で、\nミット打ち。",
+      "休む日も、\n筋トレのうち。",
+      "休む日も、\n筋トレのうち。",
+      "土日に通える、\nジムを探す人へ。",
+      "休みの日の、\n予約の前に。",
+      "二つのケアを、\n一度に。",
+      "下ろすときも、\n丁寧に。",
+      "セット間、\n何分休む？",
+      "筋トレ後の回復\n効くのはどれ？",
+      "入口は、\n続くほうから。",
+      "筋肉痛の日は、\nまず痛みを確かめる。",
+      "食後の筋トレは\n何時間後？",
+      "広さで変わる、\n過ごし方。",
+      "姿勢から、\n鍛え方を考える。"
+    ],
+    "recent_customer_presentations": [
+      "female",
+      "female",
+      "male",
+      "female",
+      "male",
+      "female"
+    ]
+  },
+  "max_generation_attempts": 3
+}

@@ -1,0 +1,58 @@
+{
+  "content_id": "BLOG-20261222-soreness-break",
+  "status": "TEXT_QC_PASS_IMAGE_PENDING",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "gate1": {
+    "reviewer": "関所1 テーマ確認（別の Opus サブエージェント）",
+    "result": "通過（条件つき）"
+  },
+  "final_qc": {
+    "score": 84,
+    "score_before": 78,
+    "publish_ready": true,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）",
+    "sources_opened": true,
+    "major_rewrite": false,
+    "breakdown": {
+      "読みたくなる・発見": 25,
+      "この店の人らしさ": 11,
+      "冒頭の答え・SEO/LLMO/GEO": 18,
+      "事実と出典": 19,
+      "画像・GBP・ストーリー": 11
+    },
+    "image_note": "画像は未生成のため見出し文言のみで評価。生成後に本体が手指・足の接地・場面の重なりを目で確認する",
+    "fixed": [
+      "冒頭のかぎかっこを外し、読者の心の中の言葉に（お客様の声の引用に読める危うさを除去）",
+      "「中身や力の出し方を変えているからです」→「変えていると考えられています」（McHugh 2003 は統一理論なし）",
+      "「研究では」→「器具で重りを下ろす実験では」（関所1の条件: 下ろす動作の実験と明記）",
+      "「60代の人」→「60代の男性」（Chen 2013 は男性13人）",
+      "箇条書きに『前にやっていた重さより軽くし』を追加し、題名の『重さと回数』に数字を使わず答えた",
+      "3つ並べの箇条書きを2つにし、3つ目を地の文へ",
+      "靴のたとえを1文に縮め、本文を1100字以内に",
+      "GBP文『体が慣れやすくなります』→『入れるのが目安です』（効果の約束を除去）",
+      "ストーリーの白い枠の文言を短く"
+    ],
+    "remaining": [
+      "この店らしさは『初回に間のあき方を教えてください』の1か所が中心。店長の現場の一言があればさらに良くなる（AIは作らない）",
+      "厚労省の資料は薬の副作用向けで、受診の目安の出典としてはやや間接的"
+    ],
+    "body_sha256": "2678d070c1d0ad6ecc483ec0f3bf0be0d9203b5b7c961b513891beaaf85b46c4"
+  },
+  "publish_ready": false,
+  "reason": "本文・GBP・ストーリー文言は合格。画像が未生成のため下書きは未投入（画像生成はPRの統合後に自動で始まる）",
+  "pending": [
+    "画像生成（店長がPRを統合すると自動生成、上限3回）・目視確認",
+    "サムネイル・GBP画像・ストーリー縦画像の書き出し",
+    "CMS下書き投入・NOT_PUBLISHED の読み戻し",
+    "22_GBP_POST への1行"
+  ],
+  "scientific_limits": "一次情報は器具を使った下ろす動作の実験（若い男性・60代男性、各群13人、重さは最大筋力の10%）。日常の運動や一般のジムの筋トレに同じ大きさで当てはまるとは言えない",
+  "body_sha256_checked": "e7a09c62e0034b4b5a8bab837ebfa69f0d4f145625b5a3285a6ef5b092d78c61"
+}
