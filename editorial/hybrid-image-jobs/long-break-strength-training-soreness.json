@@ -259,6 +259,7 @@
       "note": "店長が撮影したIMG_1310（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。"
     }
   },
+  "composition_hint": "Medium three-quarter editorial portrait. Customer is the dominant visual subject at roughly 60-70% attention, framed close enough that face and dynamic warm-up action remain obvious at small-card size. Preserve the exact source geometry and equipment positions. Do not create extra floor/walls/windows/storage or a wider gym. Use strong but natural shallow depth-of-field: keep one THE REV anchor recognizable while racks, weight stacks and other equipment remain visibly soft and secondary.",
   "automation": {
     "mode": "unattended-github-actions-v1",
     "require_complete_semantic_preflight": true,
