@@ -1365,6 +1365,53 @@
     "external_ai_api_calls": 0,
     "checked_at": "2026-12-20T08:32:59.090937+00:00"
   },
-  "bridge_synced": false,
-  "manual_visual_rejection": false
+  "bridge_synced": true,
+  "manual_visual_rejection": false,
+  "xserver_live_verify_passed": true,
+  "github_assets_present": true,
+  "gbp_xserver_live_verify_passed": true,
+  "gbp_github_asset_present": true,
+  "article_title_separated": true,
+  "template": "rev-column-reference-v2",
+  "delivery_verification": {
+    "all_match": true,
+    "assets": [
+      {
+        "variant": "thumbnail",
+        "path": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+        "url": "https://therev-lab.com/assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+        "http_status": 200,
+        "sha256": "b31c9809ff70fc2a4eac903e0353a3481a5b4321d0c7dbb4d6971f0484c9060c",
+        "remote_sha256": "b31c9809ff70fc2a4eac903e0353a3481a5b4321d0c7dbb4d6971f0484c9060c",
+        "bytes": 161641,
+        "match": true
+      },
+      {
+        "variant": "og_image",
+        "path": "assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+        "url": "https://therev-lab.com/assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+        "http_status": 200,
+        "sha256": "70f36b4ccf9d054105d354d117d295df486e714d84b74e9b91d3d6dd776a610d",
+        "remote_sha256": "70f36b4ccf9d054105d354d117d295df486e714d84b74e9b91d3d6dd776a610d",
+        "bytes": 155059,
+        "match": true
+      },
+      {
+        "variant": "gbp_image",
+        "path": "assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+        "url": "https://therev-lab.com/assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+        "http_status": 200,
+        "sha256": "7997278086139295c5ad34aaa2c3eb0f559e5a6fd34fb6010cc2c981067bd838",
+        "remote_sha256": "7997278086139295c5ad34aaa2c3eb0f559e5a6fd34fb6010cc2c981067bd838",
+        "bytes": 226110,
+        "match": true
+      }
+    ],
+    "checked_at": "2026-12-21T12:21:18.140Z",
+    "run_id": "50799151259",
+    "scope": "Three new accepted image files only",
+    "blog_published": false,
+    "gbp_posted": false,
+    "external_ai_api_calls": 0
+  }
 }

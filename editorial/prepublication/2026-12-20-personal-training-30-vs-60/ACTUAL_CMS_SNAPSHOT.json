@@ -1,0 +1,14 @@
+{
+  "id": "0d836316-8ee9-418e-8359-ca30d7c7bcf7",
+  "slug": "personal-training-30-vs-60-minutes",
+  "status": "draft",
+  "publish_status": "NOT_PUBLISHED",
+  "image_status": "READY",
+  "image_asset_ready": true,
+  "gbp_image_status": "READY",
+  "source_path": null,
+  "body_sha256": "8ec5bee719fddb2495bde611f2e1e9d3d982ecb19dc0488dab9b717b5e7dc9a9",
+  "verified_at": "2026-12-21T12:21:59.212Z",
+  "verification": "Supabase actual INSERT and UPDATE returning plus live HTTP SHA256 checks; browser UI requires login; not visually confirmed",
+  "external_ai_api_calls": 0
+}
