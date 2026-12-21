@@ -1,0 +1,1370 @@
+{
+  "slug": "personal-training-30-vs-60-minutes",
+  "article_title": "パーソナルトレーニングは30分でも意味がある？60分との選び方",
+  "asset_version": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+  "checked_at": "2026-12-21T12:18:31.972Z",
+  "pass": true,
+  "review_mode": "HYBRID_GENERATED",
+  "render_version": "rev-column-reference-v2.3-hybrid",
+  "policy_revision": "editorial-thumbnail-v2.4",
+  "layout_template_id": "rev-column-v24-fixed-overlay-v1",
+  "design_revision": "editorial-thumbnail-v2.6-human-first",
+  "layout_variant": "human-first-v1",
+  "generation_model": "chatgpt-built-in-recovered-existing-image",
+  "qa_model": "ChatGPT current conversation visual reread (not a separate model)",
+  "api_usage": {
+    "built_in_image_generation_calls": 1,
+    "external_ai_api_calls": 0,
+    "qc_api_calls": 0,
+    "paid_generation_workflow_invoked": false
+  },
+  "actual_reviewer": {
+    "method": "Direct visual reread of real source, generated scene, three rendered originals and all six 320/400px previews, plus renderer metrics. Separate review step, same ChatGPT conversation, no separate model.",
+    "observations": "Natural seated customer, matching light and stable counter/stool contact. Cropped shoe at bottom of wide images; no important text or face clipping. GBP has three lines with ある？ emphasized; less ideal than wide but coherent and legible. Visual attention share is an estimate, not an instrumented measurement.",
+    "external_ai_api_calls": 0
+  },
+  "scene_grounding_version": "the-rev-source-scene-v1",
+  "scene_grounding": {
+    "version": "the-rev-source-scene-v1",
+    "pass": true,
+    "errors": [],
+    "inventory": {
+      "version": "the-rev-source-scene-v1",
+      "source_sha256": "37fd69c2b1698cb4f367b718981bceaa3824bfcb86b592f7e14098e34d654ae0",
+      "primary_location": "reception",
+      "subject_zone": "reception",
+      "visible_equipment": [
+        {
+          "object": "training_rack",
+          "zone": "rear_training_area"
+        },
+        {
+          "object": "weight_plates",
+          "zone": "rear_training_area"
+        },
+        {
+          "object": "training_bench",
+          "zone": "rear_training_area"
+        }
+      ],
+      "allowed_generated_actions": [
+        "enter",
+        "prepare",
+        "rest",
+        "compare_notes",
+        "review_paper",
+        "observe_facility"
+      ],
+      "forbidden_generated_objects": [
+        "medical_device",
+        "unverified_training_equipment"
+      ],
+      "suitable_article_intents": [
+        "facility_selection",
+        "health_before_start",
+        "readiness",
+        "training_start"
+      ],
+      "verification": {
+        "method": "source image visual inspection + canonical scoped registry",
+        "verified_at": "2026-10-13",
+        "note": "Ground truth visually re-inspected using the actual source photo: rear training_rack, weight_plates and training_bench behind the reception counter. Independent source/scene QC for the 2026-10-13 posture article detected both equipment items in SOURCE and GENERATED views at rear_training_area; source asset bytes and sha256 are unchanged. Items are NOT in reception foreground."
+      }
+    },
+    "plan": {
+      "version": "the-rev-source-scene-v1",
+      "source_id": "the-rev-lobby-20260924",
+      "source_sha256": "37fd69c2b1698cb4f367b718981bceaa3824bfcb86b592f7e14098e34d654ae0",
+      "scene_type": "personal_choice",
+      "location_type": "reception",
+      "human_action": "compare_notes",
+      "composition_type": "medium_seated_portrait",
+      "visual_role": "deciding_own_start",
+      "article_intent": "training_start",
+      "required_equipment": [],
+      "subject_zone": "reception",
+      "article_specific_directive": "",
+      "similarity": {
+        "pass": true,
+        "window": 12,
+        "compared": 12,
+        "unknown_count": 0,
+        "penalty": 0.5,
+        "matches": [
+          {
+            "slug": "oxygen-capsule-ear-pain-pressure",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "protein-per-kg-body-weight-strength-training",
+            "score": 0.3333333333333333,
+            "equal": [
+              "location_type",
+              "article_intent"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "strength-training-weight-gain-first-month",
+            "score": 0.16666666666666666,
+            "equal": [
+              "article_intent"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "winter-exercise-hydration-thirst",
+            "score": 0.16666666666666666,
+            "equal": [
+              "article_intent"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "year-end-cleaning-back-morning",
+            "score": 0.16666666666666666,
+            "equal": [
+              "article_intent"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "night-leg-cramps-winter",
+            "score": 0.16666666666666666,
+            "equal": [
+              "article_intent"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "cold-hands-feet-normal-body-temperature",
+            "score": 0.3333333333333333,
+            "equal": [
+              "location_type",
+              "article_intent"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "stiff-shoulders-2-minute-band-exercise",
+            "score": 0.5,
+            "equal": [
+              "location_type",
+              "composition_type",
+              "article_intent"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "alcohol-strength-training-next-day",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "exercise-immunity-cold-flu-return",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "denba-health-gymnast-mat-the-rev",
+            "score": 0.16666666666666666,
+            "equal": [
+              "location_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "lat-pulldown-arms-tire-elbow-path",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          }
+        ]
+      }
+    },
+    "sourceRecognition": {
+      "complete": true,
+      "method": "Direct visual inspection of original photo-lobby.jpg: rear training rack, plates and bench are behind white counter; seat in reception foreground.",
+      "equipment": [
+        {
+          "object": "training_rack",
+          "zone": "rear_training_area"
+        },
+        {
+          "object": "weight_plates",
+          "zone": "rear_training_area"
+        },
+        {
+          "object": "training_bench",
+          "zone": "rear_training_area"
+        }
+      ]
+    },
+    "observation": {
+      "complete": true,
+      "method": "Separate manual visual reread: source and generated scene directly inspected. Woman seated on original wooden stool, paper held naturally, counter, plant and wall sign stay in reception; rack and bench remain in rear training area. No added equipment or second person. The plate details are partly obscured by the seated person.",
+      "equipment": [
+        {
+          "object": "training_rack",
+          "zone": "rear_training_area"
+        },
+        {
+          "object": "training_bench",
+          "zone": "rear_training_area"
+        }
+      ],
+      "location_type": "reception",
+      "subject_zone": "reception",
+      "human_action": "compare_notes",
+      "article_scene_match": true,
+      "equipment_relocated": false,
+      "room_geometry_preserved": true,
+      "scene_fingerprint": {
+        "scene_type": "personal_choice",
+        "location_type": "reception",
+        "human_action": "compare_notes",
+        "composition_type": "medium_seated_portrait",
+        "visual_role": "deciding_own_start",
+        "article_intent": "training_start"
+      }
+    },
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.5,
+      "matches": [
+        {
+          "slug": "oxygen-capsule-ear-pain-pressure",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "protein-per-kg-body-weight-strength-training",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-weight-gain-first-month",
+          "score": 0.16666666666666666,
+          "equal": [
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.16666666666666666,
+          "equal": [
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.16666666666666666,
+          "equal": [
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0.5,
+          "equal": [
+            "location_type",
+            "composition_type",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        }
+      ]
+    },
+    "recent": [
+      {
+        "slug": "oxygen-capsule-ear-pain-pressure",
+        "assetVersion": "reference-v26-grounded-auto-oxyroom-20260924-6fda240d",
+        "driveFileId": "1KrgQnCXaFQ-uTOcPp3lpTjxSVTNVMs6c",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/photo-oxyroom.jpg",
+        "imageHeadlineShort": "耳抜きは\n痛くなる前に",
+        "customerPresentation": "male",
+        "articleTitle": "酸素カプセルで耳が痛くなるのはなぜ？耳抜きができない人が、痛くなる前にすること",
+        "sceneFingerprint": {
+          "version": "the-rev-source-scene-v1",
+          "source_id": "the-rev-oxyroom-20260924",
+          "source_sha256": "e4ae7b35097876940d49d862044765f570dd3582a7cbad73cee3928388b2fbb6",
+          "scene_type": "recovery_transition",
+          "location_type": "recovery_area",
+          "human_action": "rest",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "recovery_time",
+          "article_intent": "recovery",
+          "required_equipment": [],
+          "subject_zone": "recovery_area",
+          "article_specific_directive": "",
+          "similarity": {
+            "pass": true,
+            "window": 12,
+            "compared": 12,
+            "unknown_count": 0,
+            "penalty": 0.16666666666666666,
+            "matches": [
+              {
+                "slug": "winter-exercise-hydration-thirst",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "composition_type"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "year-end-cleaning-back-morning",
+                "score": 0,
+                "equal": [],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "night-leg-cramps-winter",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "human_action"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "cold-hands-feet-normal-body-temperature",
+                "score": 0,
+                "equal": [],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "stiff-shoulders-2-minute-band-exercise",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "human_action"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "alcohol-strength-training-next-day",
+                "score": 0,
+                "equal": [],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "exercise-immunity-cold-flu-return",
+                "score": 0,
+                "equal": [],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "denba-health-gymnast-mat-the-rev",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "composition_type"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "lat-pulldown-arms-tire-elbow-path",
+                "score": 0,
+                "equal": [],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "nara-boxing-ticket-irregular-schedule",
+                "score": 0,
+                "equal": [],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "strength-training-rest-day-needed",
+                "score": 0,
+                "equal": [],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "nara-weekend-personal-gym-hours-before-booking",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "composition_type"
+                ],
+                "hard_exclusion": false
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-20T00:00:00Z",
+        "reservation_only": true
+      },
+      {
+        "slug": "protein-per-kg-body-weight-strength-training",
+        "assetVersion": "reference-v26-grounded-auto-reception-denba-20261119-36dd5eac",
+        "driveFileId": "1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/editorial-sources/reception-denba-IMG1302-20261119.jpg",
+        "imageHeadlineShort": "タンパク質は\n体重の何倍？",
+        "customerPresentation": "male",
+        "articleTitle": "タンパク質は体重の何倍？筋トレ中は1.6倍が目安、2倍にしなくていい理由",
+        "sceneFingerprint": {
+          "version": "the-rev-source-scene-v1",
+          "source_id": "the-rev-reception-denba-20261119",
+          "source_sha256": "82eaf23cee99311bb3e278ec137ed93414dcc060f7e010f25435a913fcee1a15",
+          "scene_type": "before_start",
+          "location_type": "reception",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start",
+          "required_equipment": [],
+          "subject_zone": "reception",
+          "article_specific_directive": "",
+          "similarity": {
+            "pass": true,
+            "window": 12,
+            "compared": 12,
+            "unknown_count": 0,
+            "penalty": 0.8333333333333334,
+            "matches": [
+              {
+                "slug": "strength-training-weight-gain-first-month",
+                "score": 0.6666666666666666,
+                "equal": [
+                  "scene_type",
+                  "human_action",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "year-end-cleaning-back-morning",
+                "score": 0.6666666666666666,
+                "equal": [
+                  "scene_type",
+                  "human_action",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "night-leg-cramps-winter",
+                "score": 0.5,
+                "equal": [
+                  "scene_type",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "cold-hands-feet-normal-body-temperature",
+                "score": 0.8333333333333334,
+                "equal": [
+                  "scene_type",
+                  "location_type",
+                  "human_action",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "stiff-shoulders-2-minute-band-exercise",
+                "score": 0.6666666666666666,
+                "equal": [
+                  "scene_type",
+                  "location_type",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "alcohol-strength-training-next-day",
+                "score": 0.5,
+                "equal": [
+                  "scene_type",
+                  "human_action",
+                  "visual_role"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "exercise-immunity-cold-flu-return",
+                "score": 0,
+                "equal": [],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "denba-health-gymnast-mat-the-rev",
+                "score": 0.3333333333333333,
+                "equal": [
+                  "location_type",
+                  "composition_type"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "lat-pulldown-arms-tire-elbow-path",
+                "score": 0.3333333333333333,
+                "equal": [
+                  "scene_type",
+                  "human_action"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "nara-boxing-ticket-irregular-schedule",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "scene_type"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "strength-training-rest-day-needed",
+                "score": 0.6666666666666666,
+                "equal": [
+                  "scene_type",
+                  "human_action",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "nara-weekend-personal-gym-hours-before-booking",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "composition_type"
+                ],
+                "hard_exclusion": false
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-20T00:00:00Z",
+        "reservation_only": true
+      },
+      {
+        "slug": "strength-training-weight-gain-first-month",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-ac67c503",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg",
+        "imageHeadlineShort": "増えた体重は\nいつ減る？",
+        "customerPresentation": "female",
+        "articleTitle": "筋トレを始めたら体重が増えた。いつから減る？最初の1か月の見方",
+        "sceneFingerprint": {
+          "version": "the-rev-source-scene-v1",
+          "source_id": "the-rev-floor-rack-wide-20261119",
+          "source_sha256": "4a914a8deb3ce7afe096d9a6d74b09b691421a1d590281015cac76a56f5cfb73",
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start",
+          "required_equipment": [],
+          "subject_zone": "training_area",
+          "article_specific_directive": "ARTICLE POSE (action: prepare): one standing adult female customer in plain training wear (fitted plain T-shirt, full-length leggings), medium side portrait from mid-thigh up, turned slightly toward the camera so her face is clearly readable at small card size, dominant at roughly 60-70% of visual attention. Before starting her workout she checks her own waist: a soft plain measuring tape is wrapped once, level, around her waist at navel height OVER the T-shirt, and both hands hold the two tape ends together at the front of her navel. She glances down toward the tape with a calm, curious, slightly relieved expression: no worry, no sadness, no shame, no before/after body framing, no bare midriff. The tape is blank with no readable numbers or letters. Exactly two arms and two natural hands with five fingers each. No smartphone, no bathroom scale, no paper, no towel. She stands on clear floor in front of the rack, touching no equipment. Keep the verified rack recognizable but secondary and render all background equipment with strong natural shallow depth-of-field, in its original position; add no equipment. No trainer, staff or any second person, including in mirrors.",
+          "similarity": {
+            "pass": true,
+            "window": 12,
+            "compared": 12,
+            "unknown_count": 0,
+            "penalty": 0.8333333333333334,
+            "matches": [
+              {
+                "slug": "year-end-cleaning-back-morning",
+                "score": 0.8333333333333334,
+                "equal": [
+                  "scene_type",
+                  "location_type",
+                  "human_action",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "night-leg-cramps-winter",
+                "score": 0.6666666666666666,
+                "equal": [
+                  "scene_type",
+                  "location_type",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "cold-hands-feet-normal-body-temperature",
+                "score": 0.6666666666666666,
+                "equal": [
+                  "scene_type",
+                  "human_action",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "stiff-shoulders-2-minute-band-exercise",
+                "score": 0.5,
+                "equal": [
+                  "scene_type",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "alcohol-strength-training-next-day",
+                "score": 0.6666666666666666,
+                "equal": [
+                  "scene_type",
+                  "location_type",
+                  "human_action",
+                  "visual_role"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "exercise-immunity-cold-flu-return",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "location_type"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "denba-health-gymnast-mat-the-rev",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "composition_type"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "lat-pulldown-arms-tire-elbow-path",
+                "score": 0.5,
+                "equal": [
+                  "scene_type",
+                  "location_type",
+                  "human_action"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "nara-boxing-ticket-irregular-schedule",
+                "score": 0.16666666666666666,
+                "equal": [
+                  "scene_type"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "strength-training-rest-day-needed",
+                "score": 0.8333333333333334,
+                "equal": [
+                  "scene_type",
+                  "location_type",
+                  "human_action",
+                  "visual_role",
+                  "article_intent"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "nara-weekend-personal-gym-hours-before-booking",
+                "score": 0.3333333333333333,
+                "equal": [
+                  "location_type",
+                  "composition_type"
+                ],
+                "hard_exclusion": false
+              },
+              {
+                "slug": "oxygen-room-denba-combined-rest",
+                "score": 0.5,
+                "equal": [
+                  "scene_type",
+                  "human_action",
+                  "composition_type"
+                ],
+                "hard_exclusion": false
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-20T00:00:00Z",
+        "reservation_only": true
+      },
+      {
+        "slug": "winter-exercise-hydration-thirst",
+        "checkedAt": "2026-12-19T01:23:44.691Z",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad",
+        "imageHeadlineShort": "冬の運動\n喉の渇きと水分補給",
+        "customerPresentation": "female",
+        "articleTitle": "冬、運動しても喉が渇きにくいのはなぜ？",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg"
+      },
+      {
+        "slug": "year-end-cleaning-back-morning",
+        "checkedAt": "2026-12-16T23:24:12.655Z",
+        "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+        "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+        "contentReference": "drive://1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI/IMG_4387.MOV",
+        "assetVersion": "reference-v26-grounded-auto-4387-75-f4dfc84c",
+        "imageHeadlineShort": "大掃除の床は\n朝を避けて",
+        "customerPresentation": "male",
+        "articleTitle": "大掃除のぎっくり腰が心配なら、床みがきは朝いちばんに始めない",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "wide_full_body",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg"
+      },
+      {
+        "slug": "night-leg-cramps-winter",
+        "checkedAt": "2026-12-16T04:37:51.122Z",
+        "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+        "originVideoFileId": "",
+        "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+        "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-372606ea-r2",
+        "imageHeadlineShort": "夜中の足つり\n寝る前の1分",
+        "customerPresentation": "female",
+        "articleTitle": "冬の夜中に足がつるのはなぜ？ サプリより先に、寝る前の1分",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "rest",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2.jpg"
+      },
+      {
+        "slug": "cold-hands-feet-normal-body-temperature",
+        "checkedAt": "2026-12-13T05:07:27.292Z",
+        "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+        "originVideoFileId": "",
+        "contentReference": "drive://1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7/AI_SOURCE_photo-lobby_20260924.jpg",
+        "assetVersion": "reference-v26-grounded-auto-lobby-20260924-8f13de1d",
+        "imageHeadlineShort": "手足だけ\n冷たいのはなぜ",
+        "customerPresentation": "male",
+        "articleTitle": "体温は普通なのに、手足だけ冷たいのはなぜ？体が熱を守るしくみと今日できること",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "reception",
+          "human_action": "prepare",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg"
+      },
+      {
+        "slug": "stiff-shoulders-2-minute-band-exercise",
+        "checkedAt": "2026-12-10T07:25:48.820Z",
+        "driveFileId": "1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh",
+        "originVideoFileId": "",
+        "contentReference": "drive://1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh/IMG_1302.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-reception-denba-20261119-35bbd264",
+        "imageHeadlineShort": "肩こりは\n鍛えて軽くできる？",
+        "customerPresentation": "female",
+        "articleTitle": "肩こりは鍛えて軽くできる？1日2分のチューブ運動を調べた研究",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "reception",
+          "human_action": "rest",
+          "composition_type": "medium_seated_portrait",
+          "visual_role": "checking_readiness",
+          "article_intent": "training_start"
+        },
+        "thumbnail": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg"
+      },
+      {
+        "slug": "alcohol-strength-training-next-day",
+        "checkedAt": "2026-12-09T02:42:23.526Z",
+        "driveFileId": "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+        "originVideoFileId": "",
+        "contentReference": "drive://1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO/IMG_1310.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c",
+        "imageHeadlineShort": "飲み会と筋トレ、\n両立できる？",
+        "customerPresentation": "male",
+        "articleTitle": "お酒を飲んだら筋トレは無駄？飲み会疲れでも続けるコツ",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "wide_full_body",
+          "visual_role": "checking_readiness",
+          "article_intent": "readiness"
+        },
+        "thumbnail": "assets/images/blog/thumb-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c.jpg"
+      },
+      {
+        "slug": "exercise-immunity-cold-flu-return",
+        "checkedAt": "2026-12-08T01:25:20.053Z",
+        "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+        "originVideoFileId": "",
+        "contentReference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+        "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff",
+        "imageHeadlineShort": "運動してれば、\n風邪ひかない？",
+        "customerPresentation": "female",
+        "articleTitle": "運動していれば風邪をひかないは本当？熱で落ちた筋力の戻し方まで",
+        "sceneFingerprint": {
+          "scene_type": "exercise",
+          "location_type": "training_area",
+          "human_action": "strength_exercise",
+          "composition_type": "wide_full_body",
+          "visual_role": "movement_progress",
+          "article_intent": "training_progress"
+        },
+        "thumbnail": "assets/images/blog/thumb-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.jpg"
+      },
+      {
+        "slug": "denba-health-gymnast-mat-the-rev",
+        "checkedAt": "2026-12-06T08:51:29.521Z",
+        "driveFileId": "13lMHSE0-VX5X7ECMNX3xgkUJBufngVuE",
+        "originVideoFileId": "",
+        "contentReference": "drive://13lMHSE0-VX5X7ECMNX3xgkUJBufngVuE/AI_SOURCE_photo-solution-denba_20260924.jpg",
+        "assetVersion": "reference-v26-grounded-auto-denba-20260924-78e24e66-r2",
+        "imageHeadlineShort": "金メダル選手が、\n手放せない。",
+        "customerPresentation": "male",
+        "articleTitle": "金メダルの体操選手が「手放せない」と言うマット「DENBA」。新大宮にあります",
+        "sceneFingerprint": {
+          "scene_type": "equipment_orientation",
+          "location_type": "reception",
+          "human_action": "observing_real_equipment",
+          "composition_type": "medium_side_portrait",
+          "visual_role": "component_relationship",
+          "article_intent": "equipment_explanation"
+        },
+        "thumbnail": "assets/images/blog/thumb-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.jpg"
+      },
+      {
+        "slug": "lat-pulldown-arms-tire-elbow-path",
+        "checkedAt": "2026-12-05T01:38:01.387Z",
+        "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+        "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+        "contentReference": "assets/images/editorial-source/drive/AI_FRAME_IMG_4387_75.jpg",
+        "assetVersion": "reference-v26-grounded-4387-75-20261205-work-r2",
+        "imageHeadlineShort": "腕から疲れる\n肘を見よう",
+        "customerPresentation": "female",
+        "articleTitle": "背中の筋トレで腕が先に疲れる？ バーより肘を見るラットプルダウン",
+        "sceneFingerprint": {
+          "scene_type": "before_start",
+          "location_type": "training_area",
+          "human_action": "prepare",
+          "composition_type": "close_action_portrait",
+          "visual_role": "movement_progress",
+          "article_intent": "readiness"
+        },
+        "thumbnail": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg"
+      }
+    ],
+    "asset_version": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+    "asset_hashes": {
+      "source": "37fd69c2b1698cb4f367b718981bceaa3824bfcb86b592f7e14098e34d654ae0",
+      "scene": "f584096275bd4c5d9cbec3b39cd8efc90d6f5772b742f38d3dd3633e3d232c5b",
+      "thumbnail": "b31c9809ff70fc2a4eac903e0353a3481a5b4321d0c7dbb4d6971f0484c9060c",
+      "og": "70f36b4ccf9d054105d354d117d295df486e714d84b74e9b91d3d6dd776a610d",
+      "gbp": "7997278086139295c5ad34aaa2c3eb0f559e5a6fd34fb6010cc2c981067bd838"
+    }
+  },
+  "scene_plausibility_version": "the-rev-scene-plausibility-v1",
+  "location_behavior_plausible": true,
+  "service_misrepresentation_absent": true,
+  "unsupported_equipment_absent": true,
+  "scene_plausible_at_the_rev": true,
+  "series_consistency": 9,
+  "editorial_quality": 8,
+  "typography_harmony": 8,
+  "negative_space": 8,
+  "photo_treatment": 8,
+  "article_visual_relevance": 8,
+  "rev_environment_consistency": 9,
+  "brand_space_authenticity": 9,
+  "human_subject_prominence": 8,
+  "human_visual_attention_share": 63,
+  "face_expression_readable": true,
+  "background_secondary_pass": true,
+  "background_soft_blur_pass": true,
+  "the_rev_anchor_visible": true,
+  "customer_presentation_matches_plan": true,
+  "generated_customer_count": 1,
+  "customer_presentation": "female",
+  "realism_qc_version": "v1",
+  "human_environment_integration": 8,
+  "perspective_scale_consistency": 8,
+  "ground_contact_shadow_consistency": 8,
+  "lighting_consistency": 9,
+  "anatomy_pose_realism": 8,
+  "no_cutout_or_sticker_look": true,
+  "location_semantics_pass": true,
+  "exercise_pose_plausible": true,
+  "scene_action_has_article_specific_meaning": true,
+  "generic_passive_pose_without_article_reason": false,
+  "source_material_scope_pass": true,
+  "trainer_present": false,
+  "unknown_trainer_present": false,
+  "non_customer_people_present": false,
+  "customer_only_or_no_people": true,
+  "generated_customer_present": true,
+  "facility_only_thumbnail": false,
+  "fixed_overlay_layout_confirmed": true,
+  "real_the_rev_background_confirmed": true,
+  "background_source_recorded": true,
+  "background_selection_reason_recorded": true,
+  "image_generation_used": true,
+  "fallback_used": false,
+  "recent_similarity_check_pass": true,
+  "same_image_as_recent_articles": false,
+  "same_background_as_recent_articles": false,
+  "trainer_photo_reused": false,
+  "recent_similarity_window": 4,
+  "recent_background_source_ids": [
+    "1KrgQnCXaFQ-uTOcPp3lpTjxSVTNVMs6c",
+    "assets/images/photo-oxyroom.jpg",
+    "1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh",
+    "assets/images/editorial-sources/reception-denba-IMG1302-20261119.jpg",
+    "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+    "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg",
+    "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+    "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC"
+  ],
+  "content_reference": "assets/images/photo-lobby.jpg",
+  "current_background_source_id": "the-rev-lobby-20260924",
+  "background_source_drive_file_id": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+  "background_origin_video_file_id": "",
+  "background_origin_video_file_name": "AI_SOURCE_photo-lobby_20260924.jpg",
+  "expected_copy_present": true,
+  "copy_legible": true,
+  "too_promotional": false,
+  "headline_line_break_quality": true,
+  "headline_balance_score": 8,
+  "gbp_image_required": true,
+  "gbp_aspect_ratio_pass": true,
+  "gbp_safe_area_pass": true,
+  "gbp_copy_legible": true,
+  "thumbnail_typography_revision": "thumbnail-golden-typography-v1",
+  "thumbnail_typography_acceptance": {
+    "pass": true,
+    "visual": {
+      "thumbnail": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      },
+      "og": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      },
+      "gbp": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      }
+    },
+    "art_direction": {
+      "pass": true,
+      "variants": {
+        "thumbnail": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        },
+        "og": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        },
+        "gbp": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        }
+      }
+    },
+    "deterministic": {
+      "revision": "thumbnail-golden-typography-v1",
+      "slug": "personal-training-30-vs-60-minutes",
+      "asset_version": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+      "pass": true,
+      "variants": {
+        "thumbnail": {
+          "pass": true,
+          "lines": [
+            "筋トレ30分",
+            "意味はある？"
+          ],
+          "text_preserved": true,
+          "font_size": 66,
+          "font_size_at_320": 17.6,
+          "line_count": 2,
+          "line_height": 1.12,
+          "line_balance": 0.6566031240871765,
+          "layout_rule": "golden-wide-v1",
+          "line_font_sizes": [
+            66,
+            85.8085808580858
+          ],
+          "focus_line": 1,
+          "focus_text": "意味はある？",
+          "focus_scale": 1.3001300130013,
+          "hierarchy_kind": "lines",
+          "hierarchy_pass": true,
+          "label_subordinate": true,
+          "label_removed": true,
+          "bottom_mark_removed": true,
+          "width_occupancy": 0.9982142978889986,
+          "block_area_ratio": 0.12048585216394919,
+          "safe_area_pass": true,
+          "fade_contains_text": true,
+          "layout_balance_revision": "centered-organic-v1",
+          "headline_center_y": 337.0078125,
+          "paper_profile": "local-curved-veil",
+          "veil_profile": "canonical-bezier-v1",
+          "paper_opacity_floor": 0.8901960784313725,
+          "fade_start": 605,
+          "fade_end": 742,
+          "fade_vertical_tail": 125,
+          "contrast_floor": 4.979150214640286,
+          "line_rects": [
+            {
+              "left": 64,
+              "top": 232,
+              "right": 405.484375,
+              "bottom": 327,
+              "width": 341.484375
+            },
+            {
+              "left": 64,
+              "top": 320.90625,
+              "right": 582.75,
+              "bottom": 444.90625,
+              "width": 518.75
+            }
+          ],
+          "asset_path": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+          "asset_sha256": "b31c9809ff70fc2a4eac903e0353a3481a5b4321d0c7dbb4d6971f0484c9060c",
+          "previews": {
+            "320": {
+              "path": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-320.jpg",
+              "sha256": "19ef3cf450992169a95221f505958615913aa8cfb6791e5e74b1ad95fbe8ce8c"
+            },
+            "400": {
+              "path": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-400.jpg",
+              "sha256": "f944e2bd102cfb93fd36757b859fd7ae4bbebb637a4c732f6d55a518d6c2a37d"
+            }
+          }
+        },
+        "og": {
+          "pass": true,
+          "lines": [
+            "筋トレ30分",
+            "意味はある？"
+          ],
+          "text_preserved": true,
+          "font_size": 66,
+          "font_size_at_320": 17.6,
+          "line_count": 2,
+          "line_height": 1.12,
+          "line_balance": 0.6566031240871765,
+          "layout_rule": "golden-wide-v1",
+          "line_font_sizes": [
+            66,
+            85.8085808580858
+          ],
+          "focus_line": 1,
+          "focus_text": "意味はある？",
+          "focus_scale": 1.3001300130013,
+          "hierarchy_kind": "lines",
+          "hierarchy_pass": true,
+          "label_subordinate": true,
+          "label_removed": true,
+          "bottom_mark_removed": true,
+          "width_occupancy": 0.9982142978889986,
+          "block_area_ratio": 0.12909198446137413,
+          "safe_area_pass": true,
+          "fade_contains_text": true,
+          "layout_balance_revision": "centered-organic-v1",
+          "headline_center_y": 315.0078125,
+          "paper_profile": "local-curved-veil",
+          "veil_profile": "canonical-bezier-v1",
+          "paper_opacity_floor": 0.8901960784313725,
+          "fade_start": 605,
+          "fade_end": 742,
+          "fade_vertical_tail": 125,
+          "contrast_floor": 4.979150214640286,
+          "line_rects": [
+            {
+              "left": 64,
+              "top": 210,
+              "right": 405.484375,
+              "bottom": 305,
+              "width": 341.484375
+            },
+            {
+              "left": 64,
+              "top": 298.90625,
+              "right": 582.75,
+              "bottom": 422.90625,
+              "width": 518.75
+            }
+          ],
+          "asset_path": "assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+          "asset_sha256": "70f36b4ccf9d054105d354d117d295df486e714d84b74e9b91d3d6dd776a610d",
+          "previews": {
+            "320": {
+              "path": "assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-320.jpg",
+              "sha256": "14dc0eb9457cfc868022fa16afe343b91d1d437d50fab214be0f343fde3651ba"
+            },
+            "400": {
+              "path": "assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-400.jpg",
+              "sha256": "72fb08b09508eeb7c601c64ba81ca26de85f80395b8ed9074b68f9fe13601bfe"
+            }
+          }
+        },
+        "gbp": {
+          "pass": true,
+          "lines": [
+            "筋トレ30分",
+            "意味は",
+            "ある？"
+          ],
+          "text_preserved": true,
+          "font_size": 68,
+          "font_size_at_320": 18.133333333333333,
+          "line_count": 3,
+          "line_height": 1.12,
+          "line_balance": 0.5848179888879399,
+          "layout_rule": "golden-gbp-v1",
+          "line_font_sizes": [
+            68,
+            68,
+            112
+          ],
+          "focus_line": 2,
+          "focus_text": "ある？",
+          "focus_scale": 1.6470588235294117,
+          "hierarchy_kind": "lines",
+          "hierarchy_pass": true,
+          "label_subordinate": true,
+          "label_removed": true,
+          "bottom_mark_removed": true,
+          "width_occupancy": 0.7980735917524857,
+          "block_area_ratio": 0.10331358228047688,
+          "safe_area_pass": true,
+          "fade_contains_text": true,
+          "layout_balance_revision": "centered-organic-v1",
+          "headline_center_y": 431.875,
+          "paper_profile": "local-curved-veil",
+          "veil_profile": "canonical-bezier-v1",
+          "paper_opacity_floor": 0.9215686274509803,
+          "fade_start": 434,
+          "fade_end": 553,
+          "fade_vertical_tail": 125,
+          "contrast_floor": 5.356830663826178,
+          "line_rects": [
+            {
+              "left": 60,
+              "top": 262,
+              "right": 411.84375,
+              "bottom": 359,
+              "width": 351.84375
+            },
+            {
+              "left": 60,
+              "top": 358.15625,
+              "right": 266.046875,
+              "bottom": 455.15625,
+              "width": 206.046875
+            },
+            {
+              "left": 60,
+              "top": 447.3125,
+              "right": 398.046875,
+              "bottom": 608.3125,
+              "width": 338.046875
+            }
+          ],
+          "asset_path": "assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+          "asset_sha256": "7997278086139295c5ad34aaa2c3eb0f559e5a6fd34fb6010cc2c981067bd838",
+          "previews": {
+            "320": {
+              "path": "assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-320.jpg",
+              "sha256": "bc36f82b1943c1e8b5acd65c7aca6fa0668a8c69bb66f5478c7e3aaa4d155bfb"
+            },
+            "400": {
+              "path": "assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-400.jpg",
+              "sha256": "9e988df21bfc42ab6bba1d64fa0c3b1dd49e69dbc2af6e5e8761bbeb7827d112"
+            }
+          }
+        }
+      }
+    },
+    "golden_reference": {
+      "revision": "approved-typography-20261001-v1",
+      "assets": [
+        {
+          "variant": "wide",
+          "path": "editorial/typography-golden-reference/reference-16x9.png",
+          "sha256": "ad6b5724177e691b6c56a7379b18550615937a4d4c8259f9bb786f73c5690f3e"
+        },
+        {
+          "variant": "gbp",
+          "path": "editorial/typography-golden-reference/reference-gbp-4x3.png",
+          "sha256": "9d60770cbeb79eb12ac9e2ecfa937ca001c5ba23916de51f4196ba8d04648640"
+        },
+        {
+          "variant": "list",
+          "path": "editorial/typography-golden-reference/reference-list-view.png",
+          "sha256": "c1c48d0190179b18a0b1668605672a46d6805ea50bf216734693f5c535525cb7"
+        }
+      ]
+    }
+  },
+  "editorial_text_qc": {
+    "schema": "editorial-text-qc-v1",
+    "content_id": "BLOG-20261220-training-30-vs-60",
+    "body_sha256": "8ec5bee719fddb2495bde611f2e1e9d3d982ecb19dc0488dab9b717b5e7dc9a9",
+    "evidence_sha256": "8443b5b7773d2c816cb7e601c5f32f6a5817d439cc8621da850badfe60b51bac",
+    "pass": true,
+    "source_unverified": false,
+    "issues": [],
+    "total": 92,
+    "reviewer": "Independent GPT reader 92 and source/LLMO 95; final rendered full text and GBP reviewed; images not reviewed",
+    "external_ai_api_calls": 0,
+    "checked_at": "2026-12-20T08:32:59.090937+00:00"
+  },
+  "bridge_synced": false,
+  "manual_visual_rejection": false
+}
