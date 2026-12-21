@@ -1,0 +1,218 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "personal-training-30-vs-60-minutes",
+  "asset_version": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "筋トレ30分",
+        "意味はある？"
+      ],
+      "text_preserved": true,
+      "font_size": 66,
+      "font_size_at_320": 17.6,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.6566031240871765,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        66,
+        85.8085808580858
+      ],
+      "focus_line": 1,
+      "focus_text": "意味はある？",
+      "focus_scale": 1.3001300130013,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9982142978889986,
+      "block_area_ratio": 0.12048585216394919,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.0078125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8901960784313725,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.979150214640286,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 232,
+          "right": 405.484375,
+          "bottom": 327,
+          "width": 341.484375
+        },
+        {
+          "left": 64,
+          "top": 320.90625,
+          "right": 582.75,
+          "bottom": 444.90625,
+          "width": 518.75
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+      "asset_sha256": "b31c9809ff70fc2a4eac903e0353a3481a5b4321d0c7dbb4d6971f0484c9060c",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-320.jpg",
+          "sha256": "19ef3cf450992169a95221f505958615913aa8cfb6791e5e74b1ad95fbe8ce8c"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-400.jpg",
+          "sha256": "f944e2bd102cfb93fd36757b859fd7ae4bbebb637a4c732f6d55a518d6c2a37d"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "筋トレ30分",
+        "意味はある？"
+      ],
+      "text_preserved": true,
+      "font_size": 66,
+      "font_size_at_320": 17.6,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.6566031240871765,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        66,
+        85.8085808580858
+      ],
+      "focus_line": 1,
+      "focus_text": "意味はある？",
+      "focus_scale": 1.3001300130013,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9982142978889986,
+      "block_area_ratio": 0.12909198446137413,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.0078125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8901960784313725,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.979150214640286,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 210,
+          "right": 405.484375,
+          "bottom": 305,
+          "width": 341.484375
+        },
+        {
+          "left": 64,
+          "top": 298.90625,
+          "right": 582.75,
+          "bottom": 422.90625,
+          "width": 518.75
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+      "asset_sha256": "70f36b4ccf9d054105d354d117d295df486e714d84b74e9b91d3d6dd776a610d",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-320.jpg",
+          "sha256": "14dc0eb9457cfc868022fa16afe343b91d1d437d50fab214be0f343fde3651ba"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-400.jpg",
+          "sha256": "72fb08b09508eeb7c601c64ba81ca26de85f80395b8ed9074b68f9fe13601bfe"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "筋トレ30分",
+        "意味は",
+        "ある？"
+      ],
+      "text_preserved": true,
+      "font_size": 68,
+      "font_size_at_320": 18.133333333333333,
+      "line_count": 3,
+      "line_height": 1.12,
+      "line_balance": 0.5848179888879399,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        68,
+        68,
+        112
+      ],
+      "focus_line": 2,
+      "focus_text": "ある？",
+      "focus_scale": 1.6470588235294117,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.7980735917524857,
+      "block_area_ratio": 0.10331358228047688,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 431.875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9215686274509803,
+      "fade_start": 434,
+      "fade_end": 553,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.356830663826178,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 262,
+          "right": 411.84375,
+          "bottom": 359,
+          "width": 351.84375
+        },
+        {
+          "left": 60,
+          "top": 358.15625,
+          "right": 266.046875,
+          "bottom": 455.15625,
+          "width": 206.046875
+        },
+        {
+          "left": 60,
+          "top": 447.3125,
+          "right": 398.046875,
+          "bottom": 608.3125,
+          "width": 338.046875
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+      "asset_sha256": "7997278086139295c5ad34aaa2c3eb0f559e5a6fd34fb6010cc2c981067bd838",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-320.jpg",
+          "sha256": "bc36f82b1943c1e8b5acd65c7aca6fa0668a8c69bb66f5478c7e3aaa4d155bfb"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79-preview-400.jpg",
+          "sha256": "9e988df21bfc42ab6bba1d64fa0c3b1dd49e69dbc2af6e5e8761bbeb7827d112"
+        }
+      }
+    }
+  }
+}

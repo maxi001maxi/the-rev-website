@@ -1,0 +1,223 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "筋トレ 30分 効果",
+      "period": "2026-12-20",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11331943861",
+      "note": "テーマの根拠のみ（質問サイトでの実際の言い回し。Googleサジェストではない）"
+    },
+    {
+      "type": "suggest",
+      "query": "パーソナルジム 30分 60分",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14331301524",
+      "note": "比較検討の実例。本文の根拠にしない（質問サイトでの実際の言い回し。Googleサジェストではない）",
+      "period": "2026-12-20"
+    }
+  ],
+  "search_console_status": "取得せず（世間の需要を優先する選定基準。自サイト検索語は需要判定に使用しない）",
+  "lead_answer": "30分のパーソナルトレーニングでも、自分に合った負荷で運動し、継続することで筋力の向上は期待できます。",
+  "claims": [
+    {
+      "text": "パーソナルトレーニングは30分でも意味がある？",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "60分との選び方",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "パーソナルトレーニングは30分でも、自分に合う負荷と継続が大切です。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "30分と60分それぞれのメリットと、運動・休養への時間配分を解説します。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "30分のパーソナルトレーニングでも、自分に合った負荷で運動し、継続することで筋力の向上は期待できます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "60分が必要かどうかは、今の体力や運動の目的、1回の指導でどこまで取り組みたいかによって変わります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "筋肉は時計を見ていない",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "30分でトレーニングが終わると、なんとなく物足りなく感じるかもしれません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "でも、筋肉は何分運動したかを数えているわけではありません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "普段より少し負荷のかかる動きを繰り返すと、身体はその刺激に適応していきます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "その積み重ねが、少しずつ筋力の向上につながります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "同じ30分でも、どんな運動を、どのくらいの負荷で、何回行うかによって身体に加わる刺激は変わります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "さらに大切なのは、1回だけでなく、週を通じてどのくらい運動できているかということです。",
+      "source": "[一次情報URL] https://link.springer.com/article/10.1007/s40279-025-02344-w"
+    },
+    {
+      "text": "60分運動したからといって、30分の2倍の成果が得られるとは限らないのです。",
+      "source": "[一次情報URL] https://link.springer.com/article/10.1007/s40279-025-02344-w"
+    },
+    {
+      "text": "30分と60分、どちらを選ぶ？",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "30分が向いている方",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "長時間の運動に不安がある",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "まずは運動する習慣を身につけたい",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "取り組む内容を絞って運動したい",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "60分が向いている方",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "身体の動きをじっくり確認したい",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "休憩を取りながら、複数の部位を鍛えたい",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "運動量を段階的に増やしていきたい",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "運動初心者だから30分、経験者だから60分と決まっているわけでもありません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "初めての動きを覚えるために、ゆっくり時間を使う60分が合っている方もいます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "短い時間にたくさんの運動を詰め込もうとして、必要な休憩まで削る必要はありません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "運動する時間と、身体を休める時間",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}では、通常の{{fact:training.session_minutes}}のパーソナルトレーニングに加え、運動と休養を組み合わせた「{{fact:conditioning60.name}}」をご用意しています。",
+      "source": "[facts.md] name.short, training.session_minutes, conditioning60.name"
+    },
+    {
+      "text": "パーソナルトレーニング： 個別指導{{fact:training.session_minutes}}",
+      "source": "[facts.md] training.session_minutes"
+    },
+    {
+      "text": "コンディショニング60： {{fact:conditioning60.session}}（機器設定{{fact:conditioning60.machine_minutes}}）",
+      "source": "[facts.md] conditioning60.session, conditioning60.machine_minutes"
+    },
+    {
+      "text": "どちらも通常の所要時間は60分です。",
+      "source": "[facts.md] training.session_minutes, conditioning60.session"
+    },
+    {
+      "text": "運動にじっくり時間を使いたいのか、運動した後に身体を休める時間も取りたいのか。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "今の自分に合った60分を選んでみてください🌿",
+      "source": "[facts.md] training.session_minutes, conditioning60.session"
+    },
+    {
+      "text": "コンディショニング60の初回体験は、{{fact:conditioning60.trial_minutes}}・{{fact:trial.price}}です。",
+      "source": "[facts.md] conditioning60.trial_minutes, trial.price"
+    },
+    {
+      "text": "[コンディショニング60の詳細・初回体験はこちら](/conditioning60.html)",
+      "source": "[facts.md] conditioning60.name, conditioning60.session"
+    },
+    {
+      "text": "運動を始めたばかりの方は、[初心者の筋トレは何種目から始める？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/beginner-strength-training-few-exercises-frequency/)も参考にしてください。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "参考：[Iversen et al.（2021）](https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/)／[Pelland et al.（2026）](https://link.springer.com/article/10.1007/s40279-025-02344-w)",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "筋トレ30分",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "意味はある？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "パーソナルトレーニング、30分でも意味がある？",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "1時間も運動するのは少し不安。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "でも、30分では足りない気がする。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "筋力をつけるために大切なのは、運動した時間だけではありません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/"
+    },
+    {
+      "text": "自分に合った負荷で運動し、週を通じて積み重ねていくことです。",
+      "source": "[一次情報URL] https://link.springer.com/article/10.1007/s40279-025-02344-w"
+    },
+    {
+      "text": "{{fact:name.short}}では、通常の{{fact:training.session_minutes}}の個別指導のほか、{{fact:conditioning60.session}}を組み合わせた「{{fact:conditioning60.name}}」をご用意しています。",
+      "source": "[facts.md] name.short, training.session_minutes, conditioning60.session, conditioning60.name"
+    },
+    {
+      "text": "どちらも通常は60分。",
+      "source": "[facts.md] training.session_minutes, conditioning60.session"
+    },
+    {
+      "text": "運動に使う時間と、休養に使う時間が異なります🌿",
+      "source": "[facts.md] training.session_minutes, conditioning60.session"
+    },
+    {
+      "text": "どちらが自分に合っているか、今日のコラムで選び方をまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ],
+  "limitations": "根拠は時間効率のナラティブレビューと週セット数のメタ回帰。30対60直接比較ではない。正式GRADE評価なし。一次情報と科学根拠を区別。文単位の公式CLI機械照合は未実行。"
+}

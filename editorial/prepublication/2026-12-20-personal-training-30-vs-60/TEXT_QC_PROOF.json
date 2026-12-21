@@ -1,0 +1,13 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261220-training-30-vs-60",
+  "body_sha256": "8ec5bee719fddb2495bde611f2e1e9d3d982ecb19dc0488dab9b717b5e7dc9a9",
+  "evidence_sha256": "8443b5b7773d2c816cb7e601c5f32f6a5817d439cc8621da850badfe60b51bac",
+  "pass": true,
+  "source_unverified": false,
+  "issues": [],
+  "total": 92,
+  "reviewer": "Independent GPT reader 92 and source/LLMO 95; final rendered full text and GBP reviewed; images not reviewed",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-20T08:32:59.090937+00:00"
+}
