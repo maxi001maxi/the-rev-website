@@ -1,0 +1,138 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "long-break-strength-training-soreness",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c",
+  "source_sha256": "ffd7aec55d34824335ce907aac1bfcc17abf8315fdb916cb992bcbb638d868b8",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-floor-rack-low-20261119",
+    "source_sha256": "ffd7aec55d34824335ce907aac1bfcc17abf8315fdb916cb992bcbb638d868b8",
+    "scene_type": "exercise",
+    "location_type": "training_area",
+    "human_action": "strength_exercise",
+    "composition_type": "medium_three_quarter_portrait",
+    "visual_role": "training_execution",
+    "article_intent": "training_execution",
+    "required_equipment": [],
+    "subject_zone": "training_area",
+    "article_specific_directive": "BODYWEIGHT LOWERING (article: restarting strength training after a long break with a light first session): one adult male customer performs a slow bodyweight squat, captured mid-descent, arms extended forward for balance, EMPTY HANDS - no dumbbell, kettlebell, plate, bar or any held object. He stands on open floor in the training zone that is already empty in the source; do not move, add, enlarge or copy any rack, bench, plate or machine, and do not place him inside or under the rack. Medium three-quarter portrait framed from mid-shin up, customer dominant at roughly 60-70% of visual attention, face readable with a calm, careful expression. Natural shallow depth-of-field on the verified background. No trainer or staff, no smartphone.",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.5,
+      "matches": [
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-boxing-ticket-irregular-schedule",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "strength-training-rest-day-needed",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "久々の筋トレ\nなぜ痛む？",
+  "thumbnail": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c.jpg",
+  "og": "assets/images/blog/og/og-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c.jpg",
+  "gbp": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c.jpg",
+  "contract_sha256": "fc91bd769c27c6ce2f4d1338284cc1dcd765b325a14b08fb95cf80234e31fce2",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "STARTED",
+      "at": "2026-12-22T01:10:54.213Z",
+      "confirmed_cost": null
+    }
+  ],
+  "confirmed_cost": null
+}
