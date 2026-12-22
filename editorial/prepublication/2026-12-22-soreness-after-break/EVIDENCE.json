@@ -1,0 +1,281 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "久しぶりの運動 筋肉痛（入力候補: 筋肉痛にならない／治らない／発熱）",
+      "period": "2026-12-22",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E4%B9%85%E3%81%97%E3%81%B6%E3%82%8A%E3%81%AE%E9%81%8B%E5%8B%95%20%E7%AD%8B%E8%82%89%E7%97%9B",
+      "note": "Googleの入力候補（2026-12-22 取得）"
+    },
+    {
+      "type": "suggest",
+      "query": "久しぶりの筋トレ（入力候補: 筋肉痛／筋肉痛 長い／何から／重量／きつい）",
+      "period": "2026-12-22",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E4%B9%85%E3%81%97%E3%81%B6%E3%82%8A%E3%81%AE%E7%AD%8B%E3%83%88%E3%83%AC",
+      "note": "Googleの入力候補（2026-12-22 取得）"
+    },
+    {
+      "type": "suggest",
+      "query": "筋肉痛 何日（入力候補: 何日で治る／何日目がピーク／何日続く）",
+      "period": "2026-12-22",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E7%AD%8B%E8%82%89%E7%97%9B%20%E4%BD%95%E6%97%A5",
+      "note": "Googleの入力候補（2026-12-22 取得）。トレンドは取得できず"
+    }
+  ],
+  "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
+  "lead_answer": "久しぶりの筋トレや運動のあとの筋肉痛は、たいてい3日から1週間ほどで少しずつ引いていきます。",
+  "claims": [
+    {
+      "text": "久しぶりの筋トレで筋肉痛がひどい。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "何日で治る？",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "次の1回の重さと回数",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26319562/"
+    },
+    {
+      "text": "久しぶりの筋トレや運動のあとの筋肉痛は、たいてい3日〜1週間ほどで引いていきます。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "ひどく痛むのは、しばらく使わないうちに筋肉が「その動きへの備え」をなくしていたから。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12641640/"
+    },
+    {
+      "text": "痛む動きの正体から、再開の筋トレを軽くする理由、痛む日の体の伸ばし方と受診の目安まで、新大宮のジムがまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "そんなに動いていないのに、2日たっても太ももが痛い。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "久しぶりの筋トレや運動のあとの筋肉痛は、たいてい3日から1週間ほどで少しずつ引いていきます。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "ひどく痛むのは、運動の量のせいだけではありません。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "しばらく使わないうちに、筋肉が「その動きへの備え」をなくしていたからです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12641640/"
+    },
+    {
+      "text": "だから次の1回は、筋肉痛が出ない軽さから始めるのが近道です。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26319562/"
+    },
+    {
+      "text": "痛むのは「下ろす」「しゃがむ」の動き",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "筋肉痛が出やすいのは、筋肉が引き伸ばされながら力を出すときです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "階段を下りる、重い荷物をそっと床に置く。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "筋トレなら、スクワットでしゃがんでいくところ、腕立て伏せで体を下ろしていくところがそれです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "このとき筋肉の細い線維に小さな傷がつき、それを直す途中の炎症で、1〜2日遅れて痛みが出てきます。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "筋肉は一度で「慣れる」",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12641640/"
+    },
+    {
+      "text": "同じ動きを少し間をあけてもう一度すると、筋肉痛は1回目より軽く済みます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12641640/"
+    },
+    {
+      "text": "1回目のあと、筋肉は傷が広がりにくいように、中身や力の出し方を変えていると考えられています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12641640/"
+    },
+    {
+      "text": "ただ、この備えは使わない日が続くと薄れていきます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12641640/"
+    },
+    {
+      "text": "久しぶりの運動がこたえるのは、備えの薄れた筋肉で、前と同じ量をいきなりこなしたからです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12641640/"
+    },
+    {
+      "text": "再開の筋トレは「下ろす」を軽く",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26319562/"
+    },
+    {
+      "text": "器具で重りを下ろす実験では、翌日に筋肉痛が出ないほど軽い重さで下ろす動きを先にしておくと、数日〜1週間後のきつい運動での筋肉痛や力の落ち込みが小さくなりました。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26319562/"
+    },
+    {
+      "text": "60代の男性でも同じ傾向でした。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/23064871/"
+    },
+    {
+      "text": "一方で、この軽い1回の備えは2週間たつと弱まっていました。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21611825/"
+    },
+    {
+      "text": "スクワットや腕立て伏せなど、しゃがむ・下ろす動きのある種目を、前より軽く、回数も少なめに。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26319562/"
+    },
+    {
+      "text": "下ろすところは勢いをつけずに。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "翌日に筋肉痛が出ないくらいの物足りなさで終えます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26319562/"
+    },
+    {
+      "text": "2回目は1週間以内に。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21611825/"
+    },
+    {
+      "text": "2週間以上あいたら、また1回目のつもりで軽く戻ります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21611825/"
+    },
+    {
+      "text": "痛む日のストレッチは「痛くない手前」まで",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "反動はつけず、伸ばしすぎないこと。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "太ももの前なら、壁に手をついて片足のかかとをお尻へ軽く引き寄せるくらいで十分です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "軽く歩く、ぬるめのお湯につかるのも、回復を助けます🛁",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "痛みで力がまったく入らない、全身がひどくだるい、尿が赤褐色になったときは、筋肉痛と決めつけず、すぐに医療機関を受診してください。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1c10.pdf"
+    },
+    {
+      "text": "痛いうちに続けてよいかは[筋肉痛があるとき、筋トレは休むべき？",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "](/blog/muscle-soreness-should-i-train/)に、運動前の準備は[運動前のストレッチは何分？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/pre-workout-stretching-duration/)にまとめています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "新大宮のジムから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:name.short}}は、奈良・新大宮のパーソナルジムです。",
+      "source": "[facts.md] name.short"
+    },
+    {
+      "text": "{{fact:session.posture_check}}。",
+      "source": "[facts.md] session.posture_check"
+    },
+    {
+      "text": "運動から離れていた方は、どのくらい間があいたかを初回に教えてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "1回目の重さや量、準備運動を決める手がかりにします。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "初回体験は、パーソナルトレーニング{{fact:trial.training_minutes}}で{{fact:trial.price}}です。",
+      "source": "[facts.md] trial.training_minutes, trial.price"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_sorenessbreak)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "{{fact:address.store}}／{{fact:access.station}}／{{fact:access.parking}}",
+      "source": "[facts.md] address.store, access.station, access.parking"
+    },
+    {
+      "text": "参考：[Chen et al.（2012）](https://pubmed.ncbi.nlm.nih.gov/21611825/)／[Lin et al.（2015）](https://pubmed.ncbi.nlm.nih.gov/26319562/)／[Chen et al.（2013）](https://pubmed.ncbi.nlm.nih.gov/23064871/)／[McHugh（2003）](https://pubmed.ncbi.nlm.nih.gov/12641640/)／[健康長寿ネット「筋肉痛の予防と治す方法」](https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html)／[厚生労働省「重篤副作用疾患別対応マニュアル 横紋筋融解症」](https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1c10.pdf)",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "久々の筋トレ",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋肉痛の理由",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "久しぶりの運動で、筋肉痛がひどいときは",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "久しぶりに体を動かしたら、2日たっても太ももが痛い。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "そんな経験はありませんか。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋肉痛は、階段を下りる・しゃがむなど、筋肉が伸ばされながら踏ん張る動きで出やすい痛みです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "筋肉は一度その動きをすると次は傷つきにくくなりますが、しばらく使わないと、その備えが薄れていきます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12641640/"
+    },
+    {
+      "text": "久しぶりの運動がこたえるのは、そのためです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "だから再開の筋トレは、スクワットのしゃがむところ、腕立て伏せの下ろすところを、軽い重さで、勢いをつけずに。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/26319562/"
+    },
+    {
+      "text": "翌日に筋肉痛が出ないくらいの物足りなさで終え、2回目は1週間以内が目安です👟",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21611825/"
+    },
+    {
+      "text": "痛む日のストレッチは、反動をつけず痛くない手前まで。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+    },
+    {
+      "text": "力がまったく入らない、尿が赤褐色になったときは、すぐに医療機関へ。",
+      "source": "[一次情報URL] https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1c10.pdf"
+    },
+    {
+      "text": "痛みの引き方と、再開の筋トレ・ストレッチの考え方はコラムにまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}
