@@ -16,7 +16,7 @@
   }
  ],
  "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
- "lead_answer": "ボクシングの筋肉痛は、背中（肩甲骨のまわり）、肩、脇腹、ふくらはぎや太ももに出やすく、ふつうの筋肉痛なら3〜7日ほどで少しずつ引いていきます。",
+ "lead_answer": "ボクシングやミット打ちの翌日に筋肉痛が出やすいのは、腕よりも背中（肩甲骨のまわり）、脇腹、肩、そしてふくらはぎや太ももです。",
  "claims": [
   {
    "text": "ボクシングの翌日、筋肉痛はどこに出る？",
@@ -27,39 +27,39 @@
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
   },
   {
-   "text": "ミット打ちの翌日、腕より背中や脇腹が痛むのはよくあること。",
-   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+   "text": "ボクシングやミット打ちの筋肉痛は、腕より背中（肩甲骨のまわり）・脇腹・肩・ふくらはぎに出やすいもの。",
+   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
   },
   {
-   "text": "ボクシングの筋肉痛が出やすい場所と、その場所が教えてくれる「その日どこで打っていたか」、痛む日のゆるめ方と受診の目安まで、新大宮のジムがまとめました。",
+   "text": "パンチで働く筋肉と、痛む場所から振り返るその日の体の使い方、痛む日のゆるめ方と受診の目安を、新大宮のジムがまとめました。",
    "source": "[事実なし]"
   },
   {
-   "text": "ミット打ちの翌日、腕より先に背中や脇腹が痛い。",
-   "source": "[事実なし]"
+   "text": "ボクシングやミット打ちの翌日に筋肉痛が出やすいのは、腕よりも背中（肩甲骨のまわり）、脇腹、肩、そしてふくらはぎや太ももです。",
+   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
   },
   {
-   "text": "ボクシングの筋肉痛は、背中（肩甲骨のまわり）、肩、脇腹、ふくらはぎや太ももに出やすく、ふつうの筋肉痛なら3〜7日ほどで少しずつ引いていきます。",
+   "text": "パンチは腕だけの動きではなく、足で床を押し、胴をひねり、肩甲骨ごと腕を前へ押し出す動きだからです。",
+   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
+  },
+  {
+   "text": "どこが痛むかは、その日、体のどこを使って打っていたかの手がかりにもなります。",
    "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
   },
   {
-   "text": "そして、どこが痛むかは、その日どこを使って打っていたかの手がかりにもなります。",
+   "text": "1発のパンチで、足から背中まで働いている",
+   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
+  },
+  {
+   "text": "パンチは、後ろ足で床を押すところから始まります。",
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
   },
   {
-   "text": "パンチは足から始まっている",
+   "text": "その勢いを腰と胴のひねりで上へ送り、最後に肩から拳へ届けます。",
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
   },
   {
-   "text": "パンチは、腕だけで押し出す動きではありません。",
-   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
-  },
-  {
-   "text": "後ろ足で床を押し、腰と胴をひねり、その勢いを肩から拳へ送ります。",
-   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
-  },
-  {
-   "text": "途中で働くのが、脇の下から肋骨に広がる前鋸筋です。",
+   "text": "途中で働くのが、脇の下から肋骨に沿って広がる前鋸筋（ぜんきょきん）です。",
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
   },
   {
@@ -67,11 +67,19 @@
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
   },
   {
-   "text": "打った腕を顔の前へ引き戻すのは、肩甲骨のあいだの背中の筋肉です。",
+   "text": "打った腕を顔の前へ引き戻すのは、肩甲骨のまわりの背中の筋肉です。",
    "source": "[事実なし]"
   },
   {
-   "text": "背中や脇腹が痛むのは、ふだん使わない動きだから",
+   "text": "筋トレでいえば、腕立て伏せで体を押し上げきったところから、もうひと押し床を押して肩甲骨を前へ出す。",
+   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
+  },
+  {
+   "text": "あの最後のひと押しが、前鋸筋の仕事です。",
+   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
+  },
+  {
+   "text": "背中や脇腹が痛むのは、ふだん使わない筋肉だから",
    "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
   },
   {
@@ -83,12 +91,16 @@
    "source": "[事実なし]"
   },
   {
-   "text": "使い慣れない筋肉は、少しの負荷でも細い線維に小さな傷がつきやすく、それを直す途中の炎症で、翌日以降に痛みが出てきます。",
+   "text": "筋肉痛は、負荷がかかった筋肉に出ます。",
    "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
   },
   {
-   "text": "背中・脇腹・ふくらはぎの筋肉痛は、体全体で打てていたしるしの一つと考えてよさそうです🥊",
-   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
+   "text": "使い慣れていない筋肉ほど少しの負荷で傷つきやすく、翌日以降に痛み出して、3〜7日ほどで少しずつ治まっていきます。",
+   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+  },
+  {
+   "text": "背中や脇腹が痛むなら、その日は腕だけでなく体も使って打っていた、ということです🥊",
+   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
   },
   {
    "text": "肩の前と腕だけがつらいとき",
@@ -99,16 +111,36 @@
    "source": "[事実なし]"
   },
   {
-   "text": "ただ、脇腹やふくらはぎは平気で、肩の前と腕だけがつらいなら、腕で押す打ち方に寄っていたのかもしれません。",
+   "text": "ただ、背中や脇腹、ふくらはぎは平気で、肩の前と腕ばかりがつらいなら、腕の力で押し出す打ち方に寄っていたのかもしれません。",
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
   },
   {
-   "text": "ボクシング歴の浅い人ほど、パンチの力に占める肩の働きが大きかったという計測もあります。",
+   "text": "経験の浅い若手の選手は、トップ選手よりもパンチに占める肩の働きが大きかったという計測もあります。",
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
   },
   {
-   "text": "筋トレでいえば、腕立て伏せで体を押し上げきったところから、もうひと押し床を押して肩甲骨を前へ出す動きが、前鋸筋の働きです。",
-   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
+   "text": "痛む日は、働いた向きと反対へゆるめる",
+   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+  },
+  {
+   "text": "背中が痛むなら、両手を前で組み、背中を丸めながら腕を前へ伸ばします。",
+   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+  },
+  {
+   "text": "腕を引き戻した背中の筋肉を、引き戻すのと反対の向きに伸ばす動きです。",
+   "source": "[事実なし]"
+  },
+  {
+   "text": "脇腹なら、片腕を上げて体を反対側へ倒します。",
+   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
+  },
+  {
+   "text": "反動はつけず、気持ちよく伸びるところで止めること。",
+   "source": "[事実なし]"
+  },
+  {
+   "text": "散歩くらいの軽い運動や、ぬるめのお風呂も回復を助けます。",
+   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
   },
   {
    "text": "痛む日に筋トレをするかは[筋肉痛があるとき、筋トレは休むべき？",
@@ -117,22 +149,6 @@
   {
    "text": "](/blog/muscle-soreness-should-i-train/)にまとめています。",
    "source": "[事実なし]"
-  },
-  {
-   "text": "痛む日は「痛くない手前」までゆるめる",
-   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
-  },
-  {
-   "text": "反動はつけず、伸ばしすぎないこと。",
-   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
-  },
-  {
-   "text": "背中なら両手を前で組んで背中を丸める、脇腹なら片腕を上げて体を横へ倒す、を痛くない手前まで。",
-   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
-  },
-  {
-   "text": "軽く歩く、ぬるめのお湯につかるのも、回復を助けます。",
-   "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
   },
   {
    "text": "次のときは筋肉痛と決めつけず、運動を休んで医療機関に相談してください。",
@@ -144,10 +160,14 @@
   },
   {
    "text": "腫れや内出血、手首や拳の痛み、しびれ",
+   "source": "[一次情報URL] https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1c10.pdf"
+  },
+  {
+   "text": "日ごとに強くなる痛み",
    "source": "[事実なし]"
   },
   {
-   "text": "日ごとに悪くなる痛み、力がまったく入らない、尿が赤褐色",
+   "text": "力がまったく入らない、全身がひどくだるい、尿が赤褐色",
    "source": "[一次情報URL] https://www.mhlw.go.jp/topics/2006/11/dl/tp1122-1c10.pdf"
   },
   {
@@ -156,7 +176,7 @@
   },
   {
    "text": "新大宮のジムから",
-   "source": "[facts.md] address.store"
+   "source": "[事実なし]"
   },
   {
    "text": "{{fact:name.short}}は、奈良・新大宮のパーソナルジムです。",
@@ -175,11 +195,11 @@
    "source": "[facts.md] session.posture_check"
   },
   {
-   "text": "ミット打ちの翌日にどこが痛んだかを、次の回に教えてください。",
+   "text": "ミット打ちの翌日にどこが痛んだか、背中か、脇腹か、肩の前かを、次の回に教えてください。",
    "source": "[事実なし]"
   },
   {
-   "text": "その日の動きを振り返る手がかりにします。",
+   "text": "その日の体の使い方を振り返る手がかりにします。",
    "source": "[事実なし]"
   },
   {
@@ -219,23 +239,23 @@
    "source": "[事実なし]"
   },
   {
-   "text": "ボクシングを始めたばかりの方には、よくあることです。",
-   "source": "[事実なし]"
+   "text": "ボクシングやミット打ちの翌日、筋肉痛が出やすいのは腕より背中（肩甲骨のまわり）や脇腹、ふくらはぎです。",
+   "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC4275197/"
   },
   {
-   "text": "パンチは腕だけの動きではなく、後ろ足で床を押し、胴をひねり、肩甲骨ごと腕を前へ押し出す動きです。",
+   "text": "パンチは腕だけの動きではなく、後ろ足で床を押し、胴をひねり、肩甲骨ごと腕を前へ押し出す動き。",
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
   },
   {
-   "text": "打った腕を顔の前へ戻すのは背中の筋肉。",
+   "text": "打った腕を顔の前へ戻すのは背中の筋肉です。",
    "source": "[事実なし]"
   },
   {
-   "text": "ふだん使わない場所なので、背中・脇腹・ふくらはぎに筋肉痛が出やすくなります🥊",
+   "text": "ふだん使わない筋肉なので、翌日に痛みが出やすくなります🥊",
    "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
   },
   {
-   "text": "痛む日は、反動をつけず痛くない手前までゆるめるくらいに。",
+   "text": "痛む日は、反動をつけず気持ちよく伸びるところまでゆるめるくらいに。",
    "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/kinnikutsu.html"
   },
   {
@@ -243,7 +263,7 @@
    "source": "[事実なし]"
   },
   {
-   "text": "痛む場所が教えてくれる「その日の打ち方」は、コラムにまとめました。",
+   "text": "痛む場所から振り返る「その日の体の使い方」は、コラムにまとめました。",
    "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7739747/"
   },
   {
