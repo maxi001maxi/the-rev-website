@@ -9,25 +9,25 @@
   "layout_template_id": "rev-column-v24-fixed-overlay-v1",
   "design_revision": "editorial-thumbnail-v2.6-human-first",
   "layout_variant": "human-first-v1",
-  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-boxing-20260924\",\"source_sha256\":\"004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090\",\"scene_type\":\"before_start\",\"location_type\":\"boxing_area\",\"human_action\":\"boxing_stance\",\"composition_type\":\"medium_side_portrait\",\"visual_role\":\"safe_first_step\",\"article_intent\":\"boxing_start\",\"required_equipment\":[],\"subject_zone\":\"boxing_area\",\"article_specific_directive\":\"\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.8333333333333334,\"matches\":[{\"slug\":\"long-break-strength-training-soreness\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"personal-training-30-vs-60-minutes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"winter-exercise-hydration-thirst\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"year-end-cleaning-back-morning\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"night-leg-cramps-winter\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"cold-hands-feet-normal-body-temperature\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"stiff-shoulders-2-minute-band-exercise\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"alcohol-strength-training-next-day\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"exercise-immunity-cold-flu-return\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"denba-health-gymnast-mat-the-rev\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"lat-pulldown-arms-tire-elbow-path\",\"score\":0.16666666666666666,\"equal\":[\"scene_type\"],\"hard_exclusion\":false},{\"slug\":\"nara-boxing-ticket-irregular-schedule\",\"score\":0.8333333333333334,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"visual_role\",\"article_intent\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090\",\"primary_location\":\"boxing_area\",\"subject_zone\":\"boxing_area\",\"visible_equipment\":[{\"object\":\"boxing_gloves\",\"zone\":\"boxing_area\"},{\"object\":\"boxing_mitt\",\"zone\":\"boxing_area\"}],\"allowed_generated_actions\":[\"prepare\",\"boxing_stance\",\"rest\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"boxing_start\"],\"verification\":{\"method\":\"source image visual inspection + canonical scoped registry\",\"verified_at\":\"2026-10-07\",\"note\":\"Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry.\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be boxing_stance in boxing_area; visual role safe_first_step.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
+  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-boxing-20260924\",\"source_sha256\":\"004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090\",\"scene_type\":\"recovery_transition\",\"location_type\":\"boxing_area\",\"human_action\":\"rest\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"recovery_time\",\"article_intent\":\"boxing_start\",\"required_equipment\":[],\"subject_zone\":\"boxing_area\",\"article_specific_directive\":\"AFTER A BOXING SESSION (article: which muscles get sore the day after boxing / mitt practice - upper back around the shoulder blades, shoulders, sides, calves): one adult female customer stands calmly in the verified boxing area after practice. Her boxing gloves are off and held loosely together in one hand at her side. With her other hand she reaches over the opposite shoulder and lightly touches her upper back near the shoulder blade, head turned slightly toward that shoulder, with a mild, knowing expression of ordinary muscle soreness - relaxed and a little amused, NOT pain, injury or distress. Medium three-quarter portrait framed from the hips up, customer dominant at roughly 60-70% of visual attention, face clearly readable at small card size. Keep the exact source room geometry, walls, window, beams and floor; add no equipment, no mitt holder, no punching bag, no trainer or staff, no smartphone, no tape, bandage, ice pack or any medical item. Natural shallow depth-of-field on the verified background.\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.5,\"matches\":[{\"slug\":\"long-break-strength-training-soreness\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"personal-training-30-vs-60-minutes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"winter-exercise-hydration-thirst\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"year-end-cleaning-back-morning\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"night-leg-cramps-winter\",\"score\":0.3333333333333333,\"equal\":[\"human_action\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"cold-hands-feet-normal-body-temperature\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"stiff-shoulders-2-minute-band-exercise\",\"score\":0.16666666666666666,\"equal\":[\"human_action\"],\"hard_exclusion\":false},{\"slug\":\"alcohol-strength-training-next-day\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"exercise-immunity-cold-flu-return\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"denba-health-gymnast-mat-the-rev\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"lat-pulldown-arms-tire-elbow-path\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"nara-boxing-ticket-irregular-schedule\",\"score\":0.5,\"equal\":[\"location_type\",\"composition_type\",\"article_intent\"],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090\",\"primary_location\":\"boxing_area\",\"subject_zone\":\"boxing_area\",\"visible_equipment\":[{\"object\":\"boxing_gloves\",\"zone\":\"boxing_area\"},{\"object\":\"boxing_mitt\",\"zone\":\"boxing_area\"}],\"allowed_generated_actions\":[\"prepare\",\"boxing_stance\",\"rest\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"boxing_start\"],\"verification\":{\"method\":\"source image visual inspection + canonical scoped registry\",\"verified_at\":\"2026-10-07\",\"note\":\"Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry.\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be rest in boxing_area; visual role recovery_time.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
   "generated_customer_count": 1,
   "customer_presentation": "female",
-  "generated_scene_path": "assets/images/editorial-generated/boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b-scene.png",
+  "generated_scene_path": "assets/images/editorial-generated/boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-c50c1ef0-scene.png",
   "style_references": [
     "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
     "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
   ],
   "render_version": "rev-column-reference-v2.3-hybrid",
   "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
-  "asset_version": "reference-v26-grounded-auto-boxing-20260924-54b1cd8b",
-  "thumbnail": "assets/images/blog/thumb-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
-  "og_image": "assets/images/blog/og/og-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
-  "gbp_image": "assets/images/gbp/gbp-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
+  "asset_version": "reference-v26-grounded-auto-boxing-20260924-c50c1ef0",
+  "thumbnail": "assets/images/blog/thumb-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-c50c1ef0.jpg",
+  "og_image": "assets/images/blog/og/og-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-c50c1ef0.jpg",
+  "gbp_image": "assets/images/gbp/gbp-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-c50c1ef0.jpg",
   "gbp_image_required": true,
   "gbp_image_width": 1200,
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
-  "qa_report_path": "editorial/image-qa/boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.json",
+  "qa_report_path": "editorial/image-qa/boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-c50c1ef0.json",
   "generation_model": "gpt-image-hybrid",
   "qa_model": "gpt-5.6-sol-visual-qc",
   "publish_requires_human_approval": true,
@@ -79,26 +79,28 @@
     "version": "the-rev-source-scene-v1",
     "source_id": "the-rev-boxing-20260924",
     "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
-    "scene_type": "before_start",
+    "scene_type": "recovery_transition",
     "location_type": "boxing_area",
-    "human_action": "boxing_stance",
-    "composition_type": "medium_side_portrait",
-    "visual_role": "safe_first_step",
+    "human_action": "rest",
+    "composition_type": "medium_three_quarter_portrait",
+    "visual_role": "recovery_time",
     "article_intent": "boxing_start",
     "required_equipment": [],
     "subject_zone": "boxing_area",
-    "article_specific_directive": "",
+    "article_specific_directive": "AFTER A BOXING SESSION (article: which muscles get sore the day after boxing / mitt practice - upper back around the shoulder blades, shoulders, sides, calves): one adult female customer stands calmly in the verified boxing area after practice. Her boxing gloves are off and held loosely together in one hand at her side. With her other hand she reaches over the opposite shoulder and lightly touches her upper back near the shoulder blade, head turned slightly toward that shoulder, with a mild, knowing expression of ordinary muscle soreness - relaxed and a little amused, NOT pain, injury or distress. Medium three-quarter portrait framed from the hips up, customer dominant at roughly 60-70% of visual attention, face clearly readable at small card size. Keep the exact source room geometry, walls, window, beams and floor; add no equipment, no mitt holder, no punching bag, no trainer or staff, no smartphone, no tape, bandage, ice pack or any medical item. Natural shallow depth-of-field on the verified background.",
     "similarity": {
       "pass": true,
       "window": 12,
       "compared": 12,
       "unknown_count": 0,
-      "penalty": 0.8333333333333334,
+      "penalty": 0.5,
       "matches": [
         {
           "slug": "long-break-strength-training-soreness",
-          "score": 0,
-          "equal": [],
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
           "hard_exclusion": false
         },
         {
@@ -109,26 +111,22 @@
         },
         {
           "slug": "winter-exercise-hydration-thirst",
-          "score": 0.3333333333333333,
-          "equal": [
-            "scene_type",
-            "composition_type"
-          ],
+          "score": 0,
+          "equal": [],
           "hard_exclusion": false
         },
         {
           "slug": "year-end-cleaning-back-morning",
-          "score": 0.16666666666666666,
-          "equal": [
-            "scene_type"
-          ],
+          "score": 0,
+          "equal": [],
           "hard_exclusion": false
         },
         {
           "slug": "night-leg-cramps-winter",
-          "score": 0.16666666666666666,
+          "score": 0.3333333333333333,
           "equal": [
-            "scene_type"
+            "human_action",
+            "composition_type"
           ],
           "hard_exclusion": false
         },
@@ -136,7 +134,7 @@
           "slug": "cold-hands-feet-normal-body-temperature",
           "score": 0.16666666666666666,
           "equal": [
-            "scene_type"
+            "composition_type"
           ],
           "hard_exclusion": false
         },
@@ -144,16 +142,14 @@
           "slug": "stiff-shoulders-2-minute-band-exercise",
           "score": 0.16666666666666666,
           "equal": [
-            "scene_type"
+            "human_action"
           ],
           "hard_exclusion": false
         },
         {
           "slug": "alcohol-strength-training-next-day",
-          "score": 0.16666666666666666,
-          "equal": [
-            "scene_type"
-          ],
+          "score": 0,
+          "equal": [],
           "hard_exclusion": false
         },
         {
@@ -164,28 +160,22 @@
         },
         {
           "slug": "denba-health-gymnast-mat-the-rev",
-          "score": 0.16666666666666666,
-          "equal": [
-            "composition_type"
-          ],
+          "score": 0,
+          "equal": [],
           "hard_exclusion": false
         },
         {
           "slug": "lat-pulldown-arms-tire-elbow-path",
-          "score": 0.16666666666666666,
-          "equal": [
-            "scene_type"
-          ],
+          "score": 0,
+          "equal": [],
           "hard_exclusion": false
         },
         {
           "slug": "nara-boxing-ticket-irregular-schedule",
-          "score": 0.8333333333333334,
+          "score": 0.5,
           "equal": [
-            "scene_type",
             "location_type",
-            "human_action",
-            "visual_role",
+            "composition_type",
             "article_intent"
           ],
           "hard_exclusion": false
