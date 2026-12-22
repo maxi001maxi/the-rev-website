@@ -12,12 +12,12 @@ if(root!=='.'){
  const seen=new Set();
  for(const file of files){
   const html=fs.readFileSync(file,'utf8');
-  for(const match of html.matchAll(/src=(["'])((?:\.\.\/)*\/?assets\/js\/(main|unified-navigation|home-v7)\.js)(\?[^"']*)?\1/g)){
+  for(const match of html.matchAll(/src=(["'])((?:\.\.\/)*\/?assets\/js\/(main|unified-navigation|home-v7|top-b34)\.js)(\?[^"']*)?\1/g)){
    const expected=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets','js',match[3]+'.js'))).digest('hex').slice(0,12);
    assert.equal(match[4],'?v='+expected,file+': current script bytes must replace a seven-day cached URL');seen.add(match[3]);
   }
  }
- assert.deepEqual([...seen].sort(),['main','unified-navigation']);
+ assert.deepEqual([...seen].sort(),['main','top-b34','unified-navigation']);
 }
 for(const name of ['index.html','solution.html']){
  const html=fs.readFileSync(`${root}/${name}`,'utf8');
@@ -43,7 +43,7 @@ for(const name of ['index.html','solution.html']){
  assert.equal(club.openingHoursSpecification.length,2);assert.equal(club.priceRange,undefined);
  assert.equal(club.aggregateRating,undefined);assert.equal(club.potentialAction.target,'https://cl.gyms.jp/t/CC2237480443/');
  const anchors=[...html.matchAll(/<a\b[^>]*>/g)].map(x=>x[0]).filter(x=>x.includes('https://cl.gyms.jp/'));
- const expectedBookingAnchors={'index.html':11,'solution.html':7}[name];
+ const expectedBookingAnchors={'index.html':12,'solution.html':7}[name];
  assert.equal(anchors.length,expectedBookingAnchors,`${name}: every header/body/footer/drawer/sticky CTA`);
  for(const tag of anchors){
   const placement=tag.match(/data-placement="([^"]+)"/)?.[1];assert.ok(placement);

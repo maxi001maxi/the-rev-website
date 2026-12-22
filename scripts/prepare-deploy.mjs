@@ -60,7 +60,7 @@ function fingerprintRootStylesheet() {
 }
 
 function fingerprintPublicJavascript() {
-  const names = ['main', 'unified-navigation', 'home-v7'];
+  const names = ['main', 'unified-navigation', 'home-v7', 'top-b34'];
   const hashes = Object.fromEntries(names.map(name => [name,
     crypto.createHash('sha256').update(fs.readFileSync(path.join(DIST, 'assets', 'js', name + '.js'))).digest('hex').slice(0, 12)
   ]));
@@ -76,7 +76,7 @@ function fingerprintPublicJavascript() {
   let updated = 0;
   for (const file of files) {
     const before = fs.readFileSync(file, 'utf8');
-    const after = before.replace(/src=(["'])((?:\.\.\/)*\/?assets\/js\/(main|unified-navigation|home-v7)\.js)(?:\?[^"']*)?\1/g,
+    const after = before.replace(/src=(["'])((?:\.\.\/)*\/?assets\/js\/(main|unified-navigation|home-v7|top-b34)\.js)(?:\?[^"']*)?\1/g,
       (_, quote, url, name) => `src=${quote}${url}?v=${hashes[name]}${quote}`);
     if (after !== before) {fs.writeFileSync(file, after); updated++;}
   }

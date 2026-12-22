@@ -270,6 +270,8 @@
       });
       dots.forEach(function (d, k) { d.classList.toggle('is-on', k === i); });
     }
+    // 判定に使う画面の高さは、最初と幅が変わったときだけ取り直す（アドレスバーの伸び縮みでは変えない）
+    var baseH = window.innerHeight;
     function measure() {
       var pc = window.innerWidth >= 1000, maxIn = 0;
       items.forEach(function (it) { var h = $('.tbc-in', it).offsetHeight; if (h > maxIn) maxIn = h; });
@@ -284,9 +286,9 @@
       // 一覧が画面に収まるときだけ、スクロールで順に開く（収まらない・動きを減らす設定ならタップのみ）
       box.classList.remove('is-scrolly'); box.style.height = '';
       var stickH = stick.offsetHeight;
-      scrolly = !reduce && stickH + hdrH() + 24 <= window.innerHeight;
+      scrolly = !reduce && stickH + hdrH() + 24 <= baseH;
       if (scrolly) {
-        STEP = Math.round(Math.min(window.innerHeight * 0.32, 260));
+        STEP = Math.round(Math.min(baseH * 0.32, 260));
         box.classList.add('is-scrolly');
         box.style.height = (stickH + (n - 1) * STEP) + 'px';
       }
@@ -314,7 +316,7 @@
     // 高さの変化で再計測すると .is-scrolly が入り切りして、下のセクションが約780px跳ぶため、幅が変わったときだけ再計測する。
     window.addEventListener('resize', function () {
       if (window.innerWidth === lastW) return;
-      lastW = window.innerWidth;
+      lastW = window.innerWidth; baseH = window.innerHeight;
       clearTimeout(rt); rt = setTimeout(measure, 120);
     });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
