@@ -1,0 +1,1492 @@
+{
+  "slug": "boxing-muscle-soreness-where",
+  "status": "ERROR",
+  "attempts_total": 1,
+  "max_attempts": 1,
+  "last_error": "生成画像は出典の白壁、梁、窓、木床境界、グレー床を保ち、別施設には見えない。女性客一人だけの自然なボクシング構えで、手袋以外の未確認設備や医療表現もない。人物の光、遠近、輪郭、姿勢は自然。翌日の痛む部位そのものは写真だけでは判別できないため主張可視化は中程度だが、指定されたボクシング構えと安全な開始場面には適合している。",
+  "last_qa": {
+    "pass": false,
+    "thumbnail_typography_visual": {
+      "thumbnail": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      },
+      "og": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      },
+      "gbp": {
+        "pass": true,
+        "immediately_readable": true,
+        "title_is_primary": true,
+        "whitespace_has_purpose": true,
+        "natural_line_breaks": true,
+        "fade_contains_text": true,
+        "contrast_sufficient": true,
+        "text_not_buried": true,
+        "article_recognizable": true
+      }
+    },
+    "visual_art_direction": {
+      "pass": true,
+      "variants": {
+        "thumbnail": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        },
+        "og": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        },
+        "gbp": {
+          "pass": true,
+          "not_size_only": true,
+          "photo_text_hierarchy_natural": true,
+          "whitespace_meaningful": true,
+          "no_white_board": true,
+          "keyword_hierarchy_present": true,
+          "format_layout_independent": true,
+          "not_generic_template": true,
+          "premium_rev_preserved": true,
+          "inviting_at_list_size": true,
+          "thumbnail_functional": true,
+          "golden_grammar_matches": true,
+          "composition_balanced": true,
+          "fade_integrated": true
+        }
+      },
+      "comments": "全形式で、静かな墨色の導入行と大きな暖色キーワードというゴールデン参照の階層を再現している。フェードは写真へ柔らかく溶け、白い掲示板状には見えない。320pxでも人物と見出しが二つの焦点として成立し、GBPも4:3向けに人物を大きく保ったまま左中央へコンパクトに配置されている。"
+    },
+    "series_consistency": 9,
+    "editorial_quality": 8,
+    "typography_harmony": 9,
+    "negative_space": 8,
+    "photo_treatment": 8,
+    "article_visual_relevance": 7,
+    "main_claim_visualization": 6,
+    "human_subject_prominence": 9,
+    "human_visual_attention_share": 66,
+    "face_expression_readable": true,
+    "background_secondary_pass": true,
+    "background_soft_blur_pass": true,
+    "the_rev_anchor_visible": true,
+    "customer_presentation_matches_plan": true,
+    "article_theme_inferable_without_title": false,
+    "scene_action_has_article_specific_meaning": true,
+    "generic_passive_pose_without_article_reason": false,
+    "rev_environment_consistency": 9,
+    "brand_space_authenticity": 8,
+    "human_environment_integration": 9,
+    "perspective_scale_consistency": 9,
+    "ground_contact_shadow_consistency": 8,
+    "lighting_consistency": 9,
+    "anatomy_pose_realism": 9,
+    "no_cutout_or_sticker_look": true,
+    "location_semantics_pass": true,
+    "location_behavior_plausible": true,
+    "service_misrepresentation_absent": true,
+    "unsupported_equipment_absent": true,
+    "scene_plausible_at_the_rev": true,
+    "exercise_pose_plausible": true,
+    "manual_visual_rejection": false,
+    "trainer_present": false,
+    "unknown_trainer_present": false,
+    "non_customer_people_present": false,
+    "customer_only_or_no_people": true,
+    "generated_customer_present": true,
+    "generated_customer_count": 1,
+    "facility_only_thumbnail": false,
+    "real_the_rev_background_confirmed": true,
+    "expected_copy_present": true,
+    "copy_legible": true,
+    "headline_line_break_quality": true,
+    "headline_balance_score": 9,
+    "too_promotional": false,
+    "gbp_aspect_ratio_pass": true,
+    "gbp_safe_area_pass": true,
+    "gbp_copy_legible": true,
+    "comments": "生成画像は出典の白壁、梁、窓、木床境界、グレー床を保ち、別施設には見えない。女性客一人だけの自然なボクシング構えで、手袋以外の未確認設備や医療表現もない。人物の光、遠近、輪郭、姿勢は自然。翌日の痛む部位そのものは写真だけでは判別できないため主張可視化は中程度だが、指定されたボクシング構えと安全な開始場面には適合している。",
+    "scene_grounding_version": "the-rev-source-scene-v1",
+    "scene_grounding": {
+      "version": "the-rev-source-scene-v1",
+      "pass": true,
+      "errors": [],
+      "inventory": {
+        "version": "the-rev-source-scene-v1",
+        "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+        "primary_location": "boxing_area",
+        "subject_zone": "boxing_area",
+        "visible_equipment": [
+          {
+            "object": "boxing_gloves",
+            "zone": "boxing_area"
+          },
+          {
+            "object": "boxing_mitt",
+            "zone": "boxing_area"
+          }
+        ],
+        "allowed_generated_actions": [
+          "prepare",
+          "boxing_stance",
+          "rest"
+        ],
+        "forbidden_generated_objects": [
+          "medical_device",
+          "unverified_training_equipment"
+        ],
+        "suitable_article_intents": [
+          "boxing_start"
+        ],
+        "verification": {
+          "method": "source image visual inspection + canonical scoped registry",
+          "verified_at": "2026-10-07",
+          "note": "Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry."
+        }
+      },
+      "plan": {
+        "version": "the-rev-source-scene-v1",
+        "source_id": "the-rev-boxing-20260924",
+        "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+        "scene_type": "before_start",
+        "location_type": "boxing_area",
+        "human_action": "boxing_stance",
+        "composition_type": "medium_side_portrait",
+        "visual_role": "safe_first_step",
+        "article_intent": "boxing_start",
+        "required_equipment": [],
+        "subject_zone": "boxing_area",
+        "article_specific_directive": "",
+        "similarity": {
+          "pass": true,
+          "window": 12,
+          "compared": 12,
+          "unknown_count": 0,
+          "penalty": 0.8333333333333334,
+          "matches": [
+            {
+              "slug": "long-break-strength-training-soreness",
+              "score": 0,
+              "equal": [],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "personal-training-30-vs-60-minutes",
+              "score": 0,
+              "equal": [],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "winter-exercise-hydration-thirst",
+              "score": 0.3333333333333333,
+              "equal": [
+                "scene_type",
+                "composition_type"
+              ],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "year-end-cleaning-back-morning",
+              "score": 0.16666666666666666,
+              "equal": [
+                "scene_type"
+              ],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "night-leg-cramps-winter",
+              "score": 0.16666666666666666,
+              "equal": [
+                "scene_type"
+              ],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "cold-hands-feet-normal-body-temperature",
+              "score": 0.16666666666666666,
+              "equal": [
+                "scene_type"
+              ],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "stiff-shoulders-2-minute-band-exercise",
+              "score": 0.16666666666666666,
+              "equal": [
+                "scene_type"
+              ],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "alcohol-strength-training-next-day",
+              "score": 0.16666666666666666,
+              "equal": [
+                "scene_type"
+              ],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "exercise-immunity-cold-flu-return",
+              "score": 0,
+              "equal": [],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "denba-health-gymnast-mat-the-rev",
+              "score": 0.16666666666666666,
+              "equal": [
+                "composition_type"
+              ],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "lat-pulldown-arms-tire-elbow-path",
+              "score": 0.16666666666666666,
+              "equal": [
+                "scene_type"
+              ],
+              "hard_exclusion": false
+            },
+            {
+              "slug": "nara-boxing-ticket-irregular-schedule",
+              "score": 0.8333333333333334,
+              "equal": [
+                "scene_type",
+                "location_type",
+                "human_action",
+                "visual_role",
+                "article_intent"
+              ],
+              "hard_exclusion": false
+            }
+          ]
+        }
+      },
+      "sourceRecognition": {
+        "complete": true,
+        "equipment": [
+          {
+            "object": "boxing_gloves",
+            "zone": "boxing_area"
+          },
+          {
+            "object": "boxing_mitt",
+            "zone": "boxing_area"
+          }
+        ]
+      },
+      "observation": {
+        "complete": true,
+        "equipment": [
+          {
+            "object": "boxing_gloves",
+            "zone": "boxing_area"
+          }
+        ],
+        "location_type": "boxing_area",
+        "subject_zone": "boxing_area",
+        "human_action": "boxing_stance",
+        "equipment_relocated": false,
+        "room_geometry_preserved": true,
+        "article_scene_match": true,
+        "scene_fingerprint": {
+          "scene_type": "before_start",
+          "location_type": "boxing_area",
+          "human_action": "boxing_stance",
+          "composition_type": "medium_three_quarter_portrait",
+          "visual_role": "safe_first_step",
+          "article_intent": "boxing_start"
+        }
+      },
+      "similarity": {
+        "pass": true,
+        "window": 12,
+        "compared": 12,
+        "unknown_count": 0,
+        "penalty": 0.8333333333333334,
+        "matches": [
+          {
+            "slug": "long-break-strength-training-soreness",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "personal-training-30-vs-60-minutes",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "winter-exercise-hydration-thirst",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "year-end-cleaning-back-morning",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "night-leg-cramps-winter",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "cold-hands-feet-normal-body-temperature",
+            "score": 0.3333333333333333,
+            "equal": [
+              "scene_type",
+              "composition_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "stiff-shoulders-2-minute-band-exercise",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "alcohol-strength-training-next-day",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "exercise-immunity-cold-flu-return",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "denba-health-gymnast-mat-the-rev",
+            "score": 0,
+            "equal": [],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "lat-pulldown-arms-tire-elbow-path",
+            "score": 0.16666666666666666,
+            "equal": [
+              "scene_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "nara-boxing-ticket-irregular-schedule",
+            "score": 0.8333333333333334,
+            "equal": [
+              "scene_type",
+              "location_type",
+              "human_action",
+              "visual_role",
+              "article_intent"
+            ],
+            "hard_exclusion": false
+          }
+        ]
+      },
+      "recent": [
+        {
+          "slug": "long-break-strength-training-soreness",
+          "checkedAt": "2026-12-22T01:12:13.115Z",
+          "driveFileId": "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+          "originVideoFileId": "",
+          "contentReference": "drive://1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO/IMG_1310.HEIC",
+          "assetVersion": "reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c",
+          "imageHeadlineShort": "久々の筋トレ\nなぜ痛む？",
+          "customerPresentation": "male",
+          "articleTitle": "久しぶりの筋トレで筋肉痛がひどい。何日で治る？次の1回の重さと回数",
+          "sceneFingerprint": {
+            "scene_type": "exercise",
+            "location_type": "training_area",
+            "human_action": "strength_exercise",
+            "composition_type": "medium_three_quarter_portrait",
+            "visual_role": "training_execution",
+            "article_intent": "training_execution"
+          },
+          "thumbnail": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c.jpg",
+          "scene_fingerprint": {
+            "scene_type": "exercise",
+            "location_type": "training_area",
+            "human_action": "strength_exercise",
+            "composition_type": "wide_full_body",
+            "visual_role": "training_execution",
+            "article_intent": "training_execution"
+          }
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "checkedAt": "2026-12-21T12:18:31.972Z",
+          "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+          "originVideoFileId": "",
+          "contentReference": "assets/images/photo-lobby.jpg",
+          "assetVersion": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+          "imageHeadlineShort": "筋トレ30分\n意味はある？",
+          "customerPresentation": "female",
+          "articleTitle": "パーソナルトレーニングは30分でも意味がある？60分との選び方",
+          "sceneFingerprint": {
+            "scene_type": "personal_choice",
+            "location_type": "reception",
+            "human_action": "compare_notes",
+            "composition_type": "medium_seated_portrait",
+            "visual_role": "deciding_own_start",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg",
+          "scene_fingerprint": {
+            "scene_type": "personal_choice",
+            "location_type": "reception",
+            "human_action": "review_paper",
+            "composition_type": "medium_seated_portrait",
+            "visual_role": "deciding_own_start",
+            "article_intent": "training_start"
+          }
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "checkedAt": "2026-12-19T01:23:44.691Z",
+          "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+          "originVideoFileId": "",
+          "contentReference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+          "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad",
+          "imageHeadlineShort": "冬の運動\n喉の渇きと水分補給",
+          "customerPresentation": "female",
+          "articleTitle": "冬、運動しても喉が渇きにくいのはなぜ？",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "medium_side_portrait",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg",
+          "scene_fingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "medium_side_portrait",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          }
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "checkedAt": "2026-12-16T23:24:12.655Z",
+          "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+          "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+          "contentReference": "drive://1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI/IMG_4387.MOV",
+          "assetVersion": "reference-v26-grounded-auto-4387-75-f4dfc84c",
+          "imageHeadlineShort": "大掃除の床は\n朝を避けて",
+          "customerPresentation": "male",
+          "articleTitle": "大掃除のぎっくり腰が心配なら、床みがきは朝いちばんに始めない",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "wide_full_body",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg",
+          "scene_fingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "wide_full_body",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          }
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "checkedAt": "2026-12-16T04:37:51.122Z",
+          "driveFileId": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+          "originVideoFileId": "",
+          "contentReference": "drive://1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB/AI_SOURCE_photo-evolgear_20260922.jpg",
+          "assetVersion": "reference-v26-grounded-auto-evolgear-20260922-372606ea-r2",
+          "imageHeadlineShort": "夜中の足つり\n寝る前の1分",
+          "customerPresentation": "female",
+          "articleTitle": "冬の夜中に足がつるのはなぜ？ サプリより先に、寝る前の1分",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "rest",
+            "composition_type": "medium_three_quarter_portrait",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-night-leg-cramps-winter-reference-v26-grounded-auto-evolgear-20260922-372606ea-r2.jpg",
+          "scene_fingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "rest",
+            "composition_type": "medium_seated_portrait",
+            "visual_role": "recovery_time",
+            "article_intent": "training_start"
+          }
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "checkedAt": "2026-12-13T05:07:27.292Z",
+          "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+          "originVideoFileId": "",
+          "contentReference": "drive://1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7/AI_SOURCE_photo-lobby_20260924.jpg",
+          "assetVersion": "reference-v26-grounded-auto-lobby-20260924-8f13de1d",
+          "imageHeadlineShort": "手足だけ\n冷たいのはなぜ",
+          "customerPresentation": "male",
+          "articleTitle": "体温は普通なのに、手足だけ冷たいのはなぜ？体が熱を守るしくみと今日できること",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "reception",
+            "human_action": "prepare",
+            "composition_type": "medium_three_quarter_portrait",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg",
+          "scene_fingerprint": {
+            "scene_type": "before_start",
+            "location_type": "reception",
+            "human_action": "prepare",
+            "composition_type": "medium_three_quarter_portrait",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          }
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "checkedAt": "2026-12-10T07:25:48.820Z",
+          "driveFileId": "1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh",
+          "originVideoFileId": "",
+          "contentReference": "drive://1ENpOGGIVX95rYXN8E6bjzHc1OB_gTpNh/IMG_1302.HEIC",
+          "assetVersion": "reference-v26-grounded-auto-reception-denba-20261119-35bbd264",
+          "imageHeadlineShort": "肩こりは\n鍛えて軽くできる？",
+          "customerPresentation": "female",
+          "articleTitle": "肩こりは鍛えて軽くできる？1日2分のチューブ運動を調べた研究",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "reception",
+            "human_action": "rest",
+            "composition_type": "medium_seated_portrait",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
+          "scene_fingerprint": {
+            "scene_type": "before_start",
+            "location_type": "reception",
+            "human_action": "rest",
+            "composition_type": "medium_seated_portrait",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          }
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "checkedAt": "2026-12-09T02:42:23.526Z",
+          "driveFileId": "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+          "originVideoFileId": "",
+          "contentReference": "drive://1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO/IMG_1310.HEIC",
+          "assetVersion": "reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c",
+          "imageHeadlineShort": "飲み会と筋トレ、\n両立できる？",
+          "customerPresentation": "male",
+          "articleTitle": "お酒を飲んだら筋トレは無駄？飲み会疲れでも続けるコツ",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "wide_full_body",
+            "visual_role": "checking_readiness",
+            "article_intent": "readiness"
+          },
+          "thumbnail": "assets/images/blog/thumb-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c.jpg",
+          "scene_fingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "wide_full_body",
+            "visual_role": "checking_readiness",
+            "article_intent": "readiness"
+          }
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "checkedAt": "2026-12-08T01:25:20.053Z",
+          "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+          "originVideoFileId": "",
+          "contentReference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+          "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff",
+          "imageHeadlineShort": "運動してれば、\n風邪ひかない？",
+          "customerPresentation": "female",
+          "articleTitle": "運動していれば風邪をひかないは本当？熱で落ちた筋力の戻し方まで",
+          "sceneFingerprint": {
+            "scene_type": "exercise",
+            "location_type": "training_area",
+            "human_action": "strength_exercise",
+            "composition_type": "wide_full_body",
+            "visual_role": "movement_progress",
+            "article_intent": "training_progress"
+          },
+          "thumbnail": "assets/images/blog/thumb-exercise-immunity-cold-flu-return-reference-v26-grounded-auto-floor-rack-wide-20261119-eabf02ff.jpg",
+          "scene_fingerprint": {
+            "scene_type": "exercise",
+            "location_type": "training_area",
+            "human_action": "strength_exercise",
+            "composition_type": "wide_full_body",
+            "visual_role": "training_execution",
+            "article_intent": "training_progress"
+          }
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "checkedAt": "2026-12-06T08:51:29.521Z",
+          "driveFileId": "13lMHSE0-VX5X7ECMNX3xgkUJBufngVuE",
+          "originVideoFileId": "",
+          "contentReference": "drive://13lMHSE0-VX5X7ECMNX3xgkUJBufngVuE/AI_SOURCE_photo-solution-denba_20260924.jpg",
+          "assetVersion": "reference-v26-grounded-auto-denba-20260924-78e24e66-r2",
+          "imageHeadlineShort": "金メダル選手が、\n手放せない。",
+          "customerPresentation": "male",
+          "articleTitle": "金メダルの体操選手が「手放せない」と言うマット「DENBA」。新大宮にあります",
+          "sceneFingerprint": {
+            "scene_type": "equipment_orientation",
+            "location_type": "reception",
+            "human_action": "observing_real_equipment",
+            "composition_type": "medium_side_portrait",
+            "visual_role": "component_relationship",
+            "article_intent": "equipment_explanation"
+          },
+          "thumbnail": "assets/images/blog/thumb-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.jpg",
+          "scene_fingerprint": {
+            "scene_type": "personal_choice",
+            "location_type": "reception",
+            "human_action": "observe_facility",
+            "composition_type": "medium_side_portrait",
+            "visual_role": "recovery_time",
+            "article_intent": "equipment_explanation"
+          }
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "checkedAt": "2026-12-05T01:38:01.387Z",
+          "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+          "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+          "contentReference": "assets/images/editorial-source/drive/AI_FRAME_IMG_4387_75.jpg",
+          "assetVersion": "reference-v26-grounded-4387-75-20261205-work-r2",
+          "imageHeadlineShort": "腕から疲れる\n肘を見よう",
+          "customerPresentation": "female",
+          "articleTitle": "背中の筋トレで腕が先に疲れる？ バーより肘を見るラットプルダウン",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "close_action_portrait",
+            "visual_role": "movement_progress",
+            "article_intent": "readiness"
+          },
+          "thumbnail": "assets/images/blog/thumb-lat-pulldown-arms-tire-elbow-path-reference-v26-grounded-4387-75-20261205-work-r2.jpg",
+          "scene_fingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "close_action_portrait",
+            "visual_role": "component_relationship",
+            "article_intent": "readiness"
+          }
+        },
+        {
+          "slug": "nara-boxing-ticket-irregular-schedule",
+          "checkedAt": "2026-12-03T06:23:42.180Z",
+          "driveFileId": "owner-chat-upload-20261203",
+          "originVideoFileId": "",
+          "contentReference": "drive://owner-chat-upload-20261203/boxing-studio-owner-upload-20261203.jpg",
+          "assetVersion": "reference-v26-grounded-boxing-studio-20261203-work-r1",
+          "imageHeadlineShort": "回数券で、\nミット打ち。",
+          "customerPresentation": "male",
+          "articleTitle": "奈良でボクシングを始めたい。毎週通えるか不安な人の回数券の選び方",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "boxing_area",
+            "human_action": "boxing_stance",
+            "composition_type": "medium_three_quarter_portrait",
+            "visual_role": "safe_first_step",
+            "article_intent": "boxing_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-nara-boxing-ticket-irregular-schedule-reference-v26-grounded-boxing-studio-20261203-work-r1.jpg",
+          "scene_fingerprint": {
+            "scene_type": "before_start",
+            "location_type": "boxing_area",
+            "human_action": "boxing_stance",
+            "composition_type": "wide_full_body",
+            "visual_role": "safe_first_step",
+            "article_intent": "boxing_start"
+          }
+        }
+      ],
+      "asset_version": "reference-v26-grounded-auto-boxing-20260924-54b1cd8b",
+      "asset_hashes": {
+        "source": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+        "scene": "287c017908b9283f577fe133920b8915339b46eb1cca449716f5213051fbf497",
+        "thumbnail": "d5f364fad990331c5f6549b8bb6c09d3bccfc52e07a1e798f1bfedc34feb59b9",
+        "og": "1f6dd1ca4e99dd78f6675e30dc29d752a7a085efb278ff190c51f565b1743cbf",
+        "gbp": "f49673fbe5f557f62b10bcc5ea53d0508e71868557cf38b71b945f4166fdb7f8"
+      },
+      "observation_method": "independent multimodal inventory observation + deterministic canonical comparison"
+    },
+    "scene_fingerprint": {
+      "scene_type": "before_start",
+      "location_type": "boxing_area",
+      "human_action": "boxing_stance",
+      "composition_type": "medium_three_quarter_portrait",
+      "visual_role": "safe_first_step",
+      "article_intent": "boxing_start"
+    },
+    "scene_location_consistency": true,
+    "equipment_source_grounding": true,
+    "spatial_plausibility": true,
+    "action_location_consistency": true,
+    "article_scene_match": true,
+    "recent_semantic_similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.8333333333333334,
+      "matches": [
+        {
+          "slug": "long-break-strength-training-soreness",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-boxing-ticket-irregular-schedule",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    },
+    "thumbnail_typography_revision": "thumbnail-golden-typography-v1",
+    "thumbnail_typography_acceptance": {
+      "pass": true,
+      "deterministic": {
+        "revision": "thumbnail-golden-typography-v1",
+        "slug": "boxing-muscle-soreness-where",
+        "asset_version": "reference-v26-grounded-auto-boxing-20260924-54b1cd8b",
+        "pass": true,
+        "variants": {
+          "thumbnail": {
+            "pass": true,
+            "lines": [
+              "ボクシングの翌日",
+              "どこが痛む？"
+            ],
+            "text_preserved": true,
+            "font_size": 64,
+            "font_size_at_320": 17.066666666666666,
+            "line_count": 2,
+            "line_height": 1.12,
+            "line_balance": 0.9950057925454691,
+            "layout_rule": "golden-wide-v1",
+            "line_font_sizes": [
+              64,
+              85.8085808580858
+            ],
+            "focus_line": 1,
+            "focus_text": "どこが痛む？",
+            "focus_scale": 1.3407590759075907,
+            "hierarchy_kind": "lines",
+            "hierarchy_pass": true,
+            "label_subordinate": true,
+            "label_removed": true,
+            "bottom_mark_removed": true,
+            "width_occupancy": 0.9982142978889986,
+            "block_area_ratio": 0.1190540000190606,
+            "safe_area_pass": true,
+            "fade_contains_text": true,
+            "layout_balance_revision": "centered-organic-v1",
+            "headline_center_y": 337.890625,
+            "paper_profile": "local-curved-veil",
+            "veil_profile": "canonical-bezier-v1",
+            "paper_opacity_floor": 0.8901960784313725,
+            "fade_start": 605,
+            "fade_end": 742,
+            "fade_vertical_tail": 125,
+            "contrast_floor": 4.979150214640286,
+            "line_rects": [
+              {
+                "left": 64,
+                "top": 234,
+                "right": 578.25,
+                "bottom": 326,
+                "width": 514.25
+              },
+              {
+                "left": 64,
+                "top": 320.671875,
+                "right": 582.625,
+                "bottom": 444.671875,
+                "width": 518.625
+              }
+            ],
+            "asset_path": "assets/images/blog/thumb-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
+            "asset_sha256": "d5f364fad990331c5f6549b8bb6c09d3bccfc52e07a1e798f1bfedc34feb59b9",
+            "previews": {
+              "320": {
+                "path": "assets/images/blog/thumb-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b-preview-320.jpg",
+                "sha256": "afd93393d3bd14f793de15ff6d228eaf2840584a0ed3e030924a64a0e9799f61"
+              },
+              "400": {
+                "path": "assets/images/blog/thumb-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b-preview-400.jpg",
+                "sha256": "ab25ab8aa5e597049644bd0b5c0407242460d8e93fabc038d511cfb7a40c556f"
+              }
+            }
+          },
+          "og": {
+            "pass": true,
+            "lines": [
+              "ボクシングの翌日",
+              "どこが痛む？"
+            ],
+            "text_preserved": true,
+            "font_size": 64,
+            "font_size_at_320": 17.066666666666666,
+            "line_count": 2,
+            "line_height": 1.12,
+            "line_balance": 0.9950057925454691,
+            "layout_rule": "golden-wide-v1",
+            "line_font_sizes": [
+              64,
+              85.8085808580858
+            ],
+            "focus_line": 1,
+            "focus_text": "どこが痛む？",
+            "focus_scale": 1.3407590759075907,
+            "hierarchy_kind": "lines",
+            "hierarchy_pass": true,
+            "label_subordinate": true,
+            "label_removed": true,
+            "bottom_mark_removed": true,
+            "width_occupancy": 0.9982142978889986,
+            "block_area_ratio": 0.1275578571632792,
+            "safe_area_pass": true,
+            "fade_contains_text": true,
+            "layout_balance_revision": "centered-organic-v1",
+            "headline_center_y": 314.890625,
+            "paper_profile": "local-curved-veil",
+            "veil_profile": "canonical-bezier-v1",
+            "paper_opacity_floor": 0.8901960784313725,
+            "fade_start": 605,
+            "fade_end": 742,
+            "fade_vertical_tail": 125,
+            "contrast_floor": 4.979150214640286,
+            "line_rects": [
+              {
+                "left": 64,
+                "top": 211,
+                "right": 578.25,
+                "bottom": 303,
+                "width": 514.25
+              },
+              {
+                "left": 64,
+                "top": 297.671875,
+                "right": 582.625,
+                "bottom": 421.671875,
+                "width": 518.625
+              }
+            ],
+            "asset_path": "assets/images/blog/og/og-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
+            "asset_sha256": "1f6dd1ca4e99dd78f6675e30dc29d752a7a085efb278ff190c51f565b1743cbf",
+            "previews": {
+              "320": {
+                "path": "assets/images/blog/og/og-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b-preview-320.jpg",
+                "sha256": "aa371a6e93fd16bbafe85344db218813c6f7402429be86093d4975da9a5672cd"
+              },
+              "400": {
+                "path": "assets/images/blog/og/og-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b-preview-400.jpg",
+                "sha256": "22e27647a152f2d0abe50818c220ce62a6917cbf41f34c7bc47b42021e77d893"
+              }
+            }
+          },
+          "gbp": {
+            "pass": true,
+            "lines": [
+              "ボクシングの翌日",
+              "どこが痛む？"
+            ],
+            "text_preserved": true,
+            "font_size": 61,
+            "font_size_at_320": 16.266666666666666,
+            "line_count": 2,
+            "line_height": 1.12,
+            "line_balance": 0.9862671654333207,
+            "layout_rule": "golden-gbp-v1",
+            "line_font_sizes": [
+              61,
+              82.5082508250825
+            ],
+            "focus_line": 1,
+            "focus_text": "どこが痛む？",
+            "focus_scale": 1.3525942758210245,
+            "hierarchy_kind": "lines",
+            "hierarchy_pass": true,
+            "label_subordinate": true,
+            "label_removed": true,
+            "bottom_mark_removed": true,
+            "width_occupancy": 0.9982506419770395,
+            "block_area_ratio": 0.08351972602073524,
+            "safe_area_pass": true,
+            "fade_contains_text": true,
+            "layout_balance_revision": "centered-organic-v1",
+            "headline_center_y": 432.359375,
+            "paper_profile": "local-curved-veil",
+            "veil_profile": "canonical-bezier-v1",
+            "paper_opacity_floor": 0.9176470588235294,
+            "fade_start": 581,
+            "fade_end": 700,
+            "fade_vertical_tail": 125,
+            "contrast_floor": 5.308677408263676,
+            "line_rects": [
+              {
+                "left": 60,
+                "top": 332,
+                "right": 550.140625,
+                "bottom": 419,
+                "width": 490.140625
+              },
+              {
+                "left": 60,
+                "top": 416.3125,
+                "right": 558.671875,
+                "bottom": 535.3125,
+                "width": 498.671875
+              }
+            ],
+            "asset_path": "assets/images/gbp/gbp-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
+            "asset_sha256": "f49673fbe5f557f62b10bcc5ea53d0508e71868557cf38b71b945f4166fdb7f8",
+            "previews": {
+              "320": {
+                "path": "assets/images/gbp/gbp-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b-preview-320.jpg",
+                "sha256": "e64398ff975b0f45237e6d7752054825db66239e3b189f4a497ea4d1c7cbd02c"
+              },
+              "400": {
+                "path": "assets/images/gbp/gbp-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b-preview-400.jpg",
+                "sha256": "566bf171b39e55c62b1b8484e53460cdc31a9034044c303ffe54cc61d89ef768"
+              }
+            }
+          }
+        }
+      },
+      "visual": {
+        "thumbnail": {
+          "pass": true,
+          "immediately_readable": true,
+          "title_is_primary": true,
+          "whitespace_has_purpose": true,
+          "natural_line_breaks": true,
+          "fade_contains_text": true,
+          "contrast_sufficient": true,
+          "text_not_buried": true,
+          "article_recognizable": true
+        },
+        "og": {
+          "pass": true,
+          "immediately_readable": true,
+          "title_is_primary": true,
+          "whitespace_has_purpose": true,
+          "natural_line_breaks": true,
+          "fade_contains_text": true,
+          "contrast_sufficient": true,
+          "text_not_buried": true,
+          "article_recognizable": true
+        },
+        "gbp": {
+          "pass": true,
+          "immediately_readable": true,
+          "title_is_primary": true,
+          "whitespace_has_purpose": true,
+          "natural_line_breaks": true,
+          "fade_contains_text": true,
+          "contrast_sufficient": true,
+          "text_not_buried": true,
+          "article_recognizable": true
+        }
+      },
+      "art_direction": {
+        "pass": true,
+        "variants": {
+          "thumbnail": {
+            "pass": true,
+            "not_size_only": true,
+            "photo_text_hierarchy_natural": true,
+            "whitespace_meaningful": true,
+            "no_white_board": true,
+            "keyword_hierarchy_present": true,
+            "format_layout_independent": true,
+            "not_generic_template": true,
+            "premium_rev_preserved": true,
+            "inviting_at_list_size": true,
+            "thumbnail_functional": true,
+            "golden_grammar_matches": true,
+            "composition_balanced": true,
+            "fade_integrated": true
+          },
+          "og": {
+            "pass": true,
+            "not_size_only": true,
+            "photo_text_hierarchy_natural": true,
+            "whitespace_meaningful": true,
+            "no_white_board": true,
+            "keyword_hierarchy_present": true,
+            "format_layout_independent": true,
+            "not_generic_template": true,
+            "premium_rev_preserved": true,
+            "inviting_at_list_size": true,
+            "thumbnail_functional": true,
+            "golden_grammar_matches": true,
+            "composition_balanced": true,
+            "fade_integrated": true
+          },
+          "gbp": {
+            "pass": true,
+            "not_size_only": true,
+            "photo_text_hierarchy_natural": true,
+            "whitespace_meaningful": true,
+            "no_white_board": true,
+            "keyword_hierarchy_present": true,
+            "format_layout_independent": true,
+            "not_generic_template": true,
+            "premium_rev_preserved": true,
+            "inviting_at_list_size": true,
+            "thumbnail_functional": true,
+            "golden_grammar_matches": true,
+            "composition_balanced": true,
+            "fade_integrated": true
+          }
+        },
+        "comments": "全形式で、静かな墨色の導入行と大きな暖色キーワードというゴールデン参照の階層を再現している。フェードは写真へ柔らかく溶け、白い掲示板状には見えない。320pxでも人物と見出しが二つの焦点として成立し、GBPも4:3向けに人物を大きく保ったまま左中央へコンパクトに配置されている。"
+      },
+      "golden_reference": {
+        "revision": "approved-typography-20261001-v1",
+        "assets": [
+          {
+            "variant": "wide",
+            "path": "editorial/typography-golden-reference/reference-16x9.png",
+            "sha256": "ad6b5724177e691b6c56a7379b18550615937a4d4c8259f9bb786f73c5690f3e"
+          },
+          {
+            "variant": "gbp",
+            "path": "editorial/typography-golden-reference/reference-gbp-4x3.png",
+            "sha256": "9d60770cbeb79eb12ac9e2ecfa937ca001c5ba23916de51f4196ba8d04648640"
+          },
+          {
+            "variant": "list",
+            "path": "editorial/typography-golden-reference/reference-list-view.png",
+            "sha256": "c1c48d0190179b18a0b1668605672a46d6805ea50bf216734693f5c535525cb7"
+          }
+        ]
+      }
+    },
+    "source_material_scope_pass": true,
+    "generated_customer_allowed_under_policy": true,
+    "generated_customer_role": "customer",
+    "customer_presentation": "female",
+    "image_headline_short": "ボクシングの翌日\nどこが痛む？",
+    "fixed_overlay_layout_confirmed": true,
+    "policy_revision": "editorial-thumbnail-v2.4",
+    "layout_template_id": "rev-column-v24-fixed-overlay-v1",
+    "design_revision": "editorial-thumbnail-v2.6-human-first",
+    "layout_variant": "human-first-v1",
+    "background_source_type": "verified_the_rev_repo_mirror",
+    "content_reference": "drive://1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj/AI_SOURCE_photo-boxing_20260924.jpg",
+    "background_source_drive_file_id": "1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj",
+    "background_origin_video_file_id": "",
+    "background_origin_video_file_name": "AI_SOURCE_photo-boxing_20260924.jpg",
+    "background_frame_position_ratio": null,
+    "background_treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed",
+    "background_source_recorded": true,
+    "background_selection_reason_recorded": true,
+    "image_generation_used": true,
+    "fallback_used": false,
+    "fallback_reason": "",
+    "same_image_as_recent_articles": false,
+    "same_background_as_recent_articles": false,
+    "trainer_photo_reused": false,
+    "background_reuse_relevance_exception": false,
+    "owner_route_b_source_reuse": false,
+    "contextual_verified_facility_source_reuse": {
+      "allowed": false,
+      "policy": null,
+      "errors": [],
+      "source_repeated": false,
+      "scene_repeated": false
+    },
+    "recent_similarity_window": 4,
+    "recent_similarity_check_pass": true,
+    "recent_background_source_ids": [
+      "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+      "drive://1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO/IMG_1310.HEIC",
+      "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+      "assets/images/photo-lobby.jpg",
+      "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+      "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+      "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+      "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+      "drive://1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI/IMG_4387.MOV"
+    ],
+    "recent_reference_guard": {
+      "window": 4,
+      "selection_policy": "relevance-first-recent4-hard-exclusion-v1",
+      "recent_articles": [
+        {
+          "slug": "long-break-strength-training-soreness",
+          "checkedAt": "2026-12-22T01:12:13.115Z",
+          "driveFileId": "1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO",
+          "originVideoFileId": "",
+          "contentReference": "drive://1Pe46Vr5Ku014cS5ofWHLsJox7dSUBqVO/IMG_1310.HEIC",
+          "assetVersion": "reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c",
+          "imageHeadlineShort": "久々の筋トレ\nなぜ痛む？",
+          "customerPresentation": "male",
+          "articleTitle": "久しぶりの筋トレで筋肉痛がひどい。何日で治る？次の1回の重さと回数",
+          "sceneFingerprint": {
+            "scene_type": "exercise",
+            "location_type": "training_area",
+            "human_action": "strength_exercise",
+            "composition_type": "medium_three_quarter_portrait",
+            "visual_role": "training_execution",
+            "article_intent": "training_execution"
+          },
+          "thumbnail": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c.jpg"
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "checkedAt": "2026-12-21T12:18:31.972Z",
+          "driveFileId": "1kvmgNTs9nbmXNOWyQkb_qAmSV83A1OC7",
+          "originVideoFileId": "",
+          "contentReference": "assets/images/photo-lobby.jpg",
+          "assetVersion": "reference-v26-grounded-auto-lobby-20260924-60157f79",
+          "imageHeadlineShort": "筋トレ30分\n意味はある？",
+          "customerPresentation": "female",
+          "articleTitle": "パーソナルトレーニングは30分でも意味がある？60分との選び方",
+          "sceneFingerprint": {
+            "scene_type": "personal_choice",
+            "location_type": "reception",
+            "human_action": "compare_notes",
+            "composition_type": "medium_seated_portrait",
+            "visual_role": "deciding_own_start",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg"
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "checkedAt": "2026-12-19T01:23:44.691Z",
+          "driveFileId": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+          "originVideoFileId": "",
+          "contentReference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
+          "assetVersion": "reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad",
+          "imageHeadlineShort": "冬の運動\n喉の渇きと水分補給",
+          "customerPresentation": "female",
+          "articleTitle": "冬、運動しても喉が渇きにくいのはなぜ？",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "medium_side_portrait",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-winter-exercise-hydration-thirst-reference-v26-grounded-auto-floor-rack-wide-20261119-1d24faad.jpg"
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "checkedAt": "2026-12-16T23:24:12.655Z",
+          "driveFileId": "1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI",
+          "originVideoFileId": "1d3W6u7DVWnvsWGqB0tqurqJMH7VXwRQC",
+          "contentReference": "drive://1Qz9ku6-Yrt6pMIOJnB2QXIUMm5tBnOnI/IMG_4387.MOV",
+          "assetVersion": "reference-v26-grounded-auto-4387-75-f4dfc84c",
+          "imageHeadlineShort": "大掃除の床は\n朝を避けて",
+          "customerPresentation": "male",
+          "articleTitle": "大掃除のぎっくり腰が心配なら、床みがきは朝いちばんに始めない",
+          "sceneFingerprint": {
+            "scene_type": "before_start",
+            "location_type": "training_area",
+            "human_action": "prepare",
+            "composition_type": "wide_full_body",
+            "visual_role": "checking_readiness",
+            "article_intent": "training_start"
+          },
+          "thumbnail": "assets/images/blog/thumb-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg"
+        }
+      ],
+      "selected_content_reference": "drive://1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj/AI_SOURCE_photo-boxing_20260924.jpg",
+      "selected_drive_file_id": "1fyG32t6AbOfRDCnJ-FXLnSpbAu1wRHaj",
+      "avoided_repeat": true,
+      "repeated_due_to_relevance": false,
+      "repeat_distance": null,
+      "required_equipment": []
+    },
+    "template": "rev-column-reference-v2",
+    "render_version": "rev-column-reference-v2.3-hybrid",
+    "generation_model": "gpt-image-hybrid",
+    "qa_model": "gpt-5.6",
+    "qa_method": "automated GPT-5.6 multimodal visual inspection against verified THE REV source plus deterministic V2.4 overlay",
+    "slug": "boxing-muscle-soreness-where",
+    "asset_version": "reference-v26-grounded-auto-boxing-20260924-54b1cd8b",
+    "checked_at": "2026-12-22T22:08:56.348Z",
+    "review_mode": "HYBRID_GENERATED",
+    "realism_qc_version": "v1",
+    "scene_plausibility_version": "the-rev-scene-plausibility-v1",
+    "gbp_image_required": true,
+    "gbp_image_path": "assets/images/gbp/gbp-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
+    "gbp_image_width": 1200,
+    "gbp_image_height": 900,
+    "gbp_image_aspect_ratio": "4:3",
+    "editorial_text_qc": null,
+    "api_usage": {
+      "generation_calls": 1,
+      "qc_calls": 2,
+      "confirmed_cost": null,
+      "calls": [
+        {
+          "sequence": 1,
+          "kind": "generation",
+          "status": "COMPLETED",
+          "at": "2026-12-22T22:07:45.381Z",
+          "confirmed_cost": null,
+          "http_status": 200,
+          "request_id": "req_e32e31a8abca43d9b3f74ddb3e25574f",
+          "response_id": "resp_00480d0c018626bc006b2af4b4316087d0bf1c2b231a27b8a6",
+          "response_status": "completed",
+          "model": "gpt-5.6-sol",
+          "usage": {
+            "input_tokens": 8686,
+            "input_tokens_details": {
+              "cache_write_tokens": 6145,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 6145
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 687,
+            "output_tokens_details": {
+              "reasoning_tokens": 110
+            },
+            "total_tokens": 9373
+          },
+          "image_generation_calls": [
+            {
+              "id": "ig_00480d0c018626bc006b2af4b7687087d0be8908418a2a3d38",
+              "status": "completed",
+              "usage": null
+            }
+          ],
+          "completed_at": "2026-12-22T22:08:11.212Z",
+          "estimated_cost_jpy": null
+        },
+        {
+          "sequence": 2,
+          "kind": "qc",
+          "status": "COMPLETED",
+          "at": "2026-12-22T22:08:13.940Z",
+          "confirmed_cost": null,
+          "http_status": 200,
+          "request_id": "req_61c132d39cd34bfe8f75739f69092130",
+          "response_id": "resp_0fc132c5646b1515006b2af4cf7dd487d0aa2aa1d8ea1fd706",
+          "response_status": "completed",
+          "model": "gpt-5.6-sol",
+          "usage": {
+            "input_tokens": 17535,
+            "input_tokens_details": {
+              "cache_write_tokens": 17532,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 17532
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 2075,
+            "output_tokens_details": {
+              "reasoning_tokens": 1247
+            },
+            "total_tokens": 19610
+          },
+          "image_generation_calls": [],
+          "completed_at": "2026-12-22T22:08:33.432Z",
+          "estimated_cost_jpy": null
+        },
+        {
+          "sequence": 3,
+          "kind": "qc",
+          "status": "COMPLETED",
+          "at": "2026-12-22T22:08:34.996Z",
+          "confirmed_cost": null,
+          "http_status": 200,
+          "request_id": "req_0d13967542b14ccfa8057cf55f2b9556",
+          "response_id": "resp_095812a645c065cc006b2af4e5bf3087d1811d9df490aa6564",
+          "response_status": "completed",
+          "model": "gpt-5.6-sol",
+          "usage": {
+            "input_tokens": 16910,
+            "input_tokens_details": {
+              "cache_write_tokens": 16907,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 16907
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1897,
+            "output_tokens_details": {
+              "reasoning_tokens": 798
+            },
+            "total_tokens": 18807
+          },
+          "image_generation_calls": [],
+          "completed_at": "2026-12-22T22:08:55.342Z",
+          "estimated_cost_jpy": null
+        }
+      ]
+    }
+  },
+  "job_path": "editorial/hybrid-image-jobs/boxing-muscle-soreness-where.json",
+  "updated_at": "2026-12-22T22:08:56.509Z",
+  "asset_version": "reference-v26-grounded-auto-boxing-20260924-54b1cd8b"
+}
