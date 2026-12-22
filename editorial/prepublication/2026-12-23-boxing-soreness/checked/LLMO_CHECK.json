@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-22T22:02:58.413Z",
+  "updating": null,
+  "mode": "warn",
+  "run": "morning",
+  "completed": true,
+  "canon_source": "private",
+  "unresolved_placeholders": [],
+  "pass": true,
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "errors": [],
+  "warnings": [],
+  "facts_used": [
+    "access.parking",
+    "access.station",
+    "address.store",
+    "boxing.first_mitt",
+    "boxing.rental",
+    "cancel.channel",
+    "cancel.deadline",
+    "name.short",
+    "session.posture_check",
+    "trial.boxing_minutes",
+    "trial.price"
+  ]
+}
