@@ -3,7 +3,7 @@
   "status": "ERROR",
   "attempts_total": 1,
   "max_attempts": 1,
-  "last_error": "Source/Scene FAIL: spatial_plausibility. 生成場面は元画像のラック、窓、床、ベンチ配置を十分保持し、男性客1名のダンベルカールも自然に統合されている。トレーナーや未確認器具、医療行為の示唆はない。一方、写真だけでは「久しぶりの筋トレ後の強い筋肉痛」や次回の重量・回数という記事固有性が伝わらず、通常のカール場面に留まる。決定的な不合格理由はGBPで「筋肉痛」という語を分断した改行。",
+  "last_error": "Source/Scene FAIL: spatial_plausibility. ソースの左窓、中央ラック、右ベンチ、黒い床という配置関係を保ち、背景は自然に二次化されている。男性客1名のゴブレットスクワットは接地、荷重、姿勢、照明とも自然で、貼り込み感はない。筋肉痛そのものは写真だけでは特定できないが、心配そうな表情を伴う具体的な筋力トレーニング動作が、久々の運動と次回負荷を扱う記事に十分関連している。",
   "last_qa": {
     "pass": false,
     "thumbnail_typography_visual": {
@@ -30,11 +30,11 @@
         "article_recognizable": true
       },
       "gbp": {
-        "pass": false,
+        "pass": true,
         "immediately_readable": true,
         "title_is_primary": true,
         "whitespace_has_purpose": true,
-        "natural_line_breaks": false,
+        "natural_line_breaks": true,
         "fade_contains_text": true,
         "contrast_sufficient": true,
         "text_not_buried": true,
@@ -42,7 +42,7 @@
       }
     },
     "visual_art_direction": {
-      "pass": false,
+      "pass": true,
       "variants": {
         "thumbnail": {
           "pass": true,
@@ -77,7 +77,7 @@
           "fade_integrated": true
         },
         "gbp": {
-          "pass": false,
+          "pass": true,
           "not_size_only": true,
           "photo_text_hierarchy_natural": true,
           "whitespace_meaningful": true,
@@ -88,21 +88,21 @@
           "premium_rev_preserved": true,
           "inviting_at_list_size": true,
           "thumbnail_functional": true,
-          "golden_grammar_matches": false,
+          "golden_grammar_matches": true,
           "composition_balanced": true,
           "fade_integrated": true
         }
       },
-      "comments": "thumbnailとOGは、暖色の主見出しと黒の補助行、柔らかな写真移行によりゴールデンのワイド文法を概ね満たす。実寸プレビューでも見出しは明瞭だが、左側の余白はやや広く、ゴールデンより情報密度が低い。GBPは独立した縦寄り構成とキーワード強調自体は良好だが、「筋肉痛」を「筋肉／痛の理由」に分断しており、語を途中で切る禁止条件に抵触するため不合格。"
+      "comments": "全形式で、静かな墨色の補助行と大きな暖色キーワードというゴールデン参照の階層を踏襲している。実寸320pxでも「なぜ痛い？」が明確な焦点となり、2行の意味区切りも自然。ワイド版は写真を過度に覆わない柔らかな遷移、GBP版は人物の顔と動作を守る局所的な曲面状ベールになっており、白い看板を貼った印象はない。"
     },
-    "series_consistency": 7,
-    "editorial_quality": 7,
-    "typography_harmony": 7,
-    "negative_space": 7,
-    "photo_treatment": 8,
-    "article_visual_relevance": 5,
-    "main_claim_visualization": 4,
-    "human_subject_prominence": 8,
+    "series_consistency": 9,
+    "editorial_quality": 9,
+    "typography_harmony": 9,
+    "negative_space": 8,
+    "photo_treatment": 9,
+    "article_visual_relevance": 8,
+    "main_claim_visualization": 7,
+    "human_subject_prominence": 9,
     "human_visual_attention_share": 64,
     "face_expression_readable": true,
     "background_secondary_pass": true,
@@ -110,15 +110,15 @@
     "the_rev_anchor_visible": true,
     "customer_presentation_matches_plan": true,
     "article_theme_inferable_without_title": false,
-    "scene_action_has_article_specific_meaning": false,
+    "scene_action_has_article_specific_meaning": true,
     "generic_passive_pose_without_article_reason": false,
-    "rev_environment_consistency": 8,
+    "rev_environment_consistency": 9,
     "brand_space_authenticity": 8,
     "human_environment_integration": 9,
     "perspective_scale_consistency": 9,
     "ground_contact_shadow_consistency": 9,
-    "lighting_consistency": 8,
-    "anatomy_pose_realism": 8,
+    "lighting_consistency": 9,
+    "anatomy_pose_realism": 9,
     "no_cutout_or_sticker_look": true,
     "location_semantics_pass": true,
     "location_behavior_plausible": true,
@@ -126,7 +126,7 @@
     "unsupported_equipment_absent": true,
     "scene_plausible_at_the_rev": true,
     "exercise_pose_plausible": true,
-    "manual_visual_rejection": true,
+    "manual_visual_rejection": false,
     "trainer_present": false,
     "unknown_trainer_present": false,
     "non_customer_people_present": false,
@@ -137,13 +137,13 @@
     "real_the_rev_background_confirmed": true,
     "expected_copy_present": true,
     "copy_legible": true,
-    "headline_line_break_quality": false,
-    "headline_balance_score": 7,
+    "headline_line_break_quality": true,
+    "headline_balance_score": 9,
     "too_promotional": false,
     "gbp_aspect_ratio_pass": true,
     "gbp_safe_area_pass": true,
     "gbp_copy_legible": true,
-    "comments": "Source/Scene FAIL: spatial_plausibility. 生成場面は元画像のラック、窓、床、ベンチ配置を十分保持し、男性客1名のダンベルカールも自然に統合されている。トレーナーや未確認器具、医療行為の示唆はない。一方、写真だけでは「久しぶりの筋トレ後の強い筋肉痛」や次回の重量・回数という記事固有性が伝わらず、通常のカール場面に留まる。決定的な不合格理由はGBPで「筋肉痛」という語を分断した改行。",
+    "comments": "Source/Scene FAIL: spatial_plausibility. ソースの左窓、中央ラック、右ベンチ、黒い床という配置関係を保ち、背景は自然に二次化されている。男性客1名のゴブレットスクワットは接地、荷重、姿勢、照明とも自然で、貼り込み感はない。筋肉痛そのものは写真だけでは特定できないが、心配そうな表情を伴う具体的な筋力トレーニング動作が、久々の運動と次回負荷を扱う記事に十分関連している。",
     "scene_grounding_version": "the-rev-source-scene-v1",
     "scene_grounding": {
       "version": "the-rev-source-scene-v1",
@@ -485,9 +485,10 @@
           },
           {
             "slug": "nara-boxing-ticket-irregular-schedule",
-            "score": 0.16666666666666666,
+            "score": 0.3333333333333333,
             "equal": [
-              "scene_type"
+              "scene_type",
+              "composition_type"
             ],
             "hard_exclusion": false
           },
@@ -554,7 +555,7 @@
             "location_type": "training_area",
             "human_action": "rest",
             "composition_type": "medium_side_portrait",
-            "visual_role": "recovery_time",
+            "visual_role": "checking_readiness",
             "article_intent": "training_start"
           }
         },
@@ -609,7 +610,7 @@
             "scene_type": "recovery_transition",
             "location_type": "training_area",
             "human_action": "rest",
-            "composition_type": "medium_three_quarter_portrait",
+            "composition_type": "medium_seated_portrait",
             "visual_role": "recovery_time",
             "article_intent": "training_start"
           }
@@ -662,11 +663,11 @@
           },
           "thumbnail": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
           "scene_fingerprint": {
-            "scene_type": "recovery_transition",
+            "scene_type": "before_start",
             "location_type": "reception",
-            "human_action": "rest",
+            "human_action": "prepare",
             "composition_type": "medium_seated_portrait",
-            "visual_role": "recovery_time",
+            "visual_role": "safe_first_step",
             "article_intent": "training_start"
           }
         },
@@ -690,9 +691,9 @@
           },
           "thumbnail": "assets/images/blog/thumb-alcohol-strength-training-next-day-reference-v26-grounded-auto-floor-rack-low-20261119-bbe1324c.jpg",
           "scene_fingerprint": {
-            "scene_type": "before_start",
+            "scene_type": "recovery_transition",
             "location_type": "training_area",
-            "human_action": "prepare",
+            "human_action": "rest",
             "composition_type": "wide_full_body",
             "visual_role": "checking_readiness",
             "article_intent": "readiness"
@@ -746,11 +747,11 @@
           },
           "thumbnail": "assets/images/blog/thumb-denba-health-gymnast-mat-the-rev-reference-v26-grounded-auto-denba-20260924-78e24e66-r2.jpg",
           "scene_fingerprint": {
-            "scene_type": "equipment_orientation",
+            "scene_type": "recovery_transition",
             "location_type": "reception",
             "human_action": "observing_real_equipment",
             "composition_type": "medium_side_portrait",
-            "visual_role": "component_relationship",
+            "visual_role": "recovery_time",
             "article_intent": "equipment_explanation"
           }
         },
@@ -805,7 +806,7 @@
             "scene_type": "exercise",
             "location_type": "boxing_area",
             "human_action": "boxing_stance",
-            "composition_type": "medium_three_quarter_portrait",
+            "composition_type": "wide_full_body",
             "visual_role": "safe_first_step",
             "article_intent": "boxing_start"
           }
@@ -839,13 +840,13 @@
           }
         }
       ],
-      "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4",
+      "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-7333e307",
       "asset_hashes": {
         "source": "ffd7aec55d34824335ce907aac1bfcc17abf8315fdb916cb992bcbb638d868b8",
-        "scene": "50c683e295074639cd2ce958cedacf5b20fda6e1a8ffeb6d451d6a6474cc369b",
-        "thumbnail": "f0d2145d114f4ffb960c437acb8f2069c463160e113ce0712fc7d32ed2fd70a1",
-        "og": "636f4faa65a1e9d16b6f949a3411d6eb8cc36c48d87898bb38ef8dbbc23436b5",
-        "gbp": "633f976fe4a85499b62d2e7266337a8cd42edfb714c68e99d20b5f340bca60f4"
+        "scene": "c581035b97f66ad716a86a8d0af472e9ddbd00fe5be85ec4b461310141170c29",
+        "thumbnail": "c0af8c7dd006c29990187096d59ff736c6daf40fc31fb2b8047082e7f44ba2aa",
+        "og": "b81dee19fb7026982c49ecc1969579c871e3b95eae3b10d9233a7cac166ab147",
+        "gbp": "17f6950d84bc19db553c219f8e71cd915f6facca38791dbb5beaeba6751fe09a"
       },
       "observation_method": "independent multimodal inventory observation + deterministic canonical comparison"
     },
@@ -948,9 +949,10 @@
         },
         {
           "slug": "nara-boxing-ticket-irregular-schedule",
-          "score": 0.16666666666666666,
+          "score": 0.3333333333333333,
           "equal": [
-            "scene_type"
+            "scene_type",
+            "composition_type"
           ],
           "hard_exclusion": false
         },
@@ -966,77 +968,77 @@
     },
     "thumbnail_typography_revision": "thumbnail-golden-typography-v1",
     "thumbnail_typography_acceptance": {
-      "pass": false,
+      "pass": true,
       "deterministic": {
         "revision": "thumbnail-golden-typography-v1",
         "slug": "long-break-strength-training-soreness",
-        "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4",
+        "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-7333e307",
         "pass": true,
         "variants": {
           "thumbnail": {
             "pass": true,
             "lines": [
               "久々の筋トレ",
-              "筋肉痛の理由"
+              "なぜ痛い？"
             ],
             "text_preserved": true,
-            "font_size": 66,
-            "font_size_at_320": 17.6,
+            "font_size": 78,
+            "font_size_at_320": 20.8,
             "line_count": 2,
             "line_height": 1.12,
-            "line_balance": 0.7692582543900032,
+            "line_balance": 0.9093155063759711,
             "layout_rule": "golden-wide-v1",
             "line_font_sizes": [
-              85.8085808580858,
-              66
+              78,
+              102.97029702970298
             ],
-            "focus_line": 0,
-            "focus_text": "久々の筋トレ",
-            "focus_scale": 1.3001300130013,
+            "focus_line": 1,
+            "focus_text": "なぜ痛い？",
+            "focus_scale": 1.3201320132013201,
             "hierarchy_kind": "lines",
             "hierarchy_pass": true,
             "label_subordinate": true,
             "label_removed": true,
             "bottom_mark_removed": true,
-            "width_occupancy": 0.9982141805136981,
-            "block_area_ratio": 0.12048583799658741,
+            "width_occupancy": 0.9980043398180901,
+            "block_area_ratio": 0.14138317807581907,
             "safe_area_pass": true,
             "fade_contains_text": true,
             "layout_balance_revision": "centered-organic-v1",
-            "headline_center_y": 337.0078125,
+            "headline_center_y": 337.3359375,
             "paper_profile": "local-curved-veil",
             "veil_profile": "canonical-bezier-v1",
-            "paper_opacity_floor": 0.9176470588235294,
+            "paper_opacity_floor": 0.8862745098039215,
             "fade_start": 605,
             "fade_end": 742,
             "fade_vertical_tail": 125,
-            "contrast_floor": 5.308677408263676,
+            "contrast_floor": 4.933147579685566,
             "line_rects": [
               {
                 "left": 64,
-                "top": 229,
-                "right": 582.75,
-                "bottom": 353,
-                "width": 518.75
+                "top": 214,
+                "right": 536.6875,
+                "bottom": 326,
+                "width": 472.6875
               },
               {
                 "left": 64,
-                "top": 346.109375,
-                "right": 463.96875,
-                "bottom": 441.109375,
-                "width": 399.96875
+                "top": 315.359375,
+                "right": 582.75,
+                "bottom": 463.359375,
+                "width": 518.75
               }
             ],
-            "asset_path": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4.jpg",
-            "asset_sha256": "f0d2145d114f4ffb960c437acb8f2069c463160e113ce0712fc7d32ed2fd70a1",
+            "asset_path": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307.jpg",
+            "asset_sha256": "c0af8c7dd006c29990187096d59ff736c6daf40fc31fb2b8047082e7f44ba2aa",
             "previews": {
               "320": {
-                "path": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4-preview-320.jpg",
-                "sha256": "d80b56cfb0d49d139360f1116df5031b66f92bc3f0f89e9a966b1481a7246308"
+                "path": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307-preview-320.jpg",
+                "sha256": "babf85d606fd3311e9e0cfb618eaa63e88c00d168cf422a8219a59c4deea13c8"
               },
               "400": {
-                "path": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4-preview-400.jpg",
-                "sha256": "e784f67bc810e7e72833058e982a3341b510ed862defa2818a0ec7fbf9e1f66b"
+                "path": "assets/images/blog/thumb-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307-preview-400.jpg",
+                "sha256": "70753d5db6d3899a12b9a541672e229b6b6e6eba4487e8756d0020d70a25e2ee"
               }
             }
           },
@@ -1044,66 +1046,66 @@
             "pass": true,
             "lines": [
               "久々の筋トレ",
-              "筋肉痛の理由"
+              "なぜ痛い？"
             ],
             "text_preserved": true,
-            "font_size": 66,
-            "font_size_at_320": 17.6,
+            "font_size": 78,
+            "font_size_at_320": 20.8,
             "line_count": 2,
             "line_height": 1.12,
-            "line_balance": 0.7692582543900032,
+            "line_balance": 0.9093155063759711,
             "layout_rule": "golden-wide-v1",
             "line_font_sizes": [
-              85.8085808580858,
-              66
+              78,
+              102.97029702970298
             ],
-            "focus_line": 0,
-            "focus_text": "久々の筋トレ",
-            "focus_scale": 1.3001300130013,
+            "focus_line": 1,
+            "focus_text": "なぜ痛い？",
+            "focus_scale": 1.3201320132013201,
             "hierarchy_kind": "lines",
             "hierarchy_pass": true,
             "label_subordinate": true,
             "label_removed": true,
             "bottom_mark_removed": true,
-            "width_occupancy": 0.9982141805136981,
-            "block_area_ratio": 0.12909196928205793,
+            "width_occupancy": 0.9980043398180901,
+            "block_area_ratio": 0.15148197650980616,
             "safe_area_pass": true,
             "fade_contains_text": true,
             "layout_balance_revision": "centered-organic-v1",
-            "headline_center_y": 315.0078125,
+            "headline_center_y": 315.3359375,
             "paper_profile": "local-curved-veil",
             "veil_profile": "canonical-bezier-v1",
-            "paper_opacity_floor": 0.9176470588235294,
+            "paper_opacity_floor": 0.8862745098039215,
             "fade_start": 605,
             "fade_end": 742,
             "fade_vertical_tail": 125,
-            "contrast_floor": 5.308677408263676,
+            "contrast_floor": 4.933147579685566,
             "line_rects": [
               {
                 "left": 64,
-                "top": 207,
-                "right": 582.75,
-                "bottom": 331,
-                "width": 518.75
+                "top": 192,
+                "right": 536.6875,
+                "bottom": 304,
+                "width": 472.6875
               },
               {
                 "left": 64,
-                "top": 324.109375,
-                "right": 463.96875,
-                "bottom": 419.109375,
-                "width": 399.96875
+                "top": 293.359375,
+                "right": 582.75,
+                "bottom": 441.359375,
+                "width": 518.75
               }
             ],
-            "asset_path": "assets/images/blog/og/og-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4.jpg",
-            "asset_sha256": "636f4faa65a1e9d16b6f949a3411d6eb8cc36c48d87898bb38ef8dbbc23436b5",
+            "asset_path": "assets/images/blog/og/og-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307.jpg",
+            "asset_sha256": "b81dee19fb7026982c49ecc1969579c871e3b95eae3b10d9233a7cac166ab147",
             "previews": {
               "320": {
-                "path": "assets/images/blog/og/og-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4-preview-320.jpg",
-                "sha256": "ee941dc77d703eddc0d57050c33f2db4acfb727d5fb57224975eface82c41d54"
+                "path": "assets/images/blog/og/og-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307-preview-320.jpg",
+                "sha256": "087e1e71e8aabd09c3304923c5df80203ddbf8d527ad1d74799c25f0eb001bf8"
               },
               "400": {
-                "path": "assets/images/blog/og/og-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4-preview-400.jpg",
-                "sha256": "a8257a8ddeac8a103262de5f2ab2c4e3fa0b8e635db2a61c496cf5450c0b7309"
+                "path": "assets/images/blog/og/og-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307-preview-400.jpg",
+                "sha256": "e9c4f5d6f802cc9959f2d9aefcda36ed0609f6aa57303460e62ddb956259bf12"
               }
             }
           },
@@ -1111,75 +1113,66 @@
             "pass": true,
             "lines": [
               "久々の筋トレ",
-              "筋肉",
-              "痛の理由"
+              "なぜ痛い？"
             ],
             "text_preserved": true,
-            "font_size": 68,
-            "font_size_at_320": 18.133333333333333,
-            "line_count": 3,
+            "font_size": 67,
+            "font_size_at_320": 17.866666666666667,
+            "line_count": 2,
             "line_height": 1.12,
-            "line_balance": 0.547204024529995,
+            "line_balance": 0.9232803672779165,
             "layout_rule": "golden-gbp-v1",
             "line_font_sizes": [
-              68,
-              112,
-              76.16000000000001
+              67,
+              87.12871287128714
             ],
             "focus_line": 1,
-            "focus_text": "筋肉",
-            "focus_scale": 1.6470588235294117,
+            "focus_text": "なぜ痛い？",
+            "focus_scale": 1.3004285503177184,
             "hierarchy_kind": "lines",
             "hierarchy_pass": true,
             "label_subordinate": true,
             "label_removed": true,
             "bottom_mark_removed": true,
-            "width_occupancy": 0.9350009710138494,
-            "block_area_ratio": 0.12451529134821009,
+            "width_occupancy": 0.9977995679359195,
+            "block_area_ratio": 0.07829781713738825,
             "safe_area_pass": true,
             "fade_contains_text": true,
             "layout_balance_revision": "centered-organic-v1",
-            "headline_center_y": 432.4375,
+            "headline_center_y": 432.3046875,
             "paper_profile": "local-curved-veil",
             "veil_profile": "canonical-bezier-v1",
-            "paper_opacity_floor": 0.9215686274509803,
-            "fade_start": 495,
-            "fade_end": 614,
+            "paper_opacity_floor": 0.9176470588235294,
+            "fade_start": 521,
+            "fade_end": 640,
             "fade_vertical_tail": 125,
-            "contrast_floor": 5.356830663826178,
+            "contrast_floor": 5.308677408263676,
             "line_rects": [
               {
                 "left": 60,
-                "top": 258,
-                "right": 472.09375,
-                "bottom": 355,
-                "width": 412.09375
+                "top": 325,
+                "right": 466.03125,
+                "bottom": 421,
+                "width": 406.03125
               },
               {
                 "left": 60,
-                "top": 347.15625,
-                "right": 285.375,
-                "bottom": 508.15625,
-                "width": 225.375
-              },
-              {
-                "left": 60,
-                "top": 497.59375,
-                "right": 367.359375,
-                "bottom": 607.59375,
-                "width": 307.359375
+                "top": 417.03125,
+                "right": 498.90625,
+                "bottom": 542.03125,
+                "width": 438.90625
               }
             ],
-            "asset_path": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4.jpg",
-            "asset_sha256": "633f976fe4a85499b62d2e7266337a8cd42edfb714c68e99d20b5f340bca60f4",
+            "asset_path": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307.jpg",
+            "asset_sha256": "17f6950d84bc19db553c219f8e71cd915f6facca38791dbb5beaeba6751fe09a",
             "previews": {
               "320": {
-                "path": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4-preview-320.jpg",
-                "sha256": "71967816eb906b749da83f196ce7d8112a1fafe70be99f0c04e7969d5746f283"
+                "path": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307-preview-320.jpg",
+                "sha256": "881045648a79f9c58e5eff30201625861235ee8511c1b6cef625dba0f94ddb2d"
               },
               "400": {
-                "path": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4-preview-400.jpg",
-                "sha256": "0c106b45ec38d3fb040d163a68e454f43fe9970ed3960be3b5339caf31079a6f"
+                "path": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307-preview-400.jpg",
+                "sha256": "4dda579079f11d91843c64a7bf3a784094a6799b2bd14705e8dc2531ae24e877"
               }
             }
           }
@@ -1209,11 +1202,11 @@
           "article_recognizable": true
         },
         "gbp": {
-          "pass": false,
+          "pass": true,
           "immediately_readable": true,
           "title_is_primary": true,
           "whitespace_has_purpose": true,
-          "natural_line_breaks": false,
+          "natural_line_breaks": true,
           "fade_contains_text": true,
           "contrast_sufficient": true,
           "text_not_buried": true,
@@ -1221,7 +1214,7 @@
         }
       },
       "art_direction": {
-        "pass": false,
+        "pass": true,
         "variants": {
           "thumbnail": {
             "pass": true,
@@ -1256,7 +1249,7 @@
             "fade_integrated": true
           },
           "gbp": {
-            "pass": false,
+            "pass": true,
             "not_size_only": true,
             "photo_text_hierarchy_natural": true,
             "whitespace_meaningful": true,
@@ -1267,12 +1260,12 @@
             "premium_rev_preserved": true,
             "inviting_at_list_size": true,
             "thumbnail_functional": true,
-            "golden_grammar_matches": false,
+            "golden_grammar_matches": true,
             "composition_balanced": true,
             "fade_integrated": true
           }
         },
-        "comments": "thumbnailとOGは、暖色の主見出しと黒の補助行、柔らかな写真移行によりゴールデンのワイド文法を概ね満たす。実寸プレビューでも見出しは明瞭だが、左側の余白はやや広く、ゴールデンより情報密度が低い。GBPは独立した縦寄り構成とキーワード強調自体は良好だが、「筋肉痛」を「筋肉／痛の理由」に分断しており、語を途中で切る禁止条件に抵触するため不合格。"
+        "comments": "全形式で、静かな墨色の補助行と大きな暖色キーワードというゴールデン参照の階層を踏襲している。実寸320pxでも「なぜ痛い？」が明確な焦点となり、2行の意味区切りも自然。ワイド版は写真を過度に覆わない柔らかな遷移、GBP版は人物の顔と動作を守る局所的な曲面状ベールになっており、白い看板を貼った印象はない。"
       },
       "golden_reference": {
         "revision": "approved-typography-20261001-v1",
@@ -1299,7 +1292,7 @@
     "generated_customer_allowed_under_policy": true,
     "generated_customer_role": "customer",
     "customer_presentation": "male",
-    "image_headline_short": "久々の筋トレ\n筋肉痛の理由",
+    "image_headline_short": "久々の筋トレ\nなぜ痛い？",
     "fixed_overlay_layout_confirmed": true,
     "policy_revision": "editorial-thumbnail-v2.4",
     "layout_template_id": "rev-column-v24-fixed-overlay-v1",
@@ -1440,13 +1433,13 @@
     "qa_model": "gpt-5.6",
     "qa_method": "automated GPT-5.6 multimodal visual inspection against verified THE REV source plus deterministic V2.4 overlay",
     "slug": "long-break-strength-training-soreness",
-    "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4",
-    "checked_at": "2026-12-22T01:03:13.513Z",
+    "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-7333e307",
+    "checked_at": "2026-12-22T01:07:54.578Z",
     "review_mode": "HYBRID_GENERATED",
     "realism_qc_version": "v1",
     "scene_plausibility_version": "the-rev-scene-plausibility-v1",
     "gbp_image_required": true,
-    "gbp_image_path": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4.jpg",
+    "gbp_image_path": "assets/images/gbp/gbp-long-break-strength-training-soreness-reference-v26-grounded-auto-floor-rack-low-20261119-7333e307.jpg",
     "gbp_image_width": 1200,
     "gbp_image_height": 900,
     "gbp_image_aspect_ratio": "4:3",
@@ -1460,48 +1453,48 @@
           "sequence": 1,
           "kind": "generation",
           "status": "COMPLETED",
-          "at": "2026-12-22T01:01:39.256Z",
+          "at": "2026-12-22T01:06:35.359Z",
           "confirmed_cost": null,
           "http_status": 200,
-          "request_id": "req_ca7a08b426cb4d308b3187468ac17e2e",
-          "response_id": "resp_00e82c952c19c6fa006b29cbf534a087d09bfc8de3f991113f",
+          "request_id": "req_1c14887c64054b20ae05cadbc79eec1f",
+          "response_id": "resp_039902239792bd1b006b29cd1d3ab087d29a7d6f56eeca4791",
           "response_status": "completed",
           "model": "gpt-5.6-sol",
           "usage": {
-            "input_tokens": 9745,
+            "input_tokens": 9565,
             "input_tokens_details": {
-              "cache_write_tokens": 6888,
+              "cache_write_tokens": 6887,
               "cache_write_tokens_details": {
                 "ttl_12h_tokens": 0,
-                "ttl_30m_tokens": 6888
+                "ttl_30m_tokens": 6887
               },
               "cached_tokens": 0
             },
-            "output_tokens": 1003,
+            "output_tokens": 824,
             "output_tokens_details": {
-              "reasoning_tokens": 395
+              "reasoning_tokens": 254
             },
-            "total_tokens": 10748
+            "total_tokens": 10389
           },
           "image_generation_calls": [
             {
-              "id": "ig_00e82c952c19c6fa006b29cbfa37a087d094cb31b742834ba0",
+              "id": "ig_039902239792bd1b006b29cd214b0887d28b7cba9fda01f2ef",
               "status": "completed",
               "usage": null
             }
           ],
-          "completed_at": "2026-12-22T01:02:11.266Z",
+          "completed_at": "2026-12-22T01:07:05.012Z",
           "estimated_cost_jpy": null
         },
         {
           "sequence": 2,
           "kind": "qc",
           "status": "COMPLETED",
-          "at": "2026-12-22T01:02:14.445Z",
+          "at": "2026-12-22T01:07:10.487Z",
           "confirmed_cost": null,
           "http_status": 200,
-          "request_id": "req_8a3f53660b1a4c4fa20ce0868e897b0b",
-          "response_id": "resp_0ed26079844ef01d006b29cc18e7c487d1818dc9ea60b4eb68",
+          "request_id": "req_bf07404148db46d6a3b8e228cf0bc92c",
+          "response_id": "resp_014521e05255b3bc006b29cd3fe07c87d28f7e33fb271c26f0",
           "response_status": "completed",
           "model": "gpt-5.6-sol",
           "usage": {
@@ -1514,51 +1507,51 @@
               },
               "cached_tokens": 0
             },
-            "output_tokens": 2946,
+            "output_tokens": 2325,
             "output_tokens_details": {
-              "reasoning_tokens": 2039
+              "reasoning_tokens": 1421
             },
-            "total_tokens": 20981
+            "total_tokens": 20360
           },
           "image_generation_calls": [],
-          "completed_at": "2026-12-22T01:02:43.207Z",
+          "completed_at": "2026-12-22T01:07:29.860Z",
           "estimated_cost_jpy": null
         },
         {
           "sequence": 3,
           "kind": "qc",
           "status": "COMPLETED",
-          "at": "2026-12-22T01:02:44.602Z",
+          "at": "2026-12-22T01:07:31.119Z",
           "confirmed_cost": null,
           "http_status": 200,
-          "request_id": "req_611c0dc51d0c4a7db7f28108ed338019",
-          "response_id": "resp_05988e564500eb92006b29cc36aa0087d0950af8bf9917a0e2",
+          "request_id": "req_096a58004837407bba193b801569afff",
+          "response_id": "resp_0b4e03ffd8301852006b29cd549d3087d299bff317836daf27",
           "response_status": "completed",
           "model": "gpt-5.6-sol",
           "usage": {
-            "input_tokens": 17587,
+            "input_tokens": 17586,
             "input_tokens_details": {
-              "cache_write_tokens": 17584,
+              "cache_write_tokens": 17583,
               "cache_write_tokens_details": {
                 "ttl_12h_tokens": 0,
-                "ttl_30m_tokens": 17584
+                "ttl_30m_tokens": 17583
               },
               "cached_tokens": 0
             },
-            "output_tokens": 2648,
+            "output_tokens": 2256,
             "output_tokens_details": {
-              "reasoning_tokens": 1506
+              "reasoning_tokens": 1139
             },
-            "total_tokens": 20235
+            "total_tokens": 19842
           },
           "image_generation_calls": [],
-          "completed_at": "2026-12-22T01:03:12.471Z",
+          "completed_at": "2026-12-22T01:07:53.455Z",
           "estimated_cost_jpy": null
         }
       ]
     }
   },
   "job_path": "editorial/hybrid-image-jobs/long-break-strength-training-soreness.json",
-  "updated_at": "2026-12-22T01:03:13.679Z",
-  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4"
+  "updated_at": "2026-12-22T01:07:54.704Z",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-7333e307"
 }
