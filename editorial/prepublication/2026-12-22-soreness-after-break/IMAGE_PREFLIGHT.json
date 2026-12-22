@@ -4,7 +4,7 @@
   "strict": true,
   "no_api_calls": true,
   "source_id": "the-rev-floor-rack-low-20261119",
-  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-7333e307",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c",
   "customer_presentation": "male",
   "scene": "exercise / training_area / strength_exercise / medium_three_quarter_portrait",
   "history_compared": 12,
@@ -28,7 +28,14 @@
     {
       "n": 2,
       "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-7333e307",
-      "change": "見出しを『久々の筋トレ／なぜ痛い？』に変更（2行目を5字にしてGBPの幅でも割れないように）。生成回数の上限3回は新しい版でも通算で数える（これが2回目）"
+      "change": "見出しを『久々の筋トレ／なぜ痛い？』に変更（2行目を5字にしてGBPの幅でも割れないように）。生成回数の上限3回は新しい版でも通算で数える（これが2回目）",
+      "result": "REJECTED",
+      "cause": "場面の空間の整合（spatial_plausibility）で不合格。生成側でゴブレットスクワットの重りを持たせたため、元写真に無い器具（unknown_equipment・medical_device と判定）が増え、器具が動いた（equipment_relocated）と見なされた。見出し『なぜ痛い？』の文字組みは全形式で合格"
+    },
+    {
+      "n": 3,
+      "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-64ab0a6c",
+      "change": "画像ジョブの場面指示に『手に何も持たない自重スクワット（下ろす途中）・器具は動かさない・中景の人物』を追加。見出しは『久々の筋トレ／なぜ痛む？』（版を新しくするための最小の言い換え）。上限3回の最後"
     }
   ]
 }
