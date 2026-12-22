@@ -37,7 +37,9 @@ jobs:
           git config user.name "column-auto-merge"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin "$GITHUB_REF"
-          echo "BASE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          # $GITHUB_ENV の値は次のステップからしか読めないので、このステップではシェル変数を使う（2026-12-17 の BASE unbound variable の修正）。
+          BASE="$(git rev-parse HEAD)"
+          echo "BASE=$BASE" >> "$GITHUB_ENV"
           git merge --no-ff --no-edit "$GITHUB_SHA"
           # 検査コードを実行する前に、原稿と画像ジョブ以外が変わっていないことを確かめる。
           git diff --quiet "$BASE" HEAD -- . ':(exclude)editorial/prepublication' ':(exclude)editorial/hybrid-image-jobs' \
