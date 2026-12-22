@@ -4,7 +4,7 @@
   "strict": true,
   "no_api_calls": true,
   "source_id": "the-rev-floor-rack-low-20261119",
-  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-7333e307",
   "customer_presentation": "male",
   "scene": "exercise / training_area / strength_exercise / medium_three_quarter_portrait",
   "history_compared": 12,
@@ -17,5 +17,18 @@
   ],
   "note": "RULEBOOK §12 の落とし穴を確認: 統合待ち4本の背景は floor-rack-wide・reception-denba・oxyroom・evolgear で、今回選ばれた floor-rack-low（IMG1310）はどれとも別の素材。ただし 12/19公開・#368 の floor-rack-wide（IMG1312）と同じトレーニング床を別の角度で撮った素材。場面は直近と違う『軽い重さで動く（strength_exercise）』。題名を「筋トレ…回数」にしたのは、検索の言い回し（久しぶりの筋トレ 筋肉痛／重量）に合わせたためで、結果として場面の分類が training_execution になり、直近12本と重ならない場面が選べた。validate-hybrid-image-jobs.mjs 合格。生成0回",
   "errors": [],
-  "warnings": []
+  "warnings": [],
+  "attempts": [
+    {
+      "n": 1,
+      "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-05de10d4",
+      "result": "REJECTED",
+      "cause": "GBP画像（4:3）で見出し2行目『筋肉痛の理由』が幅に入らず『筋肉／痛の理由』と語の途中で改行された（決定的な理由）。場面はダンベルカールで記事らしさが弱いとの指摘もあり"
+    },
+    {
+      "n": 2,
+      "asset_version": "reference-v26-grounded-auto-floor-rack-low-20261119-7333e307",
+      "change": "見出しを『久々の筋トレ／なぜ痛い？』に変更（2行目を5字にしてGBPの幅でも割れないように）。生成回数の上限3回は新しい版でも通算で数える（これが2回目）"
+    }
+  ]
 }
