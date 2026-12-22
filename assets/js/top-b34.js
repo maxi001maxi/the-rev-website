@@ -309,8 +309,14 @@
     });
     var t = 0;
     window.addEventListener('scroll', function () { if (!t) t = requestAnimationFrame(function () { t = 0; onScroll(); }); }, { passive: true });
-    var rt = 0;
-    window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(measure, 120); });
+    var rt = 0, lastW = window.innerWidth;
+    // スマホはスクロール中にアドレスバーが伸び縮みして innerHeight だけが変わる。
+    // 高さの変化で再計測すると .is-scrolly が入り切りして、下のセクションが約780px跳ぶため、幅が変わったときだけ再計測する。
+    window.addEventListener('resize', function () {
+      if (window.innerWidth === lastW) return;
+      lastW = window.innerWidth;
+      clearTimeout(rt); rt = setTimeout(measure, 120);
+    });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
     window.addEventListener('load', measure);
     measure();
