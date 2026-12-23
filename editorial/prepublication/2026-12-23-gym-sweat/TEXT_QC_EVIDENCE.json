@@ -42,5 +42,16 @@
   "owner_draft_decision": {
     "date": "2026-12-23",
     "note": "74点（合格80未満）のまま、店長の指示で管理画面の下書きに投入。NOT_PUBLISHED"
+  },
+  "text_recheck_after_owner_edit": {
+    "date": "2026-12-23",
+    "change": "店長の指示で本文の一文を削除",
+    "reviewer": "別の Opus サブエージェント（文章のみ）",
+    "pass": true,
+    "source_unverified": false,
+    "issues": [],
+    "total_of_85": 62,
+    "body_sha256": "b27bad7d0824e96c3000464f1b1d8613e2278bd8590c13959db6d1ddce0153d7",
+    "evidence_sha256": "4f18428eed54b2bd900606fa4e46dde9d3faf21451d436822e0eef3ec987ad43"
   }
 }
