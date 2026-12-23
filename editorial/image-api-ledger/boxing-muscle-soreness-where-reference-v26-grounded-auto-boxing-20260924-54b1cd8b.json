@@ -1,0 +1,231 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "boxing-muscle-soreness-where",
+  "asset_version": "reference-v26-grounded-auto-boxing-20260924-54b1cd8b",
+  "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-boxing-20260924",
+    "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+    "scene_type": "before_start",
+    "location_type": "boxing_area",
+    "human_action": "boxing_stance",
+    "composition_type": "medium_side_portrait",
+    "visual_role": "safe_first_step",
+    "article_intent": "boxing_start",
+    "required_equipment": [],
+    "subject_zone": "boxing_area",
+    "article_specific_directive": "",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.8333333333333334,
+      "matches": [
+        {
+          "slug": "long-break-strength-training-soreness",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0.16666666666666666,
+          "equal": [
+            "scene_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-boxing-ticket-irregular-schedule",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "ボクシングの翌日\nどこが痛む？",
+  "thumbnail": "assets/images/blog/thumb-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
+  "og": "assets/images/blog/og/og-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
+  "gbp": "assets/images/gbp/gbp-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-54b1cd8b.jpg",
+  "contract_sha256": "c089699ee88e6a3c94305e68148f8c51961f9c466647411313ceef04d88bd2df",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "COMPLETED",
+      "at": "2026-12-22T22:07:45.381Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_e32e31a8abca43d9b3f74ddb3e25574f",
+      "response_id": "resp_00480d0c018626bc006b2af4b4316087d0bf1c2b231a27b8a6",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 8686,
+        "input_tokens_details": {
+          "cache_write_tokens": 6145,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6145
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 687,
+        "output_tokens_details": {
+          "reasoning_tokens": 110
+        },
+        "total_tokens": 9373
+      },
+      "image_generation_calls": [
+        {
+          "id": "ig_00480d0c018626bc006b2af4b7687087d0be8908418a2a3d38",
+          "status": "completed",
+          "usage": null
+        }
+      ],
+      "completed_at": "2026-12-22T22:08:11.212Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 2,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-22T22:08:13.940Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_61c132d39cd34bfe8f75739f69092130",
+      "response_id": "resp_0fc132c5646b1515006b2af4cf7dd487d0aa2aa1d8ea1fd706",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 17535,
+        "input_tokens_details": {
+          "cache_write_tokens": 17532,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 17532
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2075,
+        "output_tokens_details": {
+          "reasoning_tokens": 1247
+        },
+        "total_tokens": 19610
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-22T22:08:33.432Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 3,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-22T22:08:34.996Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_0d13967542b14ccfa8057cf55f2b9556",
+      "response_id": "resp_095812a645c065cc006b2af4e5bf3087d1811d9df490aa6564",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 16910,
+        "input_tokens_details": {
+          "cache_write_tokens": 16907,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 16907
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1897,
+        "output_tokens_details": {
+          "reasoning_tokens": 798
+        },
+        "total_tokens": 18807
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-22T22:08:55.342Z",
+      "estimated_cost_jpy": null
+    }
+  ],
+  "confirmed_cost": null
+}

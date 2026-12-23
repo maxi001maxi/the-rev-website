@@ -1,0 +1,206 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "boxing-muscle-soreness-where",
+  "asset_version": "reference-v26-grounded-auto-boxing-20260924-c50c1ef0",
+  "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-boxing-20260924",
+    "source_sha256": "004fb1a4d56c8d5bae7ee09c77dd12674047107e5c006de5550d66f586452090",
+    "scene_type": "recovery_transition",
+    "location_type": "boxing_area",
+    "human_action": "rest",
+    "composition_type": "medium_three_quarter_portrait",
+    "visual_role": "recovery_time",
+    "article_intent": "boxing_start",
+    "required_equipment": [],
+    "subject_zone": "boxing_area",
+    "article_specific_directive": "AFTER A BOXING SESSION (article: which muscles get sore the day after boxing / mitt practice - upper back around the shoulder blades, shoulders, sides, calves): one adult female customer stands calmly in the verified boxing area after practice. Her boxing gloves are off and held loosely together in one hand at her side. With her other hand she reaches over the opposite shoulder and lightly touches her upper back near the shoulder blade, head turned slightly toward that shoulder, with a mild, knowing expression of ordinary muscle soreness - relaxed and a little amused, NOT pain, injury or distress. Medium three-quarter portrait framed from the hips up, customer dominant at roughly 60-70% of visual attention, face clearly readable at small card size. Keep the exact source room geometry, walls, window, beams and floor; add no equipment, no mitt holder, no punching bag, no trainer or staff, no smartphone, no tape, bandage, ice pack or any medical item. Natural shallow depth-of-field on the verified background.",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.5,
+      "matches": [
+        {
+          "slug": "long-break-strength-training-soreness",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.3333333333333333,
+          "equal": [
+            "human_action",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0.16666666666666666,
+          "equal": [
+            "human_action"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "nara-boxing-ticket-irregular-schedule",
+          "score": 0.5,
+          "equal": [
+            "location_type",
+            "composition_type",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "ボクシングの翌日\nどこが痛む？",
+  "thumbnail": "assets/images/blog/thumb-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-c50c1ef0.jpg",
+  "og": "assets/images/blog/og/og-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-c50c1ef0.jpg",
+  "gbp": "assets/images/gbp/gbp-boxing-muscle-soreness-where-reference-v26-grounded-auto-boxing-20260924-c50c1ef0.jpg",
+  "contract_sha256": "c04d43151c76f0e8afb0916aa90df487aad2628660cd87c87492ed83f5b7751a",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "COMPLETED",
+      "at": "2026-12-22T22:15:00.241Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_f7e53023554045a9807c524d6cc47b22",
+      "response_id": "resp_0c52d0a644f4a5e4006b2af666822087d1b544fc3d25a863fd",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 9124,
+        "input_tokens_details": {
+          "cache_write_tokens": 6497,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6497
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 773,
+        "output_tokens_details": {
+          "reasoning_tokens": 113
+        },
+        "total_tokens": 9897
+      },
+      "image_generation_calls": [
+        {
+          "id": "ig_0c52d0a644f4a5e4006b2af668d9d487d19853490092bf89a8",
+          "status": "completed",
+          "usage": null
+        }
+      ],
+      "completed_at": "2026-12-22T22:15:24.420Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 2,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-22T22:15:27.040Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_e6974fb344c5443794993dd60f29a0df",
+      "response_id": "resp_06a6557e87f920d6006b2af68056d487d1af3724620dce3015",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 17685,
+        "input_tokens_details": {
+          "cache_write_tokens": 17682,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 17682
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2240,
+        "output_tokens_details": {
+          "reasoning_tokens": 1403
+        },
+        "total_tokens": 19925
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-22T22:15:47.905Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 3,
+      "kind": "qc",
+      "status": "FAILED",
+      "at": "2026-12-22T22:15:49.419Z",
+      "confirmed_cost": null,
+      "http_status": 429,
+      "request_id": "req_82648c9d75ea4dd38474922932111b4b",
+      "response_id": null,
+      "response_status": null,
+      "model": "gpt-5.6",
+      "usage": null,
+      "image_generation_calls": [],
+      "completed_at": "2026-12-22T22:15:52.997Z",
+      "estimated_cost_jpy": null
+    }
+  ],
+  "confirmed_cost": null
+}

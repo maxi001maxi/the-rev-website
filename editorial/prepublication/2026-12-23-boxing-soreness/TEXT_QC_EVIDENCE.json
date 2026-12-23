@@ -1,0 +1,63 @@
+{
+ "content_id": "BLOG-20261223-boxing-soreness",
+ "status": "TEXT_QC_PASS_IMAGE_BLOCKED",
+ "checks": {
+  "llmo_facts_match": true,
+  "llmo_no_duplicate_theme": true,
+  "llmo_no_hours_contradiction": true,
+  "llmo_theme_has_basis": true,
+  "llmo_evidence_complete": true,
+  "llmo_answers_in_lead": true
+ },
+ "gate1": {
+  "reviewer": "関所1 テーマ確認（別の Opus サブエージェント）",
+  "result": "条件つき通過"
+ },
+ "final_qc": {
+  "score": 81,
+  "score_before": 69,
+  "round": 1,
+  "publish_ready": false,
+  "text_publish_ready": true,
+  "image_ready": false,
+  "reviewer": "最終品質チェック係（Opus サブエージェント）",
+  "sources_opened": true,
+  "major_rewrite": false,
+  "breakdown": {
+   "読みたくなる・発見": 25,
+   "この店の人らしさ": 11,
+   "冒頭の答え・SEO/LLMO/GEO": 18,
+   "事実と出典": 18,
+   "画像・GBP・ストーリー": 9
+  },
+  "image_note": "候補（生成1回目）は自動審査で不合格（写真だけでは翌日の筋肉痛と分からない）。係も作り直しが必要と判断。2回目はOpenAIの残高切れで未生成",
+  "fixed": [
+   "冒頭を答え（背中・脇腹・肩・ふくらはぎや太もも）＋理由1文に",
+   "3〜7日を理由の節へ",
+   "『体全体で打てていたしるし』を出典の範囲内の言い方に",
+   "研究の1文を『経験の浅い若手の選手は、トップ選手よりも肩の働きが大きかった』に（2群の比較であることに合わせた）",
+   "腕立て伏せの最後のひと押し＝前鋸筋を仕組みの節へ移した（指摘ログ: 仕組みを筋トレにつなげる）",
+   "ストレッチを『働いた向きと反対へゆるめる』にして仕組みと結んだ",
+   "12/22下書きと同じ言い回しを書き換えた",
+   "受診の目安を4行に（厚労省資料の症状を1行に）",
+   "本文を1100字以内に（初心者向け記事へのリンクを店の節へ）",
+   "店の節に『背中か、脇腹か、肩の前か』を追加",
+   "説明文・GBP文・ストーリー文言を冒頭の答えに合わせた"
+  ],
+  "body_sha256": "2ca602cfaa762dd851b795b29be650383165bdd8d06024e13d666cd04a6f63cc"
+ },
+ "publish_ready": false,
+ "reason": "本文・GBP・ストーリー文言は最終品質チェック81点で合格。画像は自動審査で不合格、作り直しはOpenAIの残高切れ（HTTP 429）で止まり、店長の入金待ち。RULEBOOK §6.3-3 により下書きには入れない",
+ "pending": [
+  "OpenAIの残高の追加（店長）",
+  "image-operator-state を消して画像を作り直す（生成3回のうち残り2回。BLOCKED_PROVIDER_CREDITS の手順 §7）",
+  "画像の目視確認・最終品質チェックの画像点の見直し",
+  "CMS下書き投入・NOT_PUBLISHED の読み戻し"
+ ],
+ "scientific_limits": "Dinu & Louis 2020 は男子アマチュア（エリート15人・ジュニア8人）の全力パンチの計測で、筋肉痛は測っていない。Kaur 2014 はリハビリの腕を突き出す運動の筋電図。背中で腕を引き戻す説明は解剖の一般知識",
+ "image_generation_count": {
+  "generated": 1,
+  "blocked_by_credits": 1,
+  "limit": 3
+ }
+}
