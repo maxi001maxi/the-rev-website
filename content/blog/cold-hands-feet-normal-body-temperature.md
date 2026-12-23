@@ -64,7 +64,7 @@ noindex: false
 
 ## 動く習慣を、ここから
 
-新大宮のTHE REV.は、トレーニングで体を動かす時間をつくるジムです。運動から遠ざかっている方も、初回体験（パーソナルトレーニング 60分 3,300円（税込））から始められます。冷え対策とは別の話ですが、館内には酸素ルーム「OXYROOM」とDENBA Healthもあります。
+新大宮のTHE REV.は、トレーニングで体を動かす時間をつくるジムです。運動から遠ざかっている方も、初回体験（パーソナルトレーニング 60分 2,200円（税込））から始められます。冷え対策とは別の話ですが、館内には酸素ルーム「OXYROOM」とDENBA Healthもあります。
 
 **[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_coldhands)**
 

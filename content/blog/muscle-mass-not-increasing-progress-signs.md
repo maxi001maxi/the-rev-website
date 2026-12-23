@@ -20,7 +20,7 @@ keywords:
   - "筋肉量 増えない 筋トレ 意味"
   - "筋トレ 効果 実感"
   - "筋力 向上"
-canonical: "/blog/muscle-mass-not-increasing-progress-signs/"
+canonical: "https://therev-lab.com/blog/muscle-mass-not-increasing-progress-signs/"
 noindex: false
 ---
 
