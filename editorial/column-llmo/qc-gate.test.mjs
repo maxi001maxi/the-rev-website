@@ -14,14 +14,14 @@ function folder(body, qc) {
 }
 const good = (dir) => ({ final_qc: { score: 84, publish_ready: true, reviewer: 'opus-final', sources_opened: true, fixed: ['見出しを直した'], body_sha256: bodySha(dir) } });
 
-test('最終チェックが80点以上・公開可・出典照合済み・本文そのままなら合格', () => {
+test('最終チェックが70点以上・公開可・出典照合済み・本文そのままなら合格', () => {
   assert.deepEqual(gate(folder('本文', good)), []);
 });
 test('最終チェックの記録が無ければ不合格（旧形式の採点だけでは進めない）', () => {
   assert.ok(gate(folder('本文', { scores: { sources_safety_out_of_20: 18 } }))[0].includes('final_qc'));
 });
-test('80点未満・公開不可は不合格', () => {
-  const errs = gate(folder('本文', (d) => ({ final_qc: { ...good(d).final_qc, score: 72, publish_ready: false } })));
+test('70点未満・公開不可は不合格', () => {
+  const errs = gate(folder('本文', (d) => ({ final_qc: { ...good(d).final_qc, score: 69, publish_ready: false } })));
   assert.equal(errs.length, 2);
 });
 test('出典を開いていなければ不合格', () => {

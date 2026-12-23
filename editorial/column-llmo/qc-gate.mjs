@@ -4,14 +4,14 @@
 // 合格: 終了コード0。不合格: 理由を表示して終了コード1。不合格なら下書きに入れない。
 //
 // TEXT_QC_EVIDENCE.json の final_qc に次が必要:
-//   score >= 80、publish_ready === true（店長がそのまま公開ボタンを押せる）、reviewer（書いた本体とは別の係）、
+//   score >= 70、publish_ready === true（事実・安全・出典に未解決の問題がない）、reviewer（書いた本体とは別の係）、
 //   sources_opened === true（出典URLを開いて照合した）、
 //   body_sha256 = 係が合格とした版の ARTICLE.json body_markdown の SHA-256（今の本文と一致 = 合格後に本文を変えていない）
 import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 
-export const FINAL_MIN = 80;
+export const FINAL_MIN = 70; // 2026-12-23 店長指示で 80→70
 
 export function bodySha(dir) {
   const a = JSON.parse(readFileSync(join(dir, 'ARTICLE.json'), 'utf8'));
