@@ -1,0 +1,264 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "パーソナルジム 服装",
+      "period": "2026-12-24",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=パーソナルジム%20服装",
+      "note": "Googleの入力候補"
+    },
+    {
+      "type": "suggest",
+      "query": "ジム 服装 冬",
+      "period": "2026-12-24",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=ジム%20服装%20冬",
+      "note": "Googleの入力候補"
+    },
+    {
+      "type": "suggest",
+      "query": "運動後 寒い",
+      "period": "2026-12-24",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=運動後%20寒い",
+      "note": "Googleの入力候補"
+    },
+    {
+      "type": "suggest",
+      "query": "汗冷え 運動",
+      "period": "2026-12-24",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=汗冷え%20運動",
+      "note": "Googleの入力候補"
+    }
+  ],
+  "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
+  "lead_answer": "冬のパーソナルジムは、この組み合わせで足ります。",
+  "claims": [
+    {
+      "text": "冬のパーソナルジム、服装は？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "半袖に「脱げる1枚」を足す理由",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冬にパーソナルジムへ行くときの服装を、運動に慣れていない人向けにまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "半袖に脱ぎ着できる長袖を足す理由は、体が冷えやすい2つの時間にあります。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冬のパーソナルジムは、この組み合わせで足ります。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "半袖のTシャツ",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "その上に、前を開けられる長袖を1枚",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "ひざを曲げやすい長ズボン",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "行き帰りは、いつものコート",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "大事なのは、長袖を「脱げる1枚」にしておくことです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冬のジムで体が冷えやすいのは、始めたばかりのときと、体を止めたときだからです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "始めの数分は、筋肉がまだ冷えている",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "寒い外を歩いてきた体は、表面だけでなく筋肉も冷えています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21029186/"
+    },
+    {
+      "text": "筋肉は、温まるほど力を出しやすくなります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21029186/"
+    },
+    {
+      "text": "冷えたままだと、しゃがむ・腕を押し出すといった動きがぎこちなくなりがちです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21029186/"
+    },
+    {
+      "text": "だから最初の数分は、長袖を着たままで大丈夫です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "軽いスクワットや肩回しで体がぽかぽかして、うっすら汗ばんできたら脱ぎどき。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "準備の順番は[運動前のストレッチは何分？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/pre-workout-stretching-duration/)にもまとめています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "止まったとたんに寒くなるのは、汗が乾き続けるから",
+      "source": "[一次情報URL] https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf"
+    },
+    {
+      "text": "動いている間、筋肉は熱を出し続けています。",
+      "source": "[一次情報URL] https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf"
+    },
+    {
+      "text": "体はその熱を、汗が乾くときに一緒に外へ逃がしています。",
+      "source": "[一次情報URL] https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf"
+    },
+    {
+      "text": "ところが動きを止めると、熱はあまり作られなくなります。",
+      "source": "[一次情報URL] https://www.shinshu-u.ac.jp/faculty/textiles/db/seeds/descente05_10_tokura.pdf"
+    },
+    {
+      "text": "それなのに、肌や服についた汗は乾き続け、熱を持っていきます。",
+      "source": "[一次情報URL] https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf"
+    },
+    {
+      "text": "運動のあとに「急に寒い」と感じるのは、このずれのせいです。",
+      "source": "[一次情報URL] https://www.shinshu-u.ac.jp/faculty/textiles/db/seeds/descente05_10_tokura.pdf"
+    },
+    {
+      "text": "筋トレで体を止める時間は、セットの合間と、最後のストレッチです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "とくにストレッチは、床で静かに伸ばす時間が続きます。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "長袖は、ここでもう一度はおってください🧥",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "Tシャツは、汗が乾きやすい素材にしておくと、止まったときに肌がひんやりしにくくなります。",
+      "source": "[一次情報URL] https://www.shinshu-u.ac.jp/faculty/textiles/db/seeds/descente05_10_tokura.pdf"
+    },
+    {
+      "text": "靴とタオルは、持ってこなくても大丈夫",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}の場合は、こうなっています。",
+      "source": "[facts.md] name.short"
+    },
+    {
+      "text": "靴：{{fact:visit.shoes}}",
+      "source": "[facts.md] visit.shoes"
+    },
+    {
+      "text": "タオル：{{fact:visit.towel}}",
+      "source": "[facts.md] visit.towel"
+    },
+    {
+      "text": "飲み物：{{fact:visit.water}}",
+      "source": "[facts.md] visit.water"
+    },
+    {
+      "text": "冬に用意するのは、運動着と「脱げる1枚」で足ります。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "汗をかいた服で帰りたくない日は、替えのTシャツを1枚どうぞ。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:visit.shower}}。",
+      "source": "[facts.md] visit.shower"
+    },
+    {
+      "text": "帰りに寄り道する日は[ジムのあとに出かけるときの持ち物](/blog/after-training-shower-changing-the-rev/)も参考にしてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "参考：[Racinais & Oksa「Temperature and neuromuscular function」（2010）](https://pubmed.ncbi.nlm.nih.gov/21029186/)／[環境省「熱中症環境保健マニュアル」体温調節のしくみ](https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf)／[登倉ほか「寒冷下の運動時および運動直後の体温調節反応に与える衣服の影響」](https://www.shinshu-u.ac.jp/faculty/textiles/db/seeds/descente05_10_tokura.pdf)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "新大宮のジムから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:name.short}}は、奈良・新大宮の完全予約制パーソナルジムです。",
+      "source": "[facts.md] name.short"
+    },
+    {
+      "text": "初回体験は、{{fact:service.training}}が{{fact:trial.training_minutes}}で{{fact:trial.price}}です。",
+      "source": "[facts.md] service.training, trial.training_minutes, trial.price"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_winterwear)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:address.store}}／{{fact:access.station}}／{{fact:access.parking}}",
+      "source": "[facts.md] address.store, access.station, access.parking"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "冬のジム",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "何を着る？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冬のジム、何を着ていけばいい？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "冬のパーソナルジムは、半袖のTシャツに、前を開けられる長袖を1枚。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "これで足ります🧥",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体が冷えやすいのは、始めたばかりの数分と、セットの合間や最後のストレッチで体を止めたとき。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "動きを止めると熱はあまり作られないのに、汗は乾き続けて熱を持っていきます。",
+      "source": "[一次情報URL] https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf"
+    },
+    {
+      "text": "長袖は、止まる前にもう一度はおってください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}は、室内用シューズとタオルの貸し出しがあります。",
+      "source": "[facts.md] name.short, visit.shoes, visit.towel"
+    },
+    {
+      "text": "持ってくるのは運動着と「脱げる1枚」で大丈夫です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}
