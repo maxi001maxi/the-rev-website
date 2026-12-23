@@ -239,7 +239,7 @@ body.rev-menu-open .tb-bar{opacity:0;pointer-events:none}
 .g40{height:auto!important}
 .g42{height:auto!important}
 }
-/* ---- 固定バーの上の吹き出し「無料カウンセリング受付中」（スマホのみ・ゆらゆら） ---- */
+/* ---- 固定バーの上の吹き出し「無料見学・相談受付中」（スマホのみ・ゆらゆら） ---- */
 .tb-bar a.rvb1{
   --t:0s; --tail:calc(25vw - 8px); /* 右端から「体験を予約」ボタン中心まで（右余白12px込みで計算） */
   position:absolute; right:12px; bottom:calc(100% + 18px); z-index:1;

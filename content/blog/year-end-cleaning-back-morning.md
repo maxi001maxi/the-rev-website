@@ -62,7 +62,7 @@ noindex: false
 
 かがむ、持ち上げる、立ち上がる。大掃除の動きは、筋トレで練習する動きとよく似ています。自分のかがみ方は自分では見えにくいもの。奈良・新大宮のTHE REV.でも、セッションでは姿勢などのチェックをしています。何を見るのかは[姿勢チェックのコラム](/blog/personal-gym-posture-check/)に、腰に不安がある方が伝えておきたいことは[初回の体調の伝え方](/blog/personal-gym-first-session-pain-health-history/)にまとめています。
 
-初回体験は、パーソナルトレーニングが60分 3,300円（税込）。近鉄「新大宮」駅から徒歩約7分、専用駐車場ありです。
+初回体験は、パーソナルトレーニングが60分 2,200円（税込）。近鉄「新大宮」駅から徒歩約7分、専用駐車場ありです。
 
 **[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_cleaning)**
 
