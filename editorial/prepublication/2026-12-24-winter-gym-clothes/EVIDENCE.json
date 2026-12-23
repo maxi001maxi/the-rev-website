@@ -30,7 +30,7 @@
     }
   ],
   "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
-  "lead_answer": "冬のパーソナルジムは、この組み合わせで足ります。",
+  "lead_answer": "冬のパーソナルジムの服装は、この組み合わせで足ります。",
   "claims": [
     {
       "text": "冬のパーソナルジム、服装は？",
@@ -41,15 +41,15 @@
       "source": "[事実なし]"
     },
     {
-      "text": "冬にパーソナルジムへ行くときの服装を、運動に慣れていない人向けにまとめました。",
+      "text": "冬のパーソナルジムの服装は、半袖Tシャツに前を開けられる長袖を1枚、長ズボンで足ります。",
       "source": "[事実なし]"
     },
     {
-      "text": "半袖に脱ぎ着できる長袖を足す理由は、体が冷えやすい2つの時間にあります。",
+      "text": "長袖を脱ぎ着する理由は、体が冷えやすい「始めの数分」と「止まったとき」にあります。",
       "source": "[事実なし]"
     },
     {
-      "text": "冬のパーソナルジムは、この組み合わせで足ります。",
+      "text": "冬のパーソナルジムの服装は、この組み合わせで足ります。",
       "source": "[事実なし]"
     },
     {
@@ -73,15 +73,15 @@
       "source": "[事実なし]"
     },
     {
-      "text": "冬のジムで体が冷えやすいのは、始めたばかりのときと、体を止めたときだからです。",
+      "text": "冬のジムで体が冷えやすいのは、始めたばかりの数分と、体を止めたときだからです。",
       "source": "[事実なし]"
     },
     {
-      "text": "始めの数分は、筋肉がまだ冷えている",
+      "text": "始めの数分は、長袖を着たまま",
       "source": "[事実なし]"
     },
     {
-      "text": "寒い外を歩いてきた体は、表面だけでなく筋肉も冷えています。",
+      "text": "寒い外から来たばかりの体は、筋肉もまだ温まりきっていません。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21029186/"
     },
     {
@@ -89,7 +89,7 @@
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21029186/"
     },
     {
-      "text": "冷えたままだと、しゃがむ・腕を押し出すといった動きがぎこちなくなりがちです。",
+      "text": "冷えたままだと、スクワットで立ち上がる所や、腕を押し出す所で力が出しにくくなります。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/21029186/"
     },
     {
@@ -101,11 +101,11 @@
       "source": "[事実なし]"
     },
     {
-      "text": "準備の順番は[運動前のストレッチは何分？",
+      "text": "準備運動の順番は[運動前のストレッチは何分？",
       "source": "[事実なし]"
     },
     {
-      "text": "](/blog/pre-workout-stretching-duration/)にもまとめています。",
+      "text": "](/blog/pre-workout-stretching-duration/)にまとめています。",
       "source": "[事実なし]"
     },
     {
@@ -133,23 +133,31 @@
       "source": "[一次情報URL] https://www.shinshu-u.ac.jp/faculty/textiles/db/seeds/descente05_10_tokura.pdf"
     },
     {
-      "text": "筋トレで体を止める時間は、セットの合間と、最後のストレッチです。",
-      "source": "[事実なし]"
-    },
-    {
-      "text": "とくにストレッチは、床で静かに伸ばす時間が続きます。",
-      "source": "[事実なし]"
-    },
-    {
-      "text": "長袖は、ここでもう一度はおってください🧥",
-      "source": "[事実なし]"
-    },
-    {
-      "text": "Tシャツは、汗が乾きやすい素材にしておくと、止まったときに肌がひんやりしにくくなります。",
+      "text": "女性8人が気温16℃の部屋で30分自転車をこいだ実験でも、こぎ終えて座って休むと、どの運動着でも肌の温度が下がっていきました。",
       "source": "[一次情報URL] https://www.shinshu-u.ac.jp/faculty/textiles/db/seeds/descente05_10_tokura.pdf"
     },
     {
-      "text": "靴とタオルは、持ってこなくても大丈夫",
+      "text": "セットの合間と、最後のストレッチの前にはおる",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋トレで体が止まるのは、セットの合間と、終わりのストレッチです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "とくにストレッチは、床に座って太ももやお尻をじっくり伸ばすので、熱がほとんど作られない時間が続きます。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "長袖は、ここでもう一度はおってください🧥 目安は、寒いと感じる前。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "動きを止めたら、すぐです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "シューズとタオルは、貸し出しがあります",
       "source": "[事実なし]"
     },
     {
@@ -157,23 +165,19 @@
       "source": "[facts.md] name.short"
     },
     {
-      "text": "靴：{{fact:visit.shoes}}",
+      "text": "{{fact:visit.shoes}}",
       "source": "[facts.md] visit.shoes"
     },
     {
-      "text": "タオル：{{fact:visit.towel}}",
+      "text": "{{fact:visit.towel}}",
       "source": "[facts.md] visit.towel"
     },
     {
-      "text": "飲み物：{{fact:visit.water}}",
+      "text": "{{fact:visit.water}}",
       "source": "[facts.md] visit.water"
     },
     {
-      "text": "冬に用意するのは、運動着と「脱げる1枚」で足ります。",
-      "source": "[事実なし]"
-    },
-    {
-      "text": "汗をかいた服で帰りたくない日は、替えのTシャツを1枚どうぞ。",
+      "text": "冬に自分で用意するのは、運動着と「脱げる1枚」が中心です。",
       "source": "[事実なし]"
     },
     {
@@ -185,7 +189,15 @@
       "source": "[事実なし]"
     },
     {
-      "text": "参考：[Racinais & Oksa「Temperature and neuromuscular function」（2010）](https://pubmed.ncbi.nlm.nih.gov/21029186/)／[環境省「熱中症環境保健マニュアル」体温調節のしくみ](https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf)／[登倉ほか「寒冷下の運動時および運動直後の体温調節反応に与える衣服の影響」](https://www.shinshu-u.ac.jp/faculty/textiles/db/seeds/descente05_10_tokura.pdf)",
+      "text": "冬の水分のとり方は[冬、運動しても喉が渇きにくいのはなぜ？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/winter-exercise-hydration-thirst/)にまとめています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "参考：[Racinais & Oksa「Temperature and neuromuscular function」（2010）](https://pubmed.ncbi.nlm.nih.gov/21029186/)／[環境省「熱中症環境保健マニュアル」汗が蒸発するときの気化熱](https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf)／[登倉ほか「寒冷下の運動時および運動直後の体温調節反応に与える衣服の影響」](https://www.shinshu-u.ac.jp/faculty/textiles/db/seeds/descente05_10_tokura.pdf)",
       "source": "[事実なし]"
     },
     {
@@ -229,7 +241,7 @@
       "source": "[事実なし]"
     },
     {
-      "text": "冬のパーソナルジムは、半袖のTシャツに、前を開けられる長袖を1枚。",
+      "text": "冬のパーソナルジムの服装は、半袖のTシャツに、前を開けられる長袖を1枚。",
       "source": "[事実なし]"
     },
     {
@@ -245,15 +257,23 @@
       "source": "[一次情報URL] https://www.env.go.jp/chemi/heat_stroke/manual/003-2.pdf"
     },
     {
-      "text": "長袖は、止まる前にもう一度はおってください。",
+      "text": "長袖は、止まったらすぐ、もう一度はおってください。",
       "source": "[事実なし]"
     },
     {
-      "text": "奈良・新大宮の{{fact:name.short}}は、室内用シューズとタオルの貸し出しがあります。",
-      "source": "[facts.md] name.short, visit.shoes, visit.towel"
+      "text": "奈良・新大宮の{{fact:name.short}}では、こうなっています。",
+      "source": "[facts.md] name.short"
     },
     {
-      "text": "持ってくるのは運動着と「脱げる1枚」で大丈夫です。",
+      "text": "・{{fact:visit.shoes}}",
+      "source": "[facts.md] visit.shoes"
+    },
+    {
+      "text": "・{{fact:visit.towel}}",
+      "source": "[facts.md] visit.towel"
+    },
+    {
+      "text": "冬は、運動着に「脱げる1枚」を足して来てください。",
       "source": "[事実なし]"
     },
     {
