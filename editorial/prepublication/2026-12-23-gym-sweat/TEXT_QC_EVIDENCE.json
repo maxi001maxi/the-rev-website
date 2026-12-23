@@ -1,6 +1,6 @@
 {
   "content_id": "BLOG-20261223-gym-sweat",
-  "status": "FINAL_QC_BELOW_80_IMAGE",
+  "status": "DRAFT_INSERTED_BY_OWNER_DECISION",
   "final_qc": {
     "score": 74,
     "publish_ready": false,
@@ -38,5 +38,9 @@
   "image_generation_count": {
     "generated": 1,
     "limit": 3
+  },
+  "owner_draft_decision": {
+    "date": "2026-12-23",
+    "note": "74点（合格80未満）のまま、店長の指示で管理画面の下書きに投入。NOT_PUBLISHED"
   }
 }
