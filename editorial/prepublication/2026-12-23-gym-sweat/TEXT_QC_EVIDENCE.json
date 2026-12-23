@@ -1,0 +1,32 @@
+{
+  "content_id": "BLOG-20261223-gym-sweat",
+  "status": "TEXT_QC_PASS_IMAGE_PENDING",
+  "final_qc": {
+    "score": 66,
+    "score_max": 85,
+    "publish_ready": false,
+    "text_publish_ready": true,
+    "image_ready": false,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）。文章のみ、画像は未採点",
+    "sources_opened": true,
+    "breakdown": {
+      "読みたくなる・発見": 21,
+      "この店の人らしさ": 12,
+      "冒頭の答え・SEO/LLMO/GEO": 14,
+      "事実と出典": 19
+    },
+    "fixed": [
+      "本文の顔の絵文字を🌿に（§5.2）",
+      "GBP文を269字に",
+      "ストーリー白枠の言い回し",
+      "受診の目安の由来を Cleveland Clinic に"
+    ],
+    "remaining": [
+      "題名の『近くのトレーナー』が『近所』とも読める（店長の判断）",
+      "冒頭で『臭いと思われない？』への答えが弱い"
+    ],
+    "body_sha256": "b9741510085fe24ad20a8977656d9d92d1827a730987afe5fdf08bdc5d84331c"
+  },
+  "publish_ready": false,
+  "reason": "画像が未生成。80点には画像が15点中14点以上必要"
+}

@@ -1,0 +1,207 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "汗かき ジム",
+      "period": "2026-12-23",
+      "url": "https://suggestqueries.google.com/complete/search?client=chrome&hl=ja&ie=utf-8&oe=utf-8&q=%E6%B1%97%E3%81%8B%E3%81%8D%20%E3%82%B8%E3%83%A0",
+      "note": "Googleの入力候補"
+    }
+  ],
+  "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
+  "lead_answer": "汗かきでも、パーソナルジムは大丈夫です。",
+  "claims": [
+    {
+      "text": "汗かきでパーソナルジムは迷惑？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "近くのトレーナーが気になる人へ",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "汗かきでトレーナーに臭わないか不安な方へ。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "汗とにおいの関係と、THE REV.で汗が気になる方にしていることをまとめました。",
+      "source": "[店長談 2026-12-23]"
+    },
+    {
+      "text": "汗かきでも、パーソナルジムは大丈夫です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "運動で汗をたくさんかくのは、体を冷やすためのふつうの働きです。",
+      "source": "[一次情報URL] https://medlineplus.gov/sweat.html"
+    },
+    {
+      "text": "それでも、トレーナーが近くに立つと「におっていないかな」と気になりますよね。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "出たばかりの汗は、ほとんどにおわない",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7209930/"
+    },
+    {
+      "text": "汗には体の熱を逃がす役目があります。",
+      "source": "[一次情報URL] https://medlineplus.gov/sweat.html"
+    },
+    {
+      "text": "スクワットを何回か続けて体が熱くなると汗が出るのは、体が温度を調整している合図です。",
+      "source": "[一次情報URL] https://medlineplus.gov/sweat.html"
+    },
+    {
+      "text": "出たばかりの汗は、ほとんどにおいません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7209930/"
+    },
+    {
+      "text": "においは、皮膚にいる菌が汗の成分を分解することで生まれます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7209930/"
+    },
+    {
+      "text": "汗の量が多いほど強くにおう、とも限りません。",
+      "source": "[一次情報URL] https://my.clevelandclinic.org/health/symptoms/17865-body-odor"
+    },
+    {
+      "text": "額から流れる汗を見て、そのまま「きっとにおっている」と決めなくて大丈夫です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:name.short}}では、汗が気になる方にこうしています",
+      "source": "[facts.md] name.short"
+    },
+    {
+      "text": "タオルをこまめに使っていただき、間に休憩を入れます。",
+      "source": "[店長談 2026-12-23]"
+    },
+    {
+      "text": "換気や空調でも調整します。",
+      "source": "[店長談 2026-12-23]"
+    },
+    {
+      "text": "そして「汗をかくのは普通なので、気にしなくていいですよ」とお伝えしています🌿",
+      "source": "[店長談 2026-12-23]"
+    },
+    {
+      "text": "セットの途中でも「汗を拭きたいです」と言ってもらえれば十分です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "汗が目に入ったり、手がすべったりしたまま続けるより、一度止まって拭くほうが、次の一回に集中できます。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "持っていくと気が楽になるもの",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "タオル（持参がおすすめ。",
+      "source": "[一次情報URL] https://therev-lab.com/"
+    },
+    {
+      "text": "貸し出しもあります）",
+      "source": "[一次情報URL] https://therev-lab.com/"
+    },
+    {
+      "text": "替えのTシャツ",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "汗を吸った服を入れる袋",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "シャワーは初回でも使えます。",
+      "source": "[facts.md] visit.shower"
+    },
+    {
+      "text": "帰りに予定がある日は[ジムのあとに出かけるときの持ち物](/blog/after-training-shower-changing-the-rev/)も参考にしてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "人目が気になる方は[完全予約制と貸切の違い](/blog/reservation-only-vs-exclusive-use/)もどうぞ。",
+      "source": "[facts.md] booking.policy"
+    },
+    {
+      "text": "汗の量やにおいが急に変わったと感じるときは、医療機関に相談してください。",
+      "source": "[一次情報URL] https://my.clevelandclinic.org/health/symptoms/17865-body-odor"
+    },
+    {
+      "text": "新大宮で、まず一度",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:name.short}}は、奈良・新大宮の完全予約制パーソナルジムです。",
+      "source": "[facts.md] name.short"
+    },
+    {
+      "text": "汗が気になることは、初回の最初に話してください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "休憩の入れ方を、その場で合わせていきます。",
+      "source": "[店長談 2026-12-23]"
+    },
+    {
+      "text": "初回体験は{{fact:trial.price}}です。",
+      "source": "[facts.md] trial.price"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_gymsweat)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:address.store}}／{{fact:access.station}}",
+      "source": "[facts.md] address.store, access.station"
+    },
+    {
+      "text": "参考：[MedlinePlus「Sweat」](https://medlineplus.gov/sweat.html)／[Natsch & Emter（2020）](https://pmc.ncbi.nlm.nih.gov/articles/PMC7209930/)／[Cleveland Clinic「Body Odor」](https://my.clevelandclinic.org/health/symptoms/17865-body-odor)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "汗のにおい",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "気になる？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "汗かきでも、ジムに行って大丈夫？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "スクワットを何回か続けて、額から汗が流れてきた。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "トレーナーが近くにいると「におっていないかな」と気になりますよね。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "においは、皮膚にいる菌が汗の成分を分解して生まれます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC7209930/"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}では、汗が気になる方にはタオルをこまめに使っていただき、間に休憩を入れます。",
+      "source": "[facts.md] name.short"
+    },
+    {
+      "text": "換気や空調でも調整します💧",
+      "source": "[店長談 2026-12-23]"
+    },
+    {
+      "text": "持っていくと気が楽になるものも、コラムにまとめました。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}
