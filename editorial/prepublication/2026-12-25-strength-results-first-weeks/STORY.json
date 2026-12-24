@@ -1,11 +1,15 @@
 {
-  "headline_lines": ["筋トレの効果", "いつから", "出る？"],
+  "headline_lines": [
+    "筋トレの効果",
+    "いつから",
+    "出る？"
+  ],
   "emphasis": "いつから",
   "white_box": "最初の数週間で伸びるのは、筋肉より「動かし方」📝 だから始めの1か月ほどは、同じ種目を続けて重さと回数を記録してみて。",
   "link_sticker": "筋トレの効果はいつから？",
   "link_status": "PLANNED_NOT_VERIFIED",
   "planned_url": "https://therev-lab.com/blog/strength-training-results-when-first-weeks/?utm_source=instagram&utm_medium=social&utm_campaign=column&utm_content=story_results_20261225",
   "gbp_url": "https://therev-lab.com/blog/strength-training-results-when-first-weeks/?utm_source=google&utm_medium=organic&utm_campaign=column&utm_content=gbp_results_20261225",
-  "image_status": "PENDING_IMAGE_GENERATION",
+  "image_status": "BLOCKED_IMAGE_MAX_ATTEMPTS",
   "note": "公開確認後のみリンク利用。"
 }
