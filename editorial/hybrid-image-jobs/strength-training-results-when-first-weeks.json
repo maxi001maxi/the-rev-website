@@ -9,25 +9,25 @@
   "layout_template_id": "rev-column-v24-fixed-overlay-v1",
   "design_revision": "editorial-thumbnail-v2.6-human-first",
   "layout_variant": "human-first-v1",
-  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-floor-rack-wide-20261119\",\"source_sha256\":\"4a914a8deb3ce7afe096d9a6d74b09b691421a1d590281015cac76a56f5cfb73\",\"scene_type\":\"exercise\",\"location_type\":\"training_area\",\"human_action\":\"strength_exercise\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"movement_progress\",\"article_intent\":\"training_progress\",\"required_equipment\":[],\"subject_zone\":\"training_area\",\"article_specific_directive\":\"\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.8333333333333334,\"matches\":[{\"slug\":\"winter-personal-gym-clothes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"personal-gym-sweat-smell-worry\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"long-break-strength-training-soreness\",\"score\":0.6666666666666666,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"personal-training-30-vs-60-minutes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"winter-exercise-hydration-thirst\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"year-end-cleaning-back-morning\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"night-leg-cramps-winter\",\"score\":0.3333333333333333,\"equal\":[\"location_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"cold-hands-feet-normal-body-temperature\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"stiff-shoulders-2-minute-band-exercise\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"alcohol-strength-training-next-day\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"exercise-immunity-cold-flu-return\",\"score\":0.8333333333333334,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"visual_role\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"denba-health-gymnast-mat-the-rev\",\"score\":0,\"equal\":[],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"4a914a8deb3ce7afe096d9a6d74b09b691421a1d590281015cac76a56f5cfb73\",\"primary_location\":\"training_area\",\"subject_zone\":\"training_area\",\"visible_equipment\":[{\"object\":\"training_rack\",\"zone\":\"training_area\"},{\"object\":\"cable_machine\",\"zone\":\"training_area\"},{\"object\":\"barbell\",\"zone\":\"training_area\"},{\"object\":\"weight_plates\",\"zone\":\"training_area\"},{\"object\":\"training_bench\",\"zone\":\"training_area\"},{\"object\":\"oxygen_room\",\"zone\":\"recovery_area\"}],\"allowed_generated_actions\":[\"prepare\",\"rest\",\"observing_real_equipment\",\"rack_adjustment\",\"cable_operation\",\"barbell_operation\",\"strength_exercise\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"facility_selection\",\"health_before_start\",\"readiness\",\"training_start\",\"training_execution\",\"training_progress\",\"recovery\"],\"verification\":{\"method\":\"owner-supplied JPEG of Drive HEIC + visual inspection by Claude\",\"verified_at\":\"2026-11-19\",\"note\":\"店長が撮影したIMG_1312（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be strength_exercise in training_area; visual role movement_progress.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
+  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-floor-rack-window-20261119\",\"source_sha256\":\"7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db\",\"scene_type\":\"exercise\",\"location_type\":\"training_area\",\"human_action\":\"strength_exercise\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"movement_progress\",\"article_intent\":\"training_progress\",\"required_equipment\":[],\"subject_zone\":\"training_area\",\"article_specific_directive\":\"LEARNING-THE-MOVEMENT FRAMING (article: early strength gains come from learning to coordinate a movement): one beginner customer stands upright and performs a light, controlled standing one-arm cable row at the real cable machine already visible in the source, using a single handle on the existing cable, mid-pull with the elbow drawn back, torso tall and steady, feet hip-width and flat on the floor, calm focused expression. Medium three-quarter portrait, customer dominant at roughly 60-70% of visual attention, face readable at small card size. Not a squat, lunge or floor exercise. Never add, move or enlarge equipment; use only the cable machine where it already stands. Natural hands with five fingers, the cable runs straight from the pulley to the handle. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field.\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.8333333333333334,\"matches\":[{\"slug\":\"winter-personal-gym-clothes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"personal-gym-sweat-smell-worry\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"long-break-strength-training-soreness\",\"score\":0.6666666666666666,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"personal-training-30-vs-60-minutes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"winter-exercise-hydration-thirst\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"year-end-cleaning-back-morning\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"night-leg-cramps-winter\",\"score\":0.3333333333333333,\"equal\":[\"location_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"cold-hands-feet-normal-body-temperature\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"stiff-shoulders-2-minute-band-exercise\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"alcohol-strength-training-next-day\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"exercise-immunity-cold-flu-return\",\"score\":0.8333333333333334,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"visual_role\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"denba-health-gymnast-mat-the-rev\",\"score\":0,\"equal\":[],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db\",\"primary_location\":\"training_area\",\"subject_zone\":\"training_area\",\"visible_equipment\":[{\"object\":\"training_rack\",\"zone\":\"training_area\"},{\"object\":\"cable_machine\",\"zone\":\"training_area\"},{\"object\":\"barbell\",\"zone\":\"training_area\"},{\"object\":\"weight_plates\",\"zone\":\"training_area\"},{\"object\":\"training_bench\",\"zone\":\"training_area\"}],\"allowed_generated_actions\":[\"prepare\",\"rest\",\"observing_real_equipment\",\"rack_adjustment\",\"cable_operation\",\"barbell_operation\",\"strength_exercise\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"facility_selection\",\"health_before_start\",\"readiness\",\"training_start\",\"training_execution\",\"training_progress\",\"recovery\"],\"verification\":{\"method\":\"owner-supplied JPEG of Drive HEIC + visual inspection by Claude\",\"verified_at\":\"2026-11-19\",\"note\":\"店長が撮影したIMG_1311（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be strength_exercise in training_area; visual role movement_progress.\nLEARNING-THE-MOVEMENT FRAMING (article: early strength gains come from learning to coordinate a movement): one beginner customer stands upright and performs a light, controlled standing one-arm cable row at the real cable machine already visible in the source, using a single handle on the existing cable, mid-pull with the elbow drawn back, torso tall and steady, feet hip-width and flat on the floor, calm focused expression. Medium three-quarter portrait, customer dominant at roughly 60-70% of visual attention, face readable at small card size. Not a squat, lunge or floor exercise. Never add, move or enlarge equipment; use only the cable machine where it already stands. Natural hands with five fingers, the cable runs straight from the pulley to the handle. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
   "generated_customer_count": 1,
   "customer_presentation": "female",
-  "generated_scene_path": "assets/images/editorial-generated/strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69-scene.png",
+  "generated_scene_path": "assets/images/editorial-generated/strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d-scene.png",
   "style_references": [
     "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
     "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
   ],
   "render_version": "rev-column-reference-v2.3-hybrid",
   "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
-  "asset_version": "reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69",
-  "thumbnail": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69.jpg",
-  "og_image": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69.jpg",
-  "gbp_image": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69.jpg",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d",
+  "thumbnail": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
+  "og_image": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
+  "gbp_image": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
   "gbp_image_required": true,
   "gbp_image_width": 1200,
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
-  "qa_report_path": "editorial/image-qa/strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69.json",
+  "qa_report_path": "editorial/image-qa/strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.json",
   "generation_model": "gpt-image-hybrid",
   "qa_model": "gpt-5.6-sol-visual-qc",
   "publish_requires_human_approval": true,
@@ -65,20 +65,20 @@
     "scene_plausibility_version": "the-rev-scene-plausibility-v1"
   },
   "background_source": {
-    "drive_file_id": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+    "drive_file_id": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
     "cached_frame_drive_file_id": "",
     "origin_video_file_id": "",
-    "origin_video_file_name": "IMG_1312.HEIC",
+    "origin_video_file_name": "IMG_1311.HEIC",
     "frame_position_ratio": null,
-    "selection_reason": "ラック・ケーブル・バーベル・ベンチが一枚に収まる実景。マシンとフリーウェイトの比較や筋トレ入門の記事に向く。左奥の酸素ルームは背景のみ。",
+    "selection_reason": "ラック全体とベンチを明るい窓際から見る実景。筋トレの入口や器具選びの記事に向く。",
     "treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed"
   },
   "scene_plausibility_version": "the-rev-scene-plausibility-v1",
   "scene_grounding_version": "the-rev-source-scene-v1",
   "scene_plan": {
     "version": "the-rev-source-scene-v1",
-    "source_id": "the-rev-floor-rack-wide-20261119",
-    "source_sha256": "4a914a8deb3ce7afe096d9a6d74b09b691421a1d590281015cac76a56f5cfb73",
+    "source_id": "the-rev-floor-rack-window-20261119",
+    "source_sha256": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
     "scene_type": "exercise",
     "location_type": "training_area",
     "human_action": "strength_exercise",
@@ -87,7 +87,7 @@
     "article_intent": "training_progress",
     "required_equipment": [],
     "subject_zone": "training_area",
-    "article_specific_directive": "",
+    "article_specific_directive": "LEARNING-THE-MOVEMENT FRAMING (article: early strength gains come from learning to coordinate a movement): one beginner customer stands upright and performs a light, controlled standing one-arm cable row at the real cable machine already visible in the source, using a single handle on the existing cable, mid-pull with the elbow drawn back, torso tall and steady, feet hip-width and flat on the floor, calm focused expression. Medium three-quarter portrait, customer dominant at roughly 60-70% of visual attention, face readable at small card size. Not a squat, lunge or floor exercise. Never add, move or enlarge equipment; use only the cable machine where it already stands. Natural hands with five fingers, the cable runs straight from the pulley to the handle. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field.",
     "similarity": {
       "pass": true,
       "window": 12,
@@ -194,7 +194,7 @@
   },
   "source_scene_inventory": {
     "version": "the-rev-source-scene-v1",
-    "source_sha256": "4a914a8deb3ce7afe096d9a6d74b09b691421a1d590281015cac76a56f5cfb73",
+    "source_sha256": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
     "primary_location": "training_area",
     "subject_zone": "training_area",
     "visible_equipment": [
@@ -217,10 +217,6 @@
       {
         "object": "training_bench",
         "zone": "training_area"
-      },
-      {
-        "object": "oxygen_room",
-        "zone": "recovery_area"
       }
     ],
     "allowed_generated_actions": [
@@ -248,7 +244,7 @@
     "verification": {
       "method": "owner-supplied JPEG of Drive HEIC + visual inspection by Claude",
       "verified_at": "2026-11-19",
-      "note": "店長が撮影したIMG_1312（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。"
+      "note": "店長が撮影したIMG_1311（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。"
     }
   },
   "automation": {
@@ -257,8 +253,8 @@
     "production_recovery_version": "v0.8.2",
     "editorial_text_qc": null,
     "source_registry": "editorial/automated-image-sources.json",
-    "selected_source_id": "the-rev-floor-rack-wide-20261119",
-    "source_repo_path": "assets/images/editorial-sources/floor-rack-wide-IMG1312-20261119.jpg",
+    "selected_source_id": "the-rev-floor-rack-window-20261119",
+    "source_repo_path": "assets/images/editorial-sources/floor-rack-window-IMG1311-20261119.jpg",
     "recent_similarity_window": 4,
     "recent_articles": [
       {
