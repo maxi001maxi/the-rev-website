@@ -1,6 +1,6 @@
 {
   "content_id": "BLOG-20261225-strength-results-first-weeks",
-  "status": "STOPPED_IMAGE_MAX_ATTEMPTS",
+  "status": "REVIEW_PASSED_WAITING_DEPLOY_APPROVAL",
   "text_qc": {
     "score": 64,
     "score_max": 85,
@@ -28,12 +28,27 @@
       "出典が古く人数が少ない"
     ]
   },
-  "final_qc": null,
-  "publish_ready": false,
+  "final_qc": {
+    "score": 75,
+    "publish_ready": true,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）。画像込み",
+    "sources_opened": true,
+    "body_sha256": "d7ea8af55817608bb84dd106878264c0b1484633192700258c77714f41bbd96b",
+    "breakdown": {
+      "読みたくなる・発見": 22,
+      "この店の人らしさ": 8,
+      "冒頭の答え・SEO/LLMO/GEO": 16,
+      "事実と出典": 18,
+      "画像・GBP・ストーリー": 11
+    },
+    "sources_note": "PubMedの抄録を開いて照合。論文全文は未確認"
+  },
+  "publish_ready": true,
   "image": {
     "attempts": 3,
     "max": 3,
-    "result": "3回とも自動の画像判定で不合格。上限に達したので停止"
+    "result": "2回目の画像を店長の目視で採用（自動判定は不合格のまま記録）",
+    "owner_instruction": "だから厳しいんだって これで（2026-12-25）"
   },
-  "reason": "画像がそろわないため、画像込みの最終品質チェック（§6.3）と qc-gate（§6.4）に進めない。下書きに入れていない"
+  "reason": "下書き投入は、管理画面の公開判定の変更（PR #382）を本番へ反映する店長の了承待ち"
 }
