@@ -1,0 +1,138 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "strength-training-results-when-first-weeks",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d",
+  "source_sha256": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-floor-rack-window-20261119",
+    "source_sha256": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
+    "scene_type": "exercise",
+    "location_type": "training_area",
+    "human_action": "strength_exercise",
+    "composition_type": "medium_three_quarter_portrait",
+    "visual_role": "movement_progress",
+    "article_intent": "training_progress",
+    "required_equipment": [],
+    "subject_zone": "training_area",
+    "article_specific_directive": "LEARNING-THE-MOVEMENT FRAMING (article: early strength gains come from learning to coordinate a movement): one beginner customer stands upright and performs a light, controlled standing one-arm cable row at the real cable machine already visible in the source, using a single handle on the existing cable, mid-pull with the elbow drawn back, torso tall and steady, feet hip-width and flat on the floor, calm focused expression. Medium three-quarter portrait, customer dominant at roughly 60-70% of visual attention, face readable at small card size. Not a squat, lunge or floor exercise. Never add, move or enlarge equipment; use only the cable machine where it already stands. Natural hands with five fingers, the cable runs straight from the pulley to the handle. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field.",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.8333333333333334,
+      "matches": [
+        {
+          "slug": "winter-personal-gym-clothes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-gym-sweat-smell-worry",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "long-break-strength-training-soreness",
+          "score": 0.6666666666666666,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "筋トレ効果\nいつから？",
+  "thumbnail": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
+  "og": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
+  "gbp": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
+  "contract_sha256": "3d5e9d4b570075b398eaad2ced561d8ee7037d9527fdb94df8f2a6b91c356332",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "STARTED",
+      "at": "2026-12-24T22:11:29.728Z",
+      "confirmed_cost": null
+    }
+  ],
+  "confirmed_cost": null
+}
