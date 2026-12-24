@@ -1,0 +1,251 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "winter-personal-gym-clothes",
+  "asset_version": "reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0",
+  "source_sha256": "ca64249d26efba5cf664c955ce7e00e9280e72c29bfb148e74ba59296e408662",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-lobby-sp-20260927",
+    "source_sha256": "ca64249d26efba5cf664c955ce7e00e9280e72c29bfb148e74ba59296e408662",
+    "scene_type": "before_start",
+    "location_type": "reception",
+    "human_action": "prepare",
+    "composition_type": "close_action_portrait",
+    "visual_role": "checking_readiness",
+    "article_intent": "training_start",
+    "required_equipment": [],
+    "subject_zone": "reception",
+    "article_specific_directive": "LAYERING FRAMING (human-first, generation 2 of 3: generation 1 was rejected because the customer was a small full-body figure in a wide room). CLOSE WAIST-UP PORTRAIT ONLY: frame the customer from the waist (or mid-thigh at most) up, never full body, never feet in frame. The customer fills roughly 60-70% of the frame on the right side, face large and clearly readable at 320px wide. A plain short-sleeve T-shirt is visible underneath; the customer is pulling one arm into the sleeve of a light, open, plain long-sleeve training jacket (the jacket is half on), calm relaxed expression. Natural hands with five fingers, both feet in indoor shoes grounded if visible. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified real background as a soft, recognizable secondary anchor with natural shallow depth-of-field; never add, move or enlarge equipment.",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.8333333333333334,
+      "matches": [
+        {
+          "slug": "personal-gym-sweat-smell-worry",
+          "score": 0.6666666666666666,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "long-break-strength-training-soreness",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.6666666666666666,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.6666666666666666,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0.6666666666666666,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "lat-pulldown-arms-tire-elbow-path",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "冬のジム\n服装は？",
+  "thumbnail": "assets/images/blog/thumb-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+  "og": "assets/images/blog/og/og-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+  "gbp": "assets/images/gbp/gbp-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+  "contract_sha256": "f89c77719be24bd34ef94f3d980124fb5b146343fcacb4584bf532f3ab6813ca",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "COMPLETED",
+      "at": "2026-12-24T07:09:17.595Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_a76475d2f8f44c3f94290d499878cdc1",
+      "response_id": "resp_0e3bec56e44ae521006b2cc51fac8887d19583bd556843e387",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 9958,
+        "input_tokens_details": {
+          "cache_write_tokens": 7435,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7435
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 669,
+        "output_tokens_details": {
+          "reasoning_tokens": 58
+        },
+        "total_tokens": 10627
+      },
+      "image_generation_calls": [
+        {
+          "id": "ig_0e3bec56e44ae521006b2cc5215bc487d1a670c61c577ec8e4",
+          "status": "completed",
+          "usage": null
+        }
+      ],
+      "completed_at": "2026-12-24T07:09:43.441Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 2,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-24T07:09:46.510Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_5501f3bbc3e84583bd667dafbe12ccde",
+      "response_id": "resp_0b2aee4cc383ac92006b2cc53bffd487d1bec64cd30ffe5581",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 18490,
+        "input_tokens_details": {
+          "cache_write_tokens": 18487,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18487
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2487,
+        "output_tokens_details": {
+          "reasoning_tokens": 1625
+        },
+        "total_tokens": 20977
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-24T07:10:05.975Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 3,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-24T07:10:07.207Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_a5c0f8f68b174337b25317b963510ba2",
+      "response_id": "resp_002e8438340addf8006b2cc550c3c887d190dbe036e6cab6d0",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 18142,
+        "input_tokens_details": {
+          "cache_write_tokens": 18139,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18139
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1527,
+        "output_tokens_details": {
+          "reasoning_tokens": 375
+        },
+        "total_tokens": 19669
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-24T07:10:21.426Z",
+      "estimated_cost_jpy": null
+    }
+  ],
+  "confirmed_cost": null
+}

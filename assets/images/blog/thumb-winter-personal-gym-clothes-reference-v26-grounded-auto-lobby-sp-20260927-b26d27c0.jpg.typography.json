@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "winter-personal-gym-clothes",
+  "asset_version": "reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "冬のジム",
+        "服装は？"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.606046137228846,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        78,
+        128.7128712871287
+      ],
+      "focus_line": 1,
+      "focus_text": "服装は？",
+      "focus_scale": 1.6501650165016502,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974497810357958,
+      "block_area_ratio": 0.1597743689766112,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.7578125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8784313725490196,
+      "fade_start": 604,
+      "fade_end": 741,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.841942402339893,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 200,
+          "right": 376.015625,
+          "bottom": 312,
+          "width": 312.015625
+        },
+        {
+          "left": 64,
+          "top": 297.359375,
+          "right": 581.9375,
+          "bottom": 482.359375,
+          "width": 517.9375
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+      "asset_sha256": "534aeddca91a7dbf3d73a7b6e585abbb952b74902a799ba58a349261387ba22f",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0-preview-320.jpg",
+          "sha256": "eebeebfe28136d7f72ad2ffa8badab037becfb64714f3836c2003d90da3782b9"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0-preview-400.jpg",
+          "sha256": "4be6958a5c49f4e8f5b5c18ef8a5c93d9e216f40f801b50c483d99f9ceca195a"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "冬のジム",
+        "服装は？"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.606046137228846,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        78,
+        128.7128712871287
+      ],
+      "focus_line": 1,
+      "focus_text": "服装は？",
+      "focus_scale": 1.6501650165016502,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974497810357958,
+      "block_area_ratio": 0.171186823903512,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 314.7578125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8784313725490196,
+      "fade_start": 604,
+      "fade_end": 741,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.841942402339893,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 177,
+          "right": 376.015625,
+          "bottom": 289,
+          "width": 312.015625
+        },
+        {
+          "left": 64,
+          "top": 274.359375,
+          "right": 581.9375,
+          "bottom": 459.359375,
+          "width": 517.9375
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+      "asset_sha256": "260d50dea6a37b4ed49933e93b3210a7b69f242fd3e9b1775c66a5c15b4e760e",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0-preview-320.jpg",
+          "sha256": "9240356b26f58658aa3775b7200c54050af03db4e81172871c5f6845a49ae439"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0-preview-400.jpg",
+          "sha256": "7c2ca8f55e6520ebe91433b75eaebeeb81f7cd38a33ad66dc851803069302cad"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "冬のジム",
+        "服装は？"
+      ],
+      "text_preserved": true,
+      "font_size": 68,
+      "font_size_at_320": 18.133333333333333,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.6243906543230965,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        68,
+        108.91089108910892
+      ],
+      "focus_line": 1,
+      "focus_text": "服装は？",
+      "focus_scale": 1.6016307513104253,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974826994723398,
+      "block_area_ratio": 0.08864203896468316,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432.0625,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9137254901960784,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.26079451179723,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 312,
+          "right": 332.015625,
+          "bottom": 409,
+          "width": 272.015625
+        },
+        {
+          "left": 60,
+          "top": 401.15625,
+          "right": 498.359375,
+          "bottom": 557.15625,
+          "width": 438.359375
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+      "asset_sha256": "fc043132a9668fb7bd60d3ba918b5bccdbd19dc6e67d32202043bece689dd618",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0-preview-320.jpg",
+          "sha256": "7063f3b81b4b2db24d5dbc0a6de64d7a0923690b631a459cb83f7847461d3398"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0-preview-400.jpg",
+          "sha256": "4f37270ff98db9f9f982b6547a5d749f70c08726a16f4dd5c3d404fce00422cf"
+        }
+      }
+    }
+  }
+}

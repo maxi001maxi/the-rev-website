@@ -1,0 +1,16 @@
+{
+  "slug": "winter-personal-gym-clothes",
+  "status": "READY_CANDIDATE",
+  "attempts_total": 1,
+  "max_attempts": 1,
+  "job_path": "editorial/hybrid-image-jobs/winter-personal-gym-clothes.json",
+  "generated_scene_path": "assets/images/editorial-generated/winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0-scene.png",
+  "thumbnail": "assets/images/blog/thumb-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+  "og_image": "assets/images/blog/og/og-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+  "gbp_image": "assets/images/gbp/gbp-winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.jpg",
+  "qa_report_path": "editorial/image-qa/winter-personal-gym-clothes-reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0.json",
+  "asset_version": "reference-v26-grounded-auto-lobby-sp-20260927-b26d27c0",
+  "updated_at": "2026-12-24T07:10:22.745Z",
+  "xserver_verified": true,
+  "xserver_verified_at": "2026-12-24T07:10:39Z"
+}
