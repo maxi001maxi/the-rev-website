@@ -3,7 +3,7 @@
   "status": "ERROR",
   "attempts_total": 1,
   "max_attempts": 1,
-  "last_error": "Source/Scene FAIL: source_unsupported_equipment:oxygen_room@training_area, generated_unsupported_equipment:oxygen_room@training_area, recent_semantic_similarity. 実環境のラック、ケーブル機構、プレート、ベンチ、酸素ルームの位置関係と雰囲気を保ち、別のジムには見えない。女性客1名のランジ動作は自然で、接地影、遠近、照明、解剖表現に大きな破綻がない。人物が明確な主役で、背景はTHE REVらしさを残しつつ適度にぼけている。動作は筋力向上と動かし方の習熟という記事テーマを具体的に支えている。",
+  "last_error": "タイポグラフィと人物中心の構図は合格水準だが、シーン指定は既存ケーブルの単一ハンドルによる片腕ローを要求しているのに、生成画像では両手用の三角形ローハンドルを片手で握っている。これは指定外アタッチメントの追加に見え、動作の具体要件を満たさない。また背景機材が比較的鮮明で、要求された自然な浅い被写界深度による背景の二次化も不十分なため、厳格ゲートでは不合格。",
   "last_qa": {
     "pass": false,
     "thumbnail_typography_visual": {
@@ -93,40 +93,40 @@
           "fade_integrated": true
         }
       },
-      "comments": "全形式で、墨色の補助行と温かい黄土色の主語句による明確な階層があり、ゴールデン参照の編集的な文法を踏襲している。短い見出しを自然な2行にまとめ、320pxでも主題が即読できる。アイボリーの余白は見出し領域として機能し、写真への移行も柔らかい。GBPは横長版の単純流用ではなく、人物を大きく保ちながら左中央にコンパクトな見出しと局所的なベールを配置しており、顔や動作を侵していない。"
+      "comments": "3形式とも実寸プレビューで見出しが即読でき、「いつから？」を暖色かつ大きく扱う階層はゴールデンの文法に沿う。2行の意味区切りも自然で、柔らかなフェードは人物の顔や動作を侵食していない。大きなアイボリー領域も見出しの受けとして機能し、白い掲示板には見えない。GBPも横長版の単純転用ではなく、左中央のコンパクトなタイトルと人物が均衡している。"
     },
-    "series_consistency": 9,
-    "editorial_quality": 9,
+    "series_consistency": 8,
+    "editorial_quality": 8,
     "typography_harmony": 9,
     "negative_space": 8,
-    "photo_treatment": 9,
-    "article_visual_relevance": 8,
+    "photo_treatment": 7,
+    "article_visual_relevance": 9,
     "main_claim_visualization": 8,
-    "human_subject_prominence": 9,
-    "human_visual_attention_share": 67,
+    "human_subject_prominence": 8,
+    "human_visual_attention_share": 64,
     "face_expression_readable": true,
     "background_secondary_pass": true,
-    "background_soft_blur_pass": true,
+    "background_soft_blur_pass": false,
     "the_rev_anchor_visible": true,
     "customer_presentation_matches_plan": true,
-    "article_theme_inferable_without_title": true,
+    "article_theme_inferable_without_title": false,
     "scene_action_has_article_specific_meaning": true,
     "generic_passive_pose_without_article_reason": false,
     "rev_environment_consistency": 8,
-    "brand_space_authenticity": 8,
+    "brand_space_authenticity": 7,
     "human_environment_integration": 9,
     "perspective_scale_consistency": 9,
-    "ground_contact_shadow_consistency": 9,
+    "ground_contact_shadow_consistency": 8,
     "lighting_consistency": 9,
     "anatomy_pose_realism": 9,
     "no_cutout_or_sticker_look": true,
     "location_semantics_pass": true,
     "location_behavior_plausible": true,
     "service_misrepresentation_absent": true,
-    "unsupported_equipment_absent": true,
+    "unsupported_equipment_absent": false,
     "scene_plausible_at_the_rev": true,
     "exercise_pose_plausible": true,
-    "manual_visual_rejection": false,
+    "manual_visual_rejection": true,
     "trainer_present": false,
     "unknown_trainer_present": false,
     "non_customer_people_present": false,
@@ -143,19 +143,15 @@
     "gbp_aspect_ratio_pass": true,
     "gbp_safe_area_pass": true,
     "gbp_copy_legible": true,
-    "comments": "Source/Scene FAIL: source_unsupported_equipment:oxygen_room@training_area, generated_unsupported_equipment:oxygen_room@training_area, recent_semantic_similarity. 実環境のラック、ケーブル機構、プレート、ベンチ、酸素ルームの位置関係と雰囲気を保ち、別のジムには見えない。女性客1名のランジ動作は自然で、接地影、遠近、照明、解剖表現に大きな破綻がない。人物が明確な主役で、背景はTHE REVらしさを残しつつ適度にぼけている。動作は筋力向上と動かし方の習熟という記事テーマを具体的に支えている。",
+    "comments": "タイポグラフィと人物中心の構図は合格水準だが、シーン指定は既存ケーブルの単一ハンドルによる片腕ローを要求しているのに、生成画像では両手用の三角形ローハンドルを片手で握っている。これは指定外アタッチメントの追加に見え、動作の具体要件を満たさない。また背景機材が比較的鮮明で、要求された自然な浅い被写界深度による背景の二次化も不十分なため、厳格ゲートでは不合格。",
     "scene_grounding_version": "the-rev-source-scene-v1",
     "scene_grounding": {
       "version": "the-rev-source-scene-v1",
-      "pass": false,
-      "errors": [
-        "source_unsupported_equipment:oxygen_room@training_area",
-        "generated_unsupported_equipment:oxygen_room@training_area",
-        "recent_semantic_similarity"
-      ],
+      "pass": true,
+      "errors": [],
       "inventory": {
         "version": "the-rev-source-scene-v1",
-        "source_sha256": "4a914a8deb3ce7afe096d9a6d74b09b691421a1d590281015cac76a56f5cfb73",
+        "source_sha256": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
         "primary_location": "training_area",
         "subject_zone": "training_area",
         "visible_equipment": [
@@ -178,10 +174,6 @@
           {
             "object": "training_bench",
             "zone": "training_area"
-          },
-          {
-            "object": "oxygen_room",
-            "zone": "recovery_area"
           }
         ],
         "allowed_generated_actions": [
@@ -209,13 +201,13 @@
         "verification": {
           "method": "owner-supplied JPEG of Drive HEIC + visual inspection by Claude",
           "verified_at": "2026-11-19",
-          "note": "店長が撮影したIMG_1312（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。"
+          "note": "店長が撮影したIMG_1311（Driveの素材フォルダにHEICで保存）をJPEGに変換して添付したものをrepo mirrorとした。Drive上のHEICとはバイト一致しない変換版。写っている器具・位置は2026-11-19に目視確認。操作・移動・追加は不可。生成後はindependent visual QCが引き続き適用される。"
         }
       },
       "plan": {
         "version": "the-rev-source-scene-v1",
-        "source_id": "the-rev-floor-rack-wide-20261119",
-        "source_sha256": "4a914a8deb3ce7afe096d9a6d74b09b691421a1d590281015cac76a56f5cfb73",
+        "source_id": "the-rev-floor-rack-window-20261119",
+        "source_sha256": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
         "scene_type": "exercise",
         "location_type": "training_area",
         "human_action": "strength_exercise",
@@ -224,7 +216,7 @@
         "article_intent": "training_progress",
         "required_equipment": [],
         "subject_zone": "training_area",
-        "article_specific_directive": "",
+        "article_specific_directive": "LEARNING-THE-MOVEMENT FRAMING (article: early strength gains come from learning to coordinate a movement): one beginner customer stands upright and performs a light, controlled standing one-arm cable row at the real cable machine already visible in the source, using a single handle on the existing cable, mid-pull with the elbow drawn back, torso tall and steady, feet hip-width and flat on the floor, calm focused expression. Medium three-quarter portrait, customer dominant at roughly 60-70% of visual attention, face readable at small card size. Not a squat, lunge or floor exercise. Never add, move or enlarge equipment; use only the cable machine where it already stands. Natural hands with five fingers, the cable runs straight from the pulley to the handle. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field.",
         "similarity": {
           "pass": true,
           "window": 12,
@@ -347,14 +339,6 @@
           {
             "object": "training_bench",
             "zone": "training_area"
-          },
-          {
-            "object": "oxygen_room",
-            "zone": "training_area"
-          },
-          {
-            "object": "unknown_equipment",
-            "zone": "training_area"
           }
         ]
       },
@@ -376,14 +360,6 @@
           {
             "object": "training_bench",
             "zone": "training_area"
-          },
-          {
-            "object": "oxygen_room",
-            "zone": "training_area"
-          },
-          {
-            "object": "unknown_equipment",
-            "zone": "training_area"
           }
         ],
         "location_type": "training_area",
@@ -396,17 +372,17 @@
           "scene_type": "exercise",
           "location_type": "training_area",
           "human_action": "strength_exercise",
-          "composition_type": "wide_full_body",
+          "composition_type": "medium_three_quarter_portrait",
           "visual_role": "movement_progress",
           "article_intent": "training_progress"
         }
       },
       "similarity": {
-        "pass": false,
+        "pass": true,
         "window": 12,
         "compared": 12,
         "unknown_count": 0,
-        "penalty": 1,
+        "penalty": 0.8333333333333334,
         "matches": [
           {
             "slug": "winter-personal-gym-clothes",
@@ -446,6 +422,14 @@
           },
           {
             "slug": "year-end-cleaning-back-morning",
+            "score": 0.16666666666666666,
+            "equal": [
+              "location_type"
+            ],
+            "hard_exclusion": false
+          },
+          {
+            "slug": "night-leg-cramps-winter",
             "score": 0.3333333333333333,
             "equal": [
               "location_type",
@@ -454,17 +438,11 @@
             "hard_exclusion": false
           },
           {
-            "slug": "night-leg-cramps-winter",
+            "slug": "cold-hands-feet-normal-body-temperature",
             "score": 0.16666666666666666,
             "equal": [
-              "location_type"
+              "composition_type"
             ],
-            "hard_exclusion": false
-          },
-          {
-            "slug": "cold-hands-feet-normal-body-temperature",
-            "score": 0,
-            "equal": [],
             "hard_exclusion": false
           },
           {
@@ -475,25 +453,23 @@
           },
           {
             "slug": "alcohol-strength-training-next-day",
-            "score": 0.3333333333333333,
+            "score": 0.16666666666666666,
             "equal": [
-              "location_type",
-              "composition_type"
+              "location_type"
             ],
             "hard_exclusion": false
           },
           {
             "slug": "exercise-immunity-cold-flu-return",
-            "score": 1,
+            "score": 0.8333333333333334,
             "equal": [
               "scene_type",
               "location_type",
               "human_action",
-              "composition_type",
               "visual_role",
               "article_intent"
             ],
-            "hard_exclusion": true
+            "hard_exclusion": false
           },
           {
             "slug": "denba-health-gymnast-mat-the-rev",
@@ -527,7 +503,7 @@
             "scene_type": "before_start",
             "location_type": "reception",
             "human_action": "prepare",
-            "composition_type": "medium_three_quarter_portrait",
+            "composition_type": "medium_side_portrait",
             "visual_role": "checking_readiness",
             "article_intent": "training_start"
           }
@@ -556,7 +532,7 @@
             "location_type": "reception",
             "human_action": "rest",
             "composition_type": "medium_seated_portrait",
-            "visual_role": "first_visit_reassurance",
+            "visual_role": "deciding_own_start",
             "article_intent": "training_start"
           }
         },
@@ -583,7 +559,7 @@
             "scene_type": "exercise",
             "location_type": "training_area",
             "human_action": "strength_exercise",
-            "composition_type": "medium_three_quarter_portrait",
+            "composition_type": "wide_full_body",
             "visual_role": "training_execution",
             "article_intent": "training_execution"
           }
@@ -640,7 +616,7 @@
             "location_type": "training_area",
             "human_action": "rest",
             "composition_type": "medium_side_portrait",
-            "visual_role": "recovery_time",
+            "visual_role": "checking_readiness",
             "article_intent": "training_start"
           }
         },
@@ -664,11 +640,11 @@
           },
           "thumbnail": "assets/images/blog/thumb-year-end-cleaning-back-morning-reference-v26-grounded-auto-4387-75-f4dfc84c.jpg",
           "scene_fingerprint": {
-            "scene_type": "workday_break",
+            "scene_type": "recovery_transition",
             "location_type": "training_area",
-            "human_action": "standing_break",
+            "human_action": "rest",
             "composition_type": "wide_full_body",
-            "visual_role": "workday_movement_break",
+            "visual_role": "recovery_time",
             "article_intent": "training_start"
           }
         },
@@ -720,9 +696,9 @@
           },
           "thumbnail": "assets/images/blog/thumb-cold-hands-feet-normal-body-temperature-reference-v26-grounded-auto-lobby-20260924-8f13de1d.jpg",
           "scene_fingerprint": {
-            "scene_type": "before_start",
+            "scene_type": "recovery_transition",
             "location_type": "reception",
-            "human_action": "prepare",
+            "human_action": "rest",
             "composition_type": "medium_three_quarter_portrait",
             "visual_role": "checking_readiness",
             "article_intent": "training_start"
@@ -748,11 +724,11 @@
           },
           "thumbnail": "assets/images/blog/thumb-stiff-shoulders-2-minute-band-exercise-reference-v26-grounded-auto-reception-denba-20261119-35bbd264.jpg",
           "scene_fingerprint": {
-            "scene_type": "before_start",
+            "scene_type": "recovery_transition",
             "location_type": "reception",
-            "human_action": "prepare",
+            "human_action": "rest",
             "composition_type": "medium_seated_portrait",
-            "visual_role": "safe_first_step",
+            "visual_role": "recovery_time",
             "article_intent": "training_start"
           }
         },
@@ -778,7 +754,7 @@
           "scene_fingerprint": {
             "scene_type": "recovery_transition",
             "location_type": "training_area",
-            "human_action": "rest",
+            "human_action": "standing_break",
             "composition_type": "wide_full_body",
             "visual_role": "checking_readiness",
             "article_intent": "readiness"
@@ -841,13 +817,13 @@
           }
         }
       ],
-      "asset_version": "reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69",
+      "asset_version": "reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d",
       "asset_hashes": {
-        "source": "4a914a8deb3ce7afe096d9a6d74b09b691421a1d590281015cac76a56f5cfb73",
-        "scene": "eee74c9c6ef7d4aa9922bbecc7e9650bfd5166b0340f71840888d7912aa9dbae",
-        "thumbnail": "32a9352a66dd7081d4d0536b7cc87563c3e9bd020b75863a762efea5e5775f58",
-        "og": "3d131cbb60a372d36bd6272b05ca21d861473eb6c6f1f48fd477732e6fbc505f",
-        "gbp": "a2998a9fe27e8aa6b438c8453e201453ef96de73c064b34812a6aab109e3fc8b"
+        "source": "7d5fa02fd487f16cc3e9d0eb0d4eae6c673d59fad4044f12b23afdd268af26db",
+        "scene": "a112c8c98b7eb385e713df8ae0d9ac633de236178ecbee50f1e3c1d776f9e100",
+        "thumbnail": "814a7e0f9da7b83865c6510c9bb8135431d2bac48523d66388159d4925b9d67c",
+        "og": "67354bc3bd98918d4339093ce635d99276316fc5e80a45b88c37b2fb0c24cd54",
+        "gbp": "0e5546cf2374f5aed198d851b085952fdafaf2342db43a0bd9d359612a7fbb6f"
       },
       "observation_method": "independent multimodal inventory observation + deterministic canonical comparison"
     },
@@ -855,21 +831,21 @@
       "scene_type": "exercise",
       "location_type": "training_area",
       "human_action": "strength_exercise",
-      "composition_type": "wide_full_body",
+      "composition_type": "medium_three_quarter_portrait",
       "visual_role": "movement_progress",
       "article_intent": "training_progress"
     },
     "scene_location_consistency": true,
-    "equipment_source_grounding": false,
+    "equipment_source_grounding": true,
     "spatial_plausibility": true,
     "action_location_consistency": true,
     "article_scene_match": true,
     "recent_semantic_similarity": {
-      "pass": false,
+      "pass": true,
       "window": 12,
       "compared": 12,
       "unknown_count": 0,
-      "penalty": 1,
+      "penalty": 0.8333333333333334,
       "matches": [
         {
           "slug": "winter-personal-gym-clothes",
@@ -909,6 +885,14 @@
         },
         {
           "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
           "score": 0.3333333333333333,
           "equal": [
             "location_type",
@@ -917,17 +901,11 @@
           "hard_exclusion": false
         },
         {
-          "slug": "night-leg-cramps-winter",
+          "slug": "cold-hands-feet-normal-body-temperature",
           "score": 0.16666666666666666,
           "equal": [
-            "location_type"
+            "composition_type"
           ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "cold-hands-feet-normal-body-temperature",
-          "score": 0,
-          "equal": [],
           "hard_exclusion": false
         },
         {
@@ -938,25 +916,23 @@
         },
         {
           "slug": "alcohol-strength-training-next-day",
-          "score": 0.3333333333333333,
+          "score": 0.16666666666666666,
           "equal": [
-            "location_type",
-            "composition_type"
+            "location_type"
           ],
           "hard_exclusion": false
         },
         {
           "slug": "exercise-immunity-cold-flu-return",
-          "score": 1,
+          "score": 0.8333333333333334,
           "equal": [
             "scene_type",
             "location_type",
             "human_action",
-            "composition_type",
             "visual_role",
             "article_intent"
           ],
-          "hard_exclusion": true
+          "hard_exclusion": false
         },
         {
           "slug": "denba-health-gymnast-mat-the-rev",
@@ -972,7 +948,7 @@
       "deterministic": {
         "revision": "thumbnail-golden-typography-v1",
         "slug": "strength-training-results-when-first-weeks",
-        "asset_version": "reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69",
+        "asset_version": "reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d",
         "pass": true,
         "variants": {
           "thumbnail": {
@@ -1029,16 +1005,16 @@
                 "width": 518.75
               }
             ],
-            "asset_path": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69.jpg",
-            "asset_sha256": "32a9352a66dd7081d4d0536b7cc87563c3e9bd020b75863a762efea5e5775f58",
+            "asset_path": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
+            "asset_sha256": "814a7e0f9da7b83865c6510c9bb8135431d2bac48523d66388159d4925b9d67c",
             "previews": {
               "320": {
-                "path": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69-preview-320.jpg",
-                "sha256": "d82e2127241af51e27cfbd8acdd9aec1a40e2ed9455f9db1f69a12cdba96aa70"
+                "path": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d-preview-320.jpg",
+                "sha256": "a117ae73c8c51446dc3a3f74396a25ba0750bd525b71498f99e76a3fb83884b3"
               },
               "400": {
-                "path": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69-preview-400.jpg",
-                "sha256": "a3a1c5a95a97a6b435ccd708846b996a04f759bb09cba38a971ccc38371d25c3"
+                "path": "assets/images/blog/thumb-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d-preview-400.jpg",
+                "sha256": "303e47ccd3156d6f8c9fa4164c0919925f0593d1bf98bd97f0b267636a63c58d"
               }
             }
           },
@@ -1096,16 +1072,16 @@
                 "width": 518.75
               }
             ],
-            "asset_path": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69.jpg",
-            "asset_sha256": "3d131cbb60a372d36bd6272b05ca21d861473eb6c6f1f48fd477732e6fbc505f",
+            "asset_path": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
+            "asset_sha256": "67354bc3bd98918d4339093ce635d99276316fc5e80a45b88c37b2fb0c24cd54",
             "previews": {
               "320": {
-                "path": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69-preview-320.jpg",
-                "sha256": "add20269010c86415d7e39718a659a7dcf76630040b7a00f0f471dbb16809068"
+                "path": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d-preview-320.jpg",
+                "sha256": "a1b65fbd396f4cbe4e44e1a560cebaaa6a29ad56958b6fb5477f97f87753c6ed"
               },
               "400": {
-                "path": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69-preview-400.jpg",
-                "sha256": "d2b5338fb96aad62227266338114f20733f3aaeb7f61f68cf4c3d0f2d6f88b20"
+                "path": "assets/images/blog/og/og-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d-preview-400.jpg",
+                "sha256": "b72d40066bc71fd92e5589fff019cc36556f2a306b654ac99ed256036d2091ba"
               }
             }
           },
@@ -1163,16 +1139,16 @@
                 "width": 438.90625
               }
             ],
-            "asset_path": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69.jpg",
-            "asset_sha256": "a2998a9fe27e8aa6b438c8453e201453ef96de73c064b34812a6aab109e3fc8b",
+            "asset_path": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
+            "asset_sha256": "0e5546cf2374f5aed198d851b085952fdafaf2342db43a0bd9d359612a7fbb6f",
             "previews": {
               "320": {
-                "path": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69-preview-320.jpg",
-                "sha256": "dd90d782dae2123fe467db021cd3ca0f78b02d8d0f25a2e34aeb35d292575446"
+                "path": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d-preview-320.jpg",
+                "sha256": "dbc04525fde7739abfdde2734334ae84406a6ad431af6142cbcc36a3b60d9e74"
               },
               "400": {
-                "path": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69-preview-400.jpg",
-                "sha256": "80ae14ed79bc4aa4c7350aa11cfa555a4d918f5beb7fc06500f8f0177de1e7b2"
+                "path": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d-preview-400.jpg",
+                "sha256": "86ca74e4d7d2c96ca08e33e6de9622c032bd846aaea5982a3fc9b402f2e289aa"
               }
             }
           }
@@ -1265,7 +1241,7 @@
             "fade_integrated": true
           }
         },
-        "comments": "全形式で、墨色の補助行と温かい黄土色の主語句による明確な階層があり、ゴールデン参照の編集的な文法を踏襲している。短い見出しを自然な2行にまとめ、320pxでも主題が即読できる。アイボリーの余白は見出し領域として機能し、写真への移行も柔らかい。GBPは横長版の単純流用ではなく、人物を大きく保ちながら左中央にコンパクトな見出しと局所的なベールを配置しており、顔や動作を侵していない。"
+        "comments": "3形式とも実寸プレビューで見出しが即読でき、「いつから？」を暖色かつ大きく扱う階層はゴールデンの文法に沿う。2行の意味区切りも自然で、柔らかなフェードは人物の顔や動作を侵食していない。大きなアイボリー領域も見出しの受けとして機能し、白い掲示板には見えない。GBPも横長版の単純転用ではなく、左中央のコンパクトなタイトルと人物が均衡している。"
       },
       "golden_reference": {
         "revision": "approved-typography-20261001-v1",
@@ -1299,10 +1275,10 @@
     "design_revision": "editorial-thumbnail-v2.6-human-first",
     "layout_variant": "human-first-v1",
     "background_source_type": "verified_the_rev_repo_mirror",
-    "content_reference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
-    "background_source_drive_file_id": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+    "content_reference": "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
+    "background_source_drive_file_id": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
     "background_origin_video_file_id": "",
-    "background_origin_video_file_name": "IMG_1312.HEIC",
+    "background_origin_video_file_name": "IMG_1311.HEIC",
     "background_frame_position_ratio": null,
     "background_treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed",
     "background_source_recorded": true,
@@ -1419,8 +1395,8 @@
           "thumbnail": "assets/images/blog/thumb-personal-training-30-vs-60-minutes-reference-v26-grounded-auto-lobby-20260924-60157f79.jpg"
         }
       ],
-      "selected_content_reference": "drive://1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ/IMG_1312.HEIC",
-      "selected_drive_file_id": "1tA7z7SiBCWGdUg11OhQzmXv_UyqIhBqQ",
+      "selected_content_reference": "drive://1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb/IMG_1311.HEIC",
+      "selected_drive_file_id": "1r-LyXZo5cHJrmYUwS9gJXU0upGBrBVjb",
       "avoided_repeat": true,
       "repeated_due_to_relevance": false,
       "repeat_distance": null,
@@ -1432,13 +1408,13 @@
     "qa_model": "gpt-5.6",
     "qa_method": "automated GPT-5.6 multimodal visual inspection against verified THE REV source plus deterministic V2.4 overlay",
     "slug": "strength-training-results-when-first-weeks",
-    "asset_version": "reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69",
-    "checked_at": "2026-12-24T22:06:15.067Z",
+    "asset_version": "reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d",
+    "checked_at": "2026-12-24T22:12:39.255Z",
     "review_mode": "HYBRID_GENERATED",
     "realism_qc_version": "v1",
     "scene_plausibility_version": "the-rev-scene-plausibility-v1",
     "gbp_image_required": true,
-    "gbp_image_path": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69.jpg",
+    "gbp_image_path": "assets/images/gbp/gbp-strength-training-results-when-first-weeks-reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d.jpg",
     "gbp_image_width": 1200,
     "gbp_image_height": 900,
     "gbp_image_aspect_ratio": "4:3",
@@ -1452,105 +1428,105 @@
           "sequence": 1,
           "kind": "generation",
           "status": "COMPLETED",
-          "at": "2026-12-24T22:04:59.913Z",
+          "at": "2026-12-24T22:11:29.728Z",
           "confirmed_cost": null,
           "http_status": 200,
-          "request_id": "req_168be0944a3f42fdb9113d263115f191",
-          "response_id": "resp_0b4182f61a3a196b006b2d970e15bc87d0b176c715c4ed6da7",
+          "request_id": "req_847b0029312d4146842882e99cebc74a",
+          "response_id": "resp_0d505fdc99688b90006b2d98939d5887d282d538fd4ee10469",
           "response_status": "completed",
           "model": "gpt-5.6-sol",
           "usage": {
-            "input_tokens": 9641,
+            "input_tokens": 9689,
             "input_tokens_details": {
-              "cache_write_tokens": 6789,
+              "cache_write_tokens": 7129,
               "cache_write_tokens_details": {
                 "ttl_12h_tokens": 0,
-                "ttl_30m_tokens": 6789
+                "ttl_30m_tokens": 7129
               },
               "cached_tokens": 0
             },
-            "output_tokens": 998,
+            "output_tokens": 706,
             "output_tokens_details": {
-              "reasoning_tokens": 349
+              "reasoning_tokens": 31
             },
-            "total_tokens": 10639
+            "total_tokens": 10395
           },
           "image_generation_calls": [
             {
-              "id": "ig_0b4182f61a3a196b006b2d9713433087d0acab8e50ffbacb72",
+              "id": "ig_0d505fdc99688b90006b2d9895220087d2818dffebbd924754",
               "status": "completed",
               "usage": null
             }
           ],
-          "completed_at": "2026-12-24T22:05:30.644Z",
+          "completed_at": "2026-12-24T22:11:54.620Z",
           "estimated_cost_jpy": null
         },
         {
           "sequence": 2,
           "kind": "qc",
           "status": "COMPLETED",
-          "at": "2026-12-24T22:05:34.583Z",
+          "at": "2026-12-24T22:11:59.053Z",
           "confirmed_cost": null,
           "http_status": 200,
-          "request_id": "req_d0228761c0f34d84a116abcb03a4db4f",
-          "response_id": "resp_06413df862fb1d01006b2d9731298c87d0abf75ef0a4f93d1b",
+          "request_id": "req_cf4e6ebea4c04f33aa2e9b936a1197a4",
+          "response_id": "resp_04ba7983b2f0fb68006b2d98b040ec87d280bcff957f206c2b",
           "response_status": "completed",
           "model": "gpt-5.6-sol",
           "usage": {
-            "input_tokens": 18042,
+            "input_tokens": 18228,
             "input_tokens_details": {
-              "cache_write_tokens": 18039,
+              "cache_write_tokens": 18225,
               "cache_write_tokens_details": {
                 "ttl_12h_tokens": 0,
-                "ttl_30m_tokens": 18039
+                "ttl_30m_tokens": 18225
               },
               "cached_tokens": 0
             },
-            "output_tokens": 2537,
+            "output_tokens": 2620,
             "output_tokens_details": {
-              "reasoning_tokens": 1607
+              "reasoning_tokens": 1733
             },
-            "total_tokens": 20579
+            "total_tokens": 20848
           },
           "image_generation_calls": [],
-          "completed_at": "2026-12-24T22:05:56.895Z",
+          "completed_at": "2026-12-24T22:12:19.132Z",
           "estimated_cost_jpy": null
         },
         {
           "sequence": 3,
           "kind": "qc",
           "status": "COMPLETED",
-          "at": "2026-12-24T22:05:58.807Z",
+          "at": "2026-12-24T22:12:20.304Z",
           "confirmed_cost": null,
           "http_status": 200,
-          "request_id": "req_f55919d703cd4625a634b89c6921f695",
-          "response_id": "resp_06ae9922e3812fca006b2d9748623c87d08f5fbbbaf17ceb4f",
+          "request_id": "req_6bba32510e564e7ba56eea74020d7fce",
+          "response_id": "resp_0f798c4042aaeb3e006b2d98c5937c87d2b5c020d456bedeed",
           "response_status": "completed",
           "model": "gpt-5.6-sol",
           "usage": {
-            "input_tokens": 17572,
+            "input_tokens": 17933,
             "input_tokens_details": {
-              "cache_write_tokens": 17569,
+              "cache_write_tokens": 17930,
               "cache_write_tokens_details": {
                 "ttl_12h_tokens": 0,
-                "ttl_30m_tokens": 17569
+                "ttl_30m_tokens": 17930
               },
               "cached_tokens": 0
             },
-            "output_tokens": 1649,
+            "output_tokens": 2069,
             "output_tokens_details": {
-              "reasoning_tokens": 492
+              "reasoning_tokens": 934
             },
-            "total_tokens": 19221
+            "total_tokens": 20002
           },
           "image_generation_calls": [],
-          "completed_at": "2026-12-24T22:06:13.582Z",
+          "completed_at": "2026-12-24T22:12:38.299Z",
           "estimated_cost_jpy": null
         }
       ]
     }
   },
   "job_path": "editorial/hybrid-image-jobs/strength-training-results-when-first-weeks.json",
-  "updated_at": "2026-12-24T22:06:15.261Z",
-  "asset_version": "reference-v26-grounded-auto-floor-rack-wide-20261119-39706e69"
+  "updated_at": "2026-12-24T22:12:39.374Z",
+  "asset_version": "reference-v26-grounded-auto-floor-rack-window-202611-a60fe17d"
 }
