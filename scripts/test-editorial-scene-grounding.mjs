@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
-import {articleSceneIntent,planGroundedScene,evaluateSceneGrounding,semanticSimilarity,sceneGroundingPass,canonicalizeRecentFingerprint,ownerSceneAdoption} from '../lib/editorialSceneGrounding.mjs';
+import {articleSceneIntent,planGroundedScene,evaluateSceneGrounding,semanticSimilarity,sceneGroundingPass,canonicalizeRecentFingerprint,ownerSceneAdoption,ownerAdoptedView} from '../lib/editorialSceneGrounding.mjs';
 import {hybridQaReady} from '../lib/editorialHybridImageFormat.mjs';
 const registry=JSON.parse(fs.readFileSync('editorial/automated-image-sources.json'));
 const source=id=>registry.sources.find(s=>s.source_id===id);
@@ -140,4 +140,17 @@ test('owner adoption waives the scene verdict only for the exact approved asset'
   no({owner_scene_adoption:{...owner_scene_adoption,asset_hashes:{...hashes,thumbnail:'other'}}});
   no({owner_scene_adoption:{...owner_scene_adoption,waived_errors:[]}});
   no({asset_version:'grounded-y'});
+});
+
+test('owner adoption waives only the listed taste checks, only for the hashed asset', () => {
+  const hashes={source:'s',scene:'c',thumbnail:'t',og:'o',gbp:'g'};
+  const qa={pass:false,asset_version:'grounded-y',photo_treatment:7,anatomy_pose_realism:5,
+    scene_grounding:{asset_version:'grounded-y',errors:[],asset_hashes:hashes,inventory:{source_sha256:'s'}},
+    owner_scene_adoption:{approved_by:'owner',approved_at:'2026-12-25T00:00:00Z',asset_version:'grounded-y',waived_errors:[],asset_hashes:hashes,waived_checks:['photo_treatment','anatomy_pose_realism']}};
+  const view=ownerAdoptedView(qa);
+  assert.equal(view.photo_treatment,8);
+  assert.equal(view.anatomy_pose_realism,5);
+  assert.equal(qa.photo_treatment,7);
+  assert.equal(ownerAdoptedView({...qa,owner_scene_adoption:{...qa.owner_scene_adoption,approved_by:'ai'}}).photo_treatment,7);
+  assert.equal(ownerAdoptedView({...qa,owner_scene_adoption:{...qa.owner_scene_adoption,asset_hashes:{...hashes,gbp:'x'}}}).photo_treatment,7);
 });
