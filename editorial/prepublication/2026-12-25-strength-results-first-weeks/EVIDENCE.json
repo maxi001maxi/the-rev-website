@@ -30,18 +30,18 @@
     }
   ],
   "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
-  "lead_answer": "重さや回数は最初の数週間から伸びはじめますが、そのころの伸びは主に、脳と神経がその動きに慣れた分。",
+  "lead_answer": "持ち上げられる重さなら、早ければ始めて数週間で伸びはじめます。",
   "claims": [
     {
       "text": "筋トレの効果はいつから？",
       "source": "[事実なし]"
     },
     {
-      "text": "最初の数週間の筋力アップは「動かし方」から",
+      "text": "最初の数週間の筋力アップは「動かし方」の上達",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
-      "text": "筋トレの効果は、持ち上げられる重さなら最初の数週間から出はじめます。",
+      "text": "筋トレの効果は、持ち上げられる重さなら早ければ最初の数週間から出はじめます。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
@@ -53,27 +53,31 @@
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
-      "text": "筋トレを始めて、いちばん先に変わるのはどこだと思いますか。",
+      "text": "筋トレの効果は、いつから出るのか。",
       "source": "[事実なし]"
     },
     {
-      "text": "答えは、体の「動かし方」です。",
+      "text": "持ち上げられる重さなら、早ければ始めて数週間で伸びはじめます。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
-      "text": "重さや回数は最初の数週間から伸びはじめますが、そのころの伸びは主に、脳と神経がその動きに慣れた分。",
+      "text": "ただ、そのころの伸びは主に、脳と神経が筋肉をうまく使えるようになった分。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
-      "text": "筋肉そのものが育って見た目に出てくるのは、もう少しあとです。",
+      "text": "つまり体の「動かし方」が上達した分です。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
-      "text": "だから「1か月たっても鏡の中が変わらない」は、失敗ではありません。",
+      "text": "筋肉そのものが太ることが力の伸びの主役になるのは、そのあと。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
-      "text": "体はいま、動き方を覚えている途中です。",
+      "text": "見た目の変化は、この筋肉の育ちを待つことになります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
+    },
+    {
+      "text": "鏡の前で「まだ変わらない」と感じる時期も、体の中では動かし方の上達が先に進んでいます。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
@@ -81,19 +85,15 @@
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
-      "text": "スクワットを思い浮かべてください。",
-      "source": "[事実なし]"
-    },
-    {
-      "text": "しゃがんで立ち上がるとき、太ももだけが働いているわけではありません。",
-      "source": "[事実なし]"
-    },
-    {
-      "text": "お腹や背中、お尻の筋肉が、体がぐらつかないように同時に支えています。",
+      "text": "スクワットでしゃがんで立ち上がるとき、働いているのは太ももだけではありません。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
-      "text": "始めたばかりのころは、この支えるタイミングがばらばらです。",
+      "text": "お腹や背中、お尻の筋肉も、体がぐらつかないように同時に支えています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
+    },
+    {
+      "text": "始めたばかりのころは、この支えるタイミングがそろっていません。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
@@ -101,15 +101,15 @@
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
-      "text": "すると筋肉の量が同じでも、同じ重さが軽く感じられるようになります。",
+      "text": "すると筋肉の量はまだあまり変わらなくても、同じ重さが軽く感じられるようになります。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
-      "text": "12週間、脚を伸ばす運動を続けた人たちでは、練習した運動で持ち上げる重さが約3倍になった一方、別の方法で脚の力をはかると伸びは15〜20%でした。",
+      "text": "12週間、脚を伸ばす運動を続けた人たちでは、練習した運動で持ち上げる重さが約200%増えた一方、別の方法で脚の力をはかると伸びは15〜20%でした。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
-      "text": "伸びの大きな部分が、その動きの「うまさ」についているということです。",
+      "text": "重さの伸びの大きな部分は、体を支える筋肉まで含めた、その動きの「うまさ」だったわけです。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
@@ -149,7 +149,7 @@
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
-      "text": "どちらも、体が新しい動きをまだ覚えていないだけのことが多いです。",
+      "text": "どちらも、その動きをまだ体が覚えきっていない段階と考えられます。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/3698983/"
     },
     {
@@ -181,7 +181,7 @@
       "source": "[facts.md] name.short, join.first_measure"
     },
     {
-      "text": "セッションの中でも、{{fact:session.posture_check}}。",
+      "text": "{{fact:session.posture_check}}。",
       "source": "[facts.md] session.posture_check"
     },
     {
@@ -217,15 +217,11 @@
       "source": "[事実なし]"
     },
     {
-      "text": "筋トレを始めて、いちばん先に変わるのは体の「動かし方」です。",
+      "text": "ただそのころの伸びは主に、脳と神経が筋肉をうまく使えるようになった分。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
-      "text": "重さや回数は最初の数週間から伸びはじめますが、そのころの伸びは主に、脳がその動きに慣れた分。",
-      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
-    },
-    {
-      "text": "見た目の変化はもう少しあとです。",
+      "text": "見た目の変化はそのあとです。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/453338/"
     },
     {
