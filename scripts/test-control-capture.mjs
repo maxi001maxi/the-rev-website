@@ -13,7 +13,7 @@ assert.match(
 );
 assert.match(html,/初回<\/span><b>2,200<\/b><span>円<\/span>/);
 assert.match(html,/入会金不要・体験後の入会は任意/);
-assert.match(html,/リカバリー 45分（予約枠60分）/);
+assert.match(html,/リカバリー 50分（いずれも予約枠60分）/);
 assert.match(
   html,
   /utm_content=pricing_trial" data-track="reserve_click" data-placement="pricing_trial"/

@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "personal-gym-sweat-smell-worry",
+  "asset_version": "reference-v26-grounded-auto-reception-denba-20261119-d029e22f",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "汗のにおい",
+        "気になる？"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.7575124416689429,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        78,
+        102.97029702970298
+      ],
+      "focus_line": 1,
+      "focus_text": "気になる？",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9980043398180901,
+      "block_area_ratio": 0.14138317807581907,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.3359375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8862745098039215,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.933147579685566,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 214,
+          "right": 457.90625,
+          "bottom": 326,
+          "width": 393.90625
+        },
+        {
+          "left": 64,
+          "top": 315.359375,
+          "right": 582.75,
+          "bottom": 463.359375,
+          "width": 518.75
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f.jpg",
+      "asset_sha256": "d146fe4cbc05390f1320f576a41ff4c80584a8a61d0d35fe86a8b4b995fc824b",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f-preview-320.jpg",
+          "sha256": "a154e098c18076bf8f8542d6d42a5ec53d3f3ea17605f2ba648e194ad9061fff"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f-preview-400.jpg",
+          "sha256": "8f294b0c52735077b80431dfc73c504e8951c6088d8fff567367d35b5b5292cb"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "汗のにおい",
+        "気になる？"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.7575124416689429,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        78,
+        102.97029702970298
+      ],
+      "focus_line": 1,
+      "focus_text": "気になる？",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9980043398180901,
+      "block_area_ratio": 0.15148197650980616,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.3359375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8862745098039215,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.933147579685566,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 192,
+          "right": 457.90625,
+          "bottom": 304,
+          "width": 393.90625
+        },
+        {
+          "left": 64,
+          "top": 293.359375,
+          "right": 582.75,
+          "bottom": 441.359375,
+          "width": 518.75
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f.jpg",
+      "asset_sha256": "6a723ee410cc1c1a8066979ffd232dcb1731d7dc52ebccfa7104b89cf3c81d0b",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f-preview-320.jpg",
+          "sha256": "cd72b6e014d4b971e7fc375f58565105fdbfee2ccfc1452a940e8087c4b9969d"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f-preview-400.jpg",
+          "sha256": "522aae83e34d32a109d7dccd4d73bf4c2b8eb69f3efe08b5dbc1c6bca51009f6"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "汗のにおい",
+        "気になる？"
+      ],
+      "text_preserved": true,
+      "font_size": 67,
+      "font_size_at_320": 17.866666666666667,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.7691459585116308,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        67,
+        87.12871287128714
+      ],
+      "focus_line": 1,
+      "focus_text": "気になる？",
+      "focus_scale": 1.3004285503177184,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9977995679359195,
+      "block_area_ratio": 0.07829781713738825,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432.3046875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 325,
+          "right": 398.359375,
+          "bottom": 421,
+          "width": 338.359375
+        },
+        {
+          "left": 60,
+          "top": 417.03125,
+          "right": 498.90625,
+          "bottom": 542.03125,
+          "width": 438.90625
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f.jpg",
+      "asset_sha256": "6067c6479d1a2a52b6c00c703f0ee82458b8769e8e4e27dd94ee99ad95abdc94",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f-preview-320.jpg",
+          "sha256": "3375adcef64d612624e68dc283761ee31552a7df4fdebfe2ff318f07bfc619d0"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-personal-gym-sweat-smell-worry-reference-v26-grounded-auto-reception-denba-20261119-d029e22f-preview-400.jpg",
+          "sha256": "4e0f0fe3373dd92185b039fae449607d41db1e9e341363d8dda01b663086f4ca"
+        }
+      }
+    }
+  }
+}

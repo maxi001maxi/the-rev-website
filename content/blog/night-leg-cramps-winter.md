@@ -54,7 +54,7 @@ noindex: false
 
 ## 新大宮のジムから
 
-THE REV.は、新大宮のトレーニングジムです。夜に体を動かした日の、寝るまでの過ごし方は[夜の筋トレと睡眠のコラム](/blog/night-workout-sleep-timing-intensity/)にまとめています。運動から遠ざかっている方も、初回体験（パーソナルトレーニング 60分 3,300円（税込））から始められます。
+THE REV.は、新大宮のトレーニングジムです。夜に体を動かした日の、寝るまでの過ごし方は[夜の筋トレと睡眠のコラム](/blog/night-workout-sleep-timing-intensity/)にまとめています。運動から遠ざかっている方も、初回体験（パーソナルトレーニング 60分 2,200円（税込））から始められます。
 
 **[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_legcramps)**
 
