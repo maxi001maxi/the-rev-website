@@ -1,19 +1,20 @@
 {
   "content_id": "BLOG-20261224-winter-gym-clothes",
-  "status": "TEXT_QC_PASS_IMAGE_PENDING",
+  "status": "FINAL_QC_PASS",
   "final_qc": {
-    "score": 65,
-    "score_max": 85,
-    "publish_ready": false,
+    "score": 78,
+    "score_max": 100,
+    "publish_ready": true,
     "text_publish_ready": true,
-    "image_ready": false,
-    "reviewer": "最終品質チェック係（Opus サブエージェント）。文章のみ、画像は未採点",
+    "image_ready": true,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）。文章65/85＋画像13/15",
     "sources_opened": true,
     "breakdown": {
       "読みたくなる・発見": 21,
       "この店の人らしさ": 9,
       "冒頭の答え・SEO/LLMO/GEO": 17,
-      "事実と出典": 18
+      "事実と出典": 18,
+      "画像・GBP・ストーリーの仕上がり": 13
     },
     "fixed": [
       "見出し『靴とタオルは持ってこなくても大丈夫』がタオル持参推奨の事実と合わないため『シューズとタオルは、貸し出しがあります』に",
@@ -28,11 +29,13 @@
     ],
     "remaining": [
       "この店の人が書いた感じが弱い（店長の現場の一言が無い）",
-      "発見は中くらい（上位も重ね着・汗冷えまで書く）",
-      "画像15点が未採点"
+      "発見は中くらい",
+      "人物がかなり鍛えた体つきで、運動経験の少ない読者には少し距離がある",
+      "長袖を着るのか脱ぐのかが見た目では少しあいまい"
     ],
-    "body_sha256": "122f27e4129b9bfd924ff13388158331b8ab7961b6328c2e2e00b9a77436020c"
+    "body_sha256": "122f27e4129b9bfd924ff13388158331b8ab7961b6328c2e2e00b9a77436020c",
+    "image_score": 13
   },
-  "publish_ready": false,
-  "reason": "画像が未生成。画像ジョブの場面候補が尽き、作るにはコードの変更（店長の確認）が要る"
+  "publish_ready": true,
+  "reason": "文章と画像（2回目の生成）を合わせて78点。事実・安全・出典の未解決なし"
 }
