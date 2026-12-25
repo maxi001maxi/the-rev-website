@@ -1,0 +1,12 @@
+{
+  "content_id": "BLOG-20261218-weightgain",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "body_sha256": "44a967a912026069f50d118d7f8bdf2c12295da29448aa3511f6a8236a0203ea"
+}
