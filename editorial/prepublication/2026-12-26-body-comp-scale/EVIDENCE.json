@@ -1,0 +1,257 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "体組成計 筋肉量",
+      "period": "2026-12-26",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E4%BD%93%E7%B5%84%E6%88%90%E8%A8%88%20%E7%AD%8B%E8%82%89%E9%87%8F",
+      "note": "Googleの入力候補"
+    },
+    {
+      "type": "suggest",
+      "query": "体組成計 毎日",
+      "period": "2026-12-26",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E4%BD%93%E7%B5%84%E6%88%90%E8%A8%88%20%E6%AF%8E%E6%97%A5",
+      "note": "Googleの入力候補"
+    },
+    {
+      "type": "suggest",
+      "query": "体脂肪率 朝と夜",
+      "period": "2026-12-26",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E4%BD%93%E8%84%82%E8%82%AA%E7%8E%87%20%E6%9C%9D%E3%81%A8%E5%A4%9C",
+      "note": "Googleの入力候補"
+    }
+  ],
+  "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
+  "lead_answer": "体組成計が筋肉そのものではなく、体の水を通る電気の通りやすさから筋肉量を計算しているからです",
+  "claims": [
+    {
+      "text": "体組成計の筋肉量が毎日違うのはなぜ？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "夜や食べた翌日に増えて見える理由",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
+    },
+    {
+      "text": "体組成計の筋肉量や体脂肪率が毎日違うのは、筋肉を直接はかっているのではなく、体の水を通る電気から計算しているからです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "食べた翌日や夜に筋肉量が多めに出る理由と、比べやすい測り方をまとめました。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
+    },
+    {
+      "text": "体組成計の筋肉量が、きのうと違う。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "朝と夜でも違う。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "それは、体組成計が筋肉そのものではなく、体の水を通る電気の通りやすさから筋肉量を計算しているからです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "足の裏から弱い電気を流し、よく通れば筋肉が多い、と見積もる仕組みです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "だから体の水が動けば、筋肉量の数字も一緒に動きます。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "故障ではありません。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "比べるなら、毎回同じ条件で測った数字どうしです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "電気は、水の多い筋肉を通っていく",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "筋肉は水を多く含んでいて、電気をよく通します。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "脂肪は、ほとんど通しません。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "ここで数字を動かすのが、筋肉にためている糖です。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25911631/"
+    },
+    {
+      "text": "スクワットでしゃがんで立ち上がるとき、太ももの筋肉はこの糖を使って動いています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25911631/"
+    },
+    {
+      "text": "そして糖は、筋肉の中で1gにつき3gほどの水と一緒にしまわれています。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25911631/"
+    },
+    {
+      "text": "ごはんやお餅をたくさん食べた翌日は、筋肉の糖と水が増えます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/28410328/"
+    },
+    {
+      "text": "電気が通りやすくなり、筋肉が増えたような数字が出ることがあります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
+    },
+    {
+      "text": "X線で体の中身を測る機械でも、2日間、糖質をかなり多めにとって筋肉に糖をためただけで、筋肉などの量が2〜3%多く出たという報告があります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/28410328/"
+    },
+    {
+      "text": "反対に、しっかり運動して糖を使ったあとは、筋肉の水も一緒に減ります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25911631/"
+    },
+    {
+      "text": "運動の直後や、汗をかいたあとに測ると、低めに出やすくなります。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "夜の数字がよく見えるのは、食事が重なるから",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
+    },
+    {
+      "text": "食事をとると、2〜4時間ほど体に電気が通りやすくなります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
+    },
+    {
+      "text": "朝、昼、夜と食べるたびに、それが積み重なっていきます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
+    },
+    {
+      "text": "だから夜に測ると、体脂肪率は低めに、そのぶん筋肉量は多めに出やすいのです🌙",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
+    },
+    {
+      "text": "朝と夜、どちらが正しいということはありません。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "大事なのは、毎回そろえることです。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "朝、トイレをすませて、食べたり飲んだりする前に",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "お風呂や運動で汗をかいたあとは避ける",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "同じ服装で、足の裏が汚れたり乾いたりしていない状態で",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "食べる量が増える時期は、筋肉量が増えて見えても、体重が増えていても、その1回で決めないでください。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "前の週の、同じ条件で測った数字と並べて見てください📝 体の変化を数字以外で見る方法は[筋肉量が増えない＝筋トレは無駄？",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "](/blog/muscle-mass-not-increasing-progress-signs/)に、食事と運動の間のとり方は[食後すぐに筋トレしていい？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/workout-after-meal-timing/)にまとめています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "心臓ペースメーカーなど、体の中に電気で動く医療機器を入れている人は、体組成計を使わないでください。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "急なむくみや、理由の分からない体重の増え方が続くときは、医療機関に相談してください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "参考：[体脂肪の測定方法と体脂肪計（健康長寿ネット）](https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html)／[Fernández-Elías ほか「Relationship between muscle water and glycogen recovery after prolonged exercise in the heat in humans」（2015）](https://pubmed.ncbi.nlm.nih.gov/25911631/)／[Bone ほか「Manipulation of Muscle Creatine and Glycogen Changes Dual X-ray Absorptiometry Estimates of Body Composition」（2017）](https://pubmed.ncbi.nlm.nih.gov/28410328/)／[Slinde & Rossander-Hulthén「Bioelectrical impedance: effect of 3 identical meals on diurnal impedance variation and calculation of body composition」（2001）](https://pubmed.ncbi.nlm.nih.gov/11566645/)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "新大宮のジムから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}では、{{fact:join.first_measure}}。",
+      "source": "[facts.md] name.short, join.first_measure"
+    },
+    {
+      "text": "{{fact:session.posture_check}}。",
+      "source": "[facts.md] session.posture_check"
+    },
+    {
+      "text": "初回体験は、{{fact:service.training}}が{{fact:trial.training_minutes}}で{{fact:trial.price}}です。",
+      "source": "[facts.md] service.training, trial.training_minutes, trial.price"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_bodycomp)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:address.store}}／{{fact:access.station}}／{{fact:access.parking}}",
+      "source": "[facts.md] address.store, access.station, access.parking"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "毎日違う？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体組成計の筋肉量、毎日違うのはなぜ？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体組成計の筋肉量が、朝と夜で違う。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "食べた翌日に増えている。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
+    },
+    {
+      "text": "そんなことはありませんか？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体組成計は、足の裏から流した弱い電気の通りやすさで筋肉量を計算しています。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "筋肉にためた糖と水が増えると電気がよく通り、筋肉が増えたように出ることがあります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/28410328/"
+    },
+    {
+      "text": "比べるときは、朝の食事前など、同じ条件で測った数字どうしで📝",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体組成計は、この差を数字にしています。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "体組成計",
+      "source": "[事実なし]"
+    }
+  ]
+}
