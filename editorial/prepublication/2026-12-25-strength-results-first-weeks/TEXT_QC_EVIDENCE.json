@@ -1,0 +1,54 @@
+{
+  "content_id": "BLOG-20261225-strength-results-first-weeks",
+  "status": "REVIEW_PASSED_WAITING_DEPLOY_APPROVAL",
+  "text_qc": {
+    "score": 64,
+    "score_max": 85,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）。文章のみ",
+    "sources_opened": true,
+    "breakdown": {
+      "読みたくなる・発見": 22,
+      "この店の人らしさ": 8,
+      "冒頭の答え・SEO/LLMO/GEO": 16,
+      "事実と出典": 18
+    },
+    "fixed": [
+      "書き出しを問いかけから検索語への答え（いつから→数週間）に",
+      "2本の出典の混同を解消（神経の要因＝Moritani、その動きのうまさ＝Rutherford）",
+      "見た目の時期を出典に無い数字で言わない形に",
+      "なだめる一文（失敗ではありません）を事実の1文に",
+      "約3倍→約200%増（抄録の表記）",
+      "言い切りを弱める（覚えきっていない段階と考えられます 等）",
+      "題名の『から』の重なりを解消",
+      "GBP文を本文と同じ言い方に"
+    ],
+    "remaining": [
+      "店の人が書いた感じが弱い（店長の言葉・現場の場面が無い）",
+      "見た目が変わる時期の具体的な目安が書けない（出典なし）",
+      "出典が古く人数が少ない"
+    ]
+  },
+  "final_qc": {
+    "score": 75,
+    "publish_ready": true,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）。画像込み",
+    "sources_opened": true,
+    "body_sha256": "d7ea8af55817608bb84dd106878264c0b1484633192700258c77714f41bbd96b",
+    "breakdown": {
+      "読みたくなる・発見": 22,
+      "この店の人らしさ": 8,
+      "冒頭の答え・SEO/LLMO/GEO": 16,
+      "事実と出典": 18,
+      "画像・GBP・ストーリー": 11
+    },
+    "sources_note": "PubMedの抄録を開いて照合。論文全文は未確認"
+  },
+  "publish_ready": true,
+  "image": {
+    "attempts": 3,
+    "max": 3,
+    "result": "2回目の画像を店長の目視で採用（自動判定は不合格のまま記録）",
+    "owner_instruction": "だから厳しいんだって これで（2026-12-25）"
+  },
+  "reason": "下書き投入は、管理画面の公開判定の変更（PR #382）を本番へ反映する店長の了承待ち"
+}
