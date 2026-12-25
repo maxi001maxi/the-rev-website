@@ -1,0 +1,138 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "body-composition-scale-muscle-mass-varies",
+  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-3e873aa0",
+  "source_sha256": "437836aedf2116c7f051276d30aefb73e295f5f4481c8aa0c3b165f57d52f8ea",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-evolgear-20260922",
+    "source_sha256": "437836aedf2116c7f051276d30aefb73e295f5f4481c8aa0c3b165f57d52f8ea",
+    "scene_type": "exercise",
+    "location_type": "training_area",
+    "human_action": "strength_exercise",
+    "composition_type": "medium_three_quarter_portrait",
+    "visual_role": "movement_progress",
+    "article_intent": "training_progress",
+    "required_equipment": [],
+    "subject_zone": "training_area",
+    "article_specific_directive": "BODYWEIGHT-SQUAT FRAMING (article: the thigh muscles store sugar and water and use that sugar when you squat down and stand up): one beginner customer performs a slow, controlled bodyweight squat on the open floor in front of the real rack, about halfway down, hips pushed back, chest up, knees pointing the same way as the toes, both heels flat on the floor in indoor training shoes, both hands empty and lightly clasped in front of the chest, calm focused expression. Medium three-quarter portrait from a slight front angle, customer dominant at roughly 60-70% of visual attention, face readable at small card size. No barbell, dumbbell, cable handle, bench or any equipment in the hands; do not touch, load or operate equipment. Not a cable row, not a seated pose. Never add, move or enlarge equipment. Natural hands with five fingers, natural knee and ankle angles, soft contact shadow under both feet. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field so the rack and weight plates read as a secondary anchor.",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.8333333333333334,
+      "matches": [
+        {
+          "slug": "winter-personal-gym-clothes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-gym-sweat-smell-worry",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "long-break-strength-training-soreness",
+          "score": 0.6666666666666666,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "体組成計\n毎日違う？",
+  "thumbnail": "assets/images/blog/thumb-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-evolgear-20260922-3e873aa0.jpg",
+  "og": "assets/images/blog/og/og-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-evolgear-20260922-3e873aa0.jpg",
+  "gbp": "assets/images/gbp/gbp-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-evolgear-20260922-3e873aa0.jpg",
+  "contract_sha256": "0a5fb768f8cfb8f2c66a31508f632f72954932083216bf7afaf161f6d6f62fcf",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "STARTED",
+      "at": "2026-12-25T22:03:16.452Z",
+      "confirmed_cost": null
+    }
+  ],
+  "confirmed_cost": null
+}
