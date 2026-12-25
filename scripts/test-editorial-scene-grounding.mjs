@@ -141,3 +141,16 @@ test('owner adoption waives the scene verdict only for the exact approved asset'
   no({owner_scene_adoption:{...owner_scene_adoption,waived_errors:[]}});
   no({asset_version:'grounded-y'});
 });
+
+test('boxing article uses another framing when the usual boxing scene repeats a recent article',()=>{
+  const boxing=source('the-rev-boxing-studio-20261203');
+  const art={title:'ボクシングの翌日、筋肉痛はどこに出る？痛む場所はその日の打ち方の手がかり'};
+  const usual=planGroundedScene(art,boxing);
+  assert.equal(usual.composition_type,'medium_three_quarter_portrait');
+  const recent=[{slug:'prior-boxing',sceneFingerprint:{scene_type:usual.scene_type,location_type:usual.location_type,human_action:usual.human_action,composition_type:usual.composition_type,visual_role:usual.visual_role,article_intent:usual.article_intent}}];
+  const p=planGroundedScene(art,boxing,recent);
+  assert.equal(p.article_intent,'boxing_start');
+  assert.equal(p.human_action,'boxing_stance');
+  assert.equal(p.composition_type,'medium_side_portrait');
+  assert.equal(semanticSimilarity(p,recent).pass,true);
+});
