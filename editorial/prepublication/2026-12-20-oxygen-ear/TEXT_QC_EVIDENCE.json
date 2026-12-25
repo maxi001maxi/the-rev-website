@@ -1,0 +1,42 @@
+{
+  "content_id": "BLOG-20261220-oxygen-ear",
+  "checks": {
+    "llmo_facts_match": true,
+    "llmo_no_duplicate_theme": true,
+    "llmo_no_hours_contradiction": true,
+    "llmo_theme_has_basis": true,
+    "llmo_evidence_complete": true,
+    "llmo_answers_in_lead": true
+  },
+  "body_sha256": "17217db8c93ce957400ccb779334bb515600702c46af08c46a2200a51a62354c",
+  "final_qc": {
+    "score": 81,
+    "publish_ready": true,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）",
+    "sources_opened": true,
+    "fixed": [
+      "出典に無い『最初の数分』を本文・題名・説明文・GBP・ストーリー白枠から外し、『圧を上げていく始まりの時間』に（加圧して過ごす流れは facts oxygen.pressurize が根拠）",
+      "出典に無い『あごを左右に動かす』を削除",
+      "『強くいきむと、かえって耳に負担』（出典に無い因果）を、指示の『強くいきまず、そっと』に変更。鼻をつまむ方法の説明をMSD家庭版どおり『鼻をつまんで口を閉じ、鼻から息を出す』に",
+      "顔の絵文字🤧を👂に差し替え、飛行機のたとえの文末に✈️を追加（計2つ、見出しには無し）",
+      "『耳抜きができないと、どうなる？』の冒頭に『多くは自然におさまります』（MSDプロ版）を足し、煽らない形に（関所1条件1）",
+      "1つ目の小見出しを『なぜ加圧で耳が痛くなる？耳の管は「入れる」が苦手』にし、検索の問い（なぜ痛い）を見出しにも入れた",
+      "題名を『酸素カプセルで耳が痛くなるのはなぜ？耳抜きができない人が、痛くなる前にすること』に（狙う語『耳抜き できない』を題に）。説明文も合わせて直した",
+      "店の段落の『はじめに、利用前に、』の重複と『部屋の形の酸素ルーム』の重言を解消",
+      "末尾の※に {{fact:cancel.trial_fee}}（体験予約のキャンセル料はかからない）を追加。『鼻づまりの日は予約を変えて』と規約の注意がぶつからないように",
+      "参考リンクの表示名を、実際のページ名（耳および副鼻腔の圧外傷／酸素カプセルの中耳炎）に合わせた",
+      "GBP文: 客の声風の『「耳が痛くなりそうで不安」』をやめ、店の事実（oxygen.start_low・oxygen.ear_stop）を {{fact}} で1段落追加",
+      "EVIDENCE.json を新しい本文で作り直し、全67文に由来を記入。verify-facts 一致、check（--run manual）合格、column-draft-gate は editorial_text_qc の記録が未作成のため NG だが、仮の記録を入れた複製では OK（読みやすさ・入力チェックはエラー0）",
+      "article-body.md と ARTICLE.json の body_markdown を同一にした（本文の指紋 checked 版: 17217db8c93ce957400ccb779334bb515600702c46af08c46a2200a51a62354c）"
+    ],
+    "body_sha256": "803ea6cbeb1d8d4ec1ed6a3b4bcd4aa0e0e56a51b9b21d86582bb510abf2fdf1",
+    "images": "未確認。サムネイル・GBP画像・ストーリー縦画像はまだ生成されていない（column-auto-merge の不具合のため、店長がPRを統合した後に生成）。見出し『耳抜きは／痛くなる前に』（2行・各5字）と、場面『酸素ルームで休む男性客1人、背景は店の酸素ルームの写真』は記事と合っている。生成後に、手指・耳を押さえる仕草の有無（痛がる絵は不安をあおるので避けたい）・崩れ文字・ストーリー上部の3行（中央『耳が痛くなる』が強調）を目で確認すること",
+    "breakdown": {
+      "read": 24,
+      "store": 11,
+      "search": 18,
+      "facts": 18,
+      "assets": 10
+    }
+  }
+}
