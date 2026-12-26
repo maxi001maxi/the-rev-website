@@ -824,7 +824,10 @@
             "object": "dumbbells",
             "zone": "training_area"
           },
-          {"object":"medical_device","zone":"training_area"}
+          {
+            "object": "medical_device",
+            "zone": "training_area"
+          }
         ],
         "allowed_generated_actions": [
           "prepare",
@@ -1073,6 +1076,88 @@
           "method": "owner-supplied photo + visual inspection by Claude",
           "verified_at": "2026-12-03",
           "note": "部屋の写真には器具が写っていない。グローブとミットは貸出品(正本 boxing.rental)として人物が身に着ける場合だけ許可(worn_item)。部屋に置く器具の追加は不可。生成後のvisual QCは引き続き適用。"
+        }
+      }
+    },
+    {
+      "source_id": "the-rev-bodycomp-scale-20261226",
+      "repo_path": "assets/images/photo-bodycomp-scale-20261226.jpg",
+      "drive_file_id": "10qQnIjKsoTW0-9c_xwyLiv5juo2HCjCV",
+      "drive_file_name": "AI_SOURCE_photo-bodycomp-scale_20261226.jpg",
+      "origin_video_file_id": "",
+      "origin_video_file_name": "",
+      "frame_position_ratio": null,
+      "lineage_key": "bodycomp-scale-20261226",
+      "categories": [
+        "health",
+        "training"
+      ],
+      "keywords": [
+        "体組成計",
+        "体組成",
+        "筋肉量",
+        "体脂肪率",
+        "体重",
+        "測定",
+        "測る"
+      ],
+      "scene_semantics": "THE REV.の実店舗。トレーニングフロア（黒いマットの一段高い床、EVOLGEARラック・ベンチ・ダンベル・窓）の手前の木目の床に、白い家庭用の体組成計が置いてある。床の段差・ラック・窓の位置を維持する。",
+      "selection_reason": "2026-12-26 店長が撮影して提供し『体組成計の話をするならこの画像を元に作ってほしい』と指示した実写（IMG_2582）。体組成計・体重・測定の記事に使う。repo_pathとDriveのファイルは同一bytes（531907 bytes）。",
+      "scene_inventory": {
+        "version": "the-rev-source-scene-v1",
+        "source_sha256": "898f8b9786615b298e454c1a38ea11c248c7ddce6cc87f48acc1d73993b24dc6",
+        "primary_location": "training_area",
+        "subject_zone": "training_area",
+        "visible_equipment": [
+          {
+            "object": "training_rack",
+            "zone": "training_area"
+          },
+          {
+            "object": "cable_machine",
+            "zone": "training_area"
+          },
+          {
+            "object": "barbell",
+            "zone": "training_area"
+          },
+          {
+            "object": "weight_plates",
+            "zone": "training_area"
+          },
+          {
+            "object": "training_bench",
+            "zone": "training_area"
+          },
+          {
+            "object": "medical_device",
+            "zone": "training_area",
+            "note": "家庭用の体組成計（測定器）。観察の語彙に体組成計が無いため medical_device または unknown_equipment と記録されることがある。実写の手前の木目の床に置いてある実物"
+          },
+          {
+            "object": "medical_device",
+            "zone": "reception",
+            "note": "同上（木目の床を受付側と見たときの記録）"
+          }
+        ],
+        "allowed_generated_actions": [
+          "prepare",
+          "rest",
+          "observing_real_equipment"
+        ],
+        "forbidden_generated_objects": [
+          "unverified_training_equipment"
+        ],
+        "suitable_article_intents": [
+          "health_before_start",
+          "readiness",
+          "training_start",
+          "training_progress"
+        ],
+        "verification": {
+          "method": "owner-provided real photo (2026-12-26) + source image visual inspection by the column AI",
+          "verified_at": "2026-12-26",
+          "note": "体組成計は手前の木目の床にある1台だけ。増やしたり、トレーニングフロアの上へ動かしたりしない。ラック・ベンチ・ダンベルの位置も動かさない。"
         }
       }
     }
