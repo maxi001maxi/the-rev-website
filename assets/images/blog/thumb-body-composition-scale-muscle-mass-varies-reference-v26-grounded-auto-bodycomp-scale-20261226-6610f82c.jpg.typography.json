@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "body-composition-scale-muscle-mass-varies",
+  "asset_version": "reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "体組成計",
+        "毎日違う？"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.7579336008944113,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        128.7128712871287,
+        78
+      ],
+      "focus_line": 0,
+      "focus_text": "体組成計",
+      "focus_scale": 1.6501650165016502,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974497810357958,
+      "block_area_ratio": 0.1597743689766112,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.7578125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 604,
+      "fade_end": 741,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 192,
+          "right": 581.9375,
+          "bottom": 377,
+          "width": 517.9375
+        },
+        {
+          "left": 64,
+          "top": 362.15625,
+          "right": 457.90625,
+          "bottom": 474.15625,
+          "width": 393.90625
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
+      "asset_sha256": "3de3de967108df9ded0cbbf04680da223b0e2b86f1c0aaf6606c70aad0d54aaf",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c-preview-320.jpg",
+          "sha256": "2712a13a3a8da6c9917eda94835d7c0798baa2fdc93f1c2dd9cf538fa3949835"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c-preview-400.jpg",
+          "sha256": "4885e3463336a0688cd42622344dc7e2ea22b3853ce237a90700e18ff93c93cb"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "体組成計",
+        "毎日違う？"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.7579336008944113,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        128.7128712871287,
+        78
+      ],
+      "focus_line": 0,
+      "focus_text": "体組成計",
+      "focus_scale": 1.6501650165016502,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974497810357958,
+      "block_area_ratio": 0.171186823903512,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 314.7578125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 604,
+      "fade_end": 741,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 169,
+          "right": 581.9375,
+          "bottom": 354,
+          "width": 517.9375
+        },
+        {
+          "left": 64,
+          "top": 339.15625,
+          "right": 457.90625,
+          "bottom": 451.15625,
+          "width": 393.90625
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
+      "asset_sha256": "0b7ffe24401f63262430dd63bcd80c60bfc5d16c695d3dec0f6a2412452e59a9",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c-preview-320.jpg",
+          "sha256": "171663a8498a4ee0e90f4844eee81b4b5907bb266cac7e8ea336aa3b2cd13591"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c-preview-400.jpg",
+          "sha256": "635966374db9c3dcd86d48bec23b02d935bcd54b975f567dfc7ea723bc7decce"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "体組成計",
+        "毎日違う？"
+      ],
+      "text_preserved": true,
+      "font_size": 68,
+      "font_size_at_320": 18.133333333333333,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.7808756218215245,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        108.91089108910892,
+        68
+      ],
+      "focus_line": 0,
+      "focus_text": "体組成計",
+      "focus_scale": 1.6016307513104253,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9974826994723398,
+      "block_area_ratio": 0.08864203896468316,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432.0625,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9215686274509803,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.356830663826178,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 305,
+          "right": 498.359375,
+          "bottom": 461,
+          "width": 438.359375
+        },
+        {
+          "left": 60,
+          "top": 453.96875,
+          "right": 403.40625,
+          "bottom": 550.96875,
+          "width": 343.40625
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
+      "asset_sha256": "d21d44570d01020d7bf2c586fd16163681f5ef1cdb8a77d0c631f529106054ba",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c-preview-320.jpg",
+          "sha256": "1a67bac10f0de37a177b41d0325b482e2b382e5cb014444946402bab95553e4d"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c-preview-400.jpg",
+          "sha256": "a5c2b9209a220a2f0e95bf9b0deba4857869d5062c57662fb24dd19963f6d65b"
+        }
+      }
+    }
+  }
+}

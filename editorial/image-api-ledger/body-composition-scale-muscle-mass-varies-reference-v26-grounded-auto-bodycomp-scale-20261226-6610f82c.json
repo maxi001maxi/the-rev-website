@@ -1,0 +1,249 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "body-composition-scale-muscle-mass-varies",
+  "asset_version": "reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c",
+  "source_sha256": "898f8b9786615b298e454c1a38ea11c248c7ddce6cc87f48acc1d73993b24dc6",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-bodycomp-scale-20261226",
+    "source_sha256": "898f8b9786615b298e454c1a38ea11c248c7ddce6cc87f48acc1d73993b24dc6",
+    "scene_type": "before_start",
+    "location_type": "training_area",
+    "human_action": "prepare",
+    "composition_type": "wide_full_body",
+    "visual_role": "checking_readiness",
+    "article_intent": "training_progress",
+    "required_equipment": [],
+    "subject_zone": "training_area",
+    "article_specific_directive": "BODY-COMPOSITION-SCALE FRAMING (article: why the muscle-mass number on a body composition scale changes day to day): one adult customer stands upright on the real white body composition scale that is already on the wooden floor in the source photo, at the same spot, in front of the step up to the black-mat training floor. Both bare feet rest flat on the grey electrode pads of the scale, heels and toes fully on the scale, arms relaxed at the sides, head tilted slightly down, calmly looking at the round centre part of the scale as if checking today's reading. Full-body front three-quarter view from a slightly low camera; the customer is large in the frame (head near the top, feet and the whole scale visible near the bottom), dominant at roughly 60-70% of visual attention, face and calm expression readable at small card size. Clothing: a plain navy long-sleeve training top and plain light-grey jogger pants rolled just above the ankles (not a grey T-shirt with black leggings). Exactly one scale, same shape and colour as in the source (white rounded square, four grey pads, small round centre); do not add a screen with readable numbers, a second scale or any new equipment; do not move the scale onto the black training floor. Keep the rack, bench, dumbbells, windows and floor step exactly where they are, softly blurred as a recognizable secondary background. Natural hands with five fingers, natural bare feet with five toes, soft contact shadow under the scale and feet. No smartphone, no shoes on the scale, no logos or text on clothing, no trainer or staff.",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.8333333333333334,
+      "matches": [
+        {
+          "slug": "winter-personal-gym-clothes",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-gym-sweat-smell-worry",
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "long-break-strength-training-soreness",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.6666666666666666,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "composition_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "composition_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0.5,
+          "equal": [
+            "location_type",
+            "composition_type",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "denba-health-gymnast-mat-the-rev",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "体組成計\n毎日違う？",
+  "thumbnail": "assets/images/blog/thumb-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
+  "og": "assets/images/blog/og/og-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
+  "gbp": "assets/images/gbp/gbp-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
+  "contract_sha256": "576582eb33510acbf50952a62c4daef8b922cd176d33b51e85ed05a1d91a9034",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "COMPLETED",
+      "at": "2026-12-26T00:48:49.521Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_44fb3f348e8542bda1862154638cec4e",
+      "response_id": "resp_080982ab81715a7f006b2f0ef3979887d1ba6b8c215f225484",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 10633,
+        "input_tokens_details": {
+          "cache_write_tokens": 8215,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8215
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 564,
+        "output_tokens_details": {
+          "reasoning_tokens": 70
+        },
+        "total_tokens": 11197
+      },
+      "image_generation_calls": [
+        {
+          "id": "ig_080982ab81715a7f006b2f0ef71d4087d195b6f4733b1d0b8f",
+          "status": "completed",
+          "usage": null
+        }
+      ],
+      "completed_at": "2026-12-26T00:49:14.192Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 2,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-26T00:49:18.410Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_ad43259ba4fe454889bcbf7b2bfdccae",
+      "response_id": "resp_09ae2161338735b5006b2f0f105a0087d0af4920a8fbdfe0f7",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 19080,
+        "input_tokens_details": {
+          "cache_write_tokens": 19077,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 19077
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2441,
+        "output_tokens_details": {
+          "reasoning_tokens": 1534
+        },
+        "total_tokens": 21521
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-26T00:49:38.302Z",
+      "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 3,
+      "kind": "qc",
+      "status": "COMPLETED",
+      "at": "2026-12-26T00:49:39.608Z",
+      "confirmed_cost": null,
+      "http_status": 200,
+      "request_id": "req_201586213e994b6ab57e0dccc87d8b7f",
+      "response_id": "resp_00aec1c22c310e9c006b2f0f25ed6887d0b6281476f70dbeda",
+      "response_status": "completed",
+      "model": "gpt-5.6-sol",
+      "usage": {
+        "input_tokens": 18976,
+        "input_tokens_details": {
+          "cache_write_tokens": 18973,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 18973
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2162,
+        "output_tokens_details": {
+          "reasoning_tokens": 1034
+        },
+        "total_tokens": 21138
+      },
+      "image_generation_calls": [],
+      "completed_at": "2026-12-26T00:50:00.225Z",
+      "estimated_cost_jpy": null
+    }
+  ],
+  "confirmed_cost": null
+}
