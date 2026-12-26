@@ -1,0 +1,100 @@
+# 1回限り。2026-12-26 13:22 JST に the-rev-form-check の配信で上書きされた
+# サイトの一番上の .htaccess だけを、12/24 の控えの中身に戻す。
+# 触るのは /.htaccess の1ファイルだけ。main には入れない。
+name: Restore root htaccess 20261227
+on:
+  push:
+    branches: [ops/restore-root-htaccess-20261227]
+    paths: ['.github/workflows/restore-root-htaccess-20261227.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: xserver-production-v3
+  cancel-in-progress: false
+env:
+  FTP_HOST: sv14602.xserver.jp
+  SITE: https://therev-lab.com
+  BAD_SHA: 5dbf5387feb687dd4727922d32c4a535178244b8a741bde380833a6f6e550a7f
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install FTPS client
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+      - name: Read original htaccess from 12/24 backup
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p work before
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/17756755582/zip" > work/backup.zip
+          unzip -p work/backup.zip .htaccess > work/original.htaccess
+          echo "--- original"; cat work/original.htaccess; echo "--- end"
+          test -s work/original.htaccess
+          if grep -qiE 'robots|noindex' work/original.htaccess; then echo "::error::控えの中身が想定と違う"; exit 1; fi
+          if grep -vE '^[[:space:]]*$|^SetEnvIf Request_URI "\.\*" Ngx_Cache_' work/original.htaccess; then echo "::error::想定外の行がある"; exit 1; fi
+      - name: Save current files
+        env:
+          U: ${{ secrets.XSERVER_FTP_USER }}
+          P: ${{ secrets.XSERVER_FTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          lftp -u "$U","$P" "$FTP_HOST" <<'LFTP'
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set ssl:verify-certificate yes
+          set net:max-retries 3
+          set net:timeout 30
+          set cmd:fail-exit yes
+          cls -la --time-style=long-iso /
+          get /.htaccess -o before/htaccess.txt
+          get /index.html -o before/index.html
+          get /robots.txt -o before/robots.txt
+          bye
+          LFTP
+          sha256sum before/*
+          for p in / /price.html /robots.txt /form-check-stg/; do echo "== $p"; curl -sSI --max-time 20 "$SITE$p?before=$GITHUB_RUN_ID" | grep -iE '^HTTP|x-robots|last-modified|content-length' || true; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: root-before-restore-${{ github.run_id }}
+          path: before/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Restore only the overwritten htaccess
+        env:
+          U: ${{ secrets.XSERVER_FTP_USER }}
+          P: ${{ secrets.XSERVER_FTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          NOW=$(sha256sum before/htaccess.txt | cut -d' ' -f1)
+          if [ "$NOW" != "$BAD_SHA" ]; then echo "::error::今の .htaccess はセルフチェックの物と一致しない。上書きせず止める"; exit 1; fi
+          putfile() {
+            lftp -u "$U","$P" "$FTP_HOST" <<LFTP
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set ssl:verify-certificate yes
+          set net:max-retries 3
+          set net:timeout 30
+          set cmd:fail-exit yes
+          put "$1" -o /.htaccess
+          get /.htaccess -o work/readback.htaccess
+          bye
+          LFTP
+          }
+          putfile work/original.htaccess
+          cmp work/original.htaccess work/readback.htaccess
+          sleep 5
+          OK=1
+          for p in /price.html /blog/ /conditioning60.html /access.html; do
+            H=$(curl -sSI --max-time 20 "$SITE$p?after=$GITHUB_RUN_ID" | tr -d '\r')
+            echo "== $p"; echo "$H" | grep -iE '^HTTP|x-robots|last-modified' || true
+            echo "$H" | head -1 | grep -q ' 200' || OK=0
+          done
+          if [ "$OK" != 1 ]; then
+            echo "::error::200以外が出たので、直前の状態に戻す"
+            rm -f work/readback.htaccess
+            putfile before/htaccess.txt
+            exit 1
+          fi
