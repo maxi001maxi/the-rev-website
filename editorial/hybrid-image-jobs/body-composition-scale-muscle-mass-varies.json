@@ -9,25 +9,25 @@
   "layout_template_id": "rev-column-v24-fixed-overlay-v1",
   "design_revision": "editorial-thumbnail-v2.6-human-first",
   "layout_variant": "human-first-v1",
-  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-evolgear-20260922\",\"source_sha256\":\"437836aedf2116c7f051276d30aefb73e295f5f4481c8aa0c3b165f57d52f8ea\",\"scene_type\":\"exercise\",\"location_type\":\"training_area\",\"human_action\":\"strength_exercise\",\"composition_type\":\"medium_three_quarter_portrait\",\"visual_role\":\"movement_progress\",\"article_intent\":\"training_progress\",\"required_equipment\":[],\"subject_zone\":\"training_area\",\"article_specific_directive\":\"BODYWEIGHT-SQUAT FRAMING (article: the thigh muscles store sugar and water and use that sugar when you squat down and stand up): one beginner customer performs a slow, controlled bodyweight squat on the open floor in front of the real rack, about halfway down, hips pushed back, chest up, knees pointing the same way as the toes, both heels flat on the floor in indoor training shoes, both hands empty and lightly clasped in front of the chest, calm focused expression. Medium three-quarter portrait from a slight front angle, customer dominant at roughly 60-70% of visual attention, face readable at small card size. No barbell, dumbbell, cable handle, bench or any equipment in the hands; do not touch, load or operate equipment. Not a cable row, not a seated pose. Never add, move or enlarge equipment. Natural hands with five fingers, natural knee and ankle angles, soft contact shadow under both feet. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field so the rack and weight plates read as a secondary anchor.\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.8333333333333334,\"matches\":[{\"slug\":\"winter-personal-gym-clothes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"personal-gym-sweat-smell-worry\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"long-break-strength-training-soreness\",\"score\":0.6666666666666666,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"personal-training-30-vs-60-minutes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"winter-exercise-hydration-thirst\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"year-end-cleaning-back-morning\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"night-leg-cramps-winter\",\"score\":0.3333333333333333,\"equal\":[\"location_type\",\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"cold-hands-feet-normal-body-temperature\",\"score\":0.16666666666666666,\"equal\":[\"composition_type\"],\"hard_exclusion\":false},{\"slug\":\"stiff-shoulders-2-minute-band-exercise\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"alcohol-strength-training-next-day\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"exercise-immunity-cold-flu-return\",\"score\":0.8333333333333334,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"visual_role\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"denba-health-gymnast-mat-the-rev\",\"score\":0,\"equal\":[],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"437836aedf2116c7f051276d30aefb73e295f5f4481c8aa0c3b165f57d52f8ea\",\"primary_location\":\"training_area\",\"subject_zone\":\"training_area\",\"visible_equipment\":[{\"object\":\"training_rack\",\"zone\":\"training_area\"},{\"object\":\"cable_machine\",\"zone\":\"training_area\"},{\"object\":\"barbell\",\"zone\":\"training_area\"},{\"object\":\"weight_plates\",\"zone\":\"training_area\"},{\"object\":\"training_bench\",\"zone\":\"training_area\"}],\"allowed_generated_actions\":[\"prepare\",\"rest\",\"observing_real_equipment\",\"rack_adjustment\",\"cable_operation\",\"barbell_operation\",\"strength_exercise\"],\"forbidden_generated_objects\":[\"medical_device\",\"unverified_training_equipment\"],\"suitable_article_intents\":[\"facility_selection\",\"health_before_start\",\"readiness\",\"training_start\",\"training_execution\",\"training_progress\",\"recovery\"],\"verification\":{\"method\":\"source image visual inspection + canonical scoped registry\",\"verified_at\":\"2026-10-07\",\"note\":\"Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry.\",\"night_recovery_evidence\":\"Oct21 R5 real source/scene observation confirms an ordinary customer resting in the actual training area, geometry preserved and no equipment relocation. No accepted asset or QC verdict is implied.\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be strength_exercise in training_area; visual role movement_progress.\nBODYWEIGHT-SQUAT FRAMING (article: the thigh muscles store sugar and water and use that sugar when you squat down and stand up): one beginner customer performs a slow, controlled bodyweight squat on the open floor in front of the real rack, about halfway down, hips pushed back, chest up, knees pointing the same way as the toes, both heels flat on the floor in indoor training shoes, both hands empty and lightly clasped in front of the chest, calm focused expression. Medium three-quarter portrait from a slight front angle, customer dominant at roughly 60-70% of visual attention, face readable at small card size. No barbell, dumbbell, cable handle, bench or any equipment in the hands; do not touch, load or operate equipment. Not a cable row, not a seated pose. Never add, move or enlarge equipment. Natural hands with five fingers, natural knee and ankle angles, soft contact shadow under both feet. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field so the rack and weight plates read as a secondary anchor.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
+  "scene_intent": "ARTICLE INTENT -> APPROVED SCENE: {\"version\":\"the-rev-source-scene-v1\",\"source_id\":\"the-rev-bodycomp-scale-20261226\",\"source_sha256\":\"898f8b9786615b298e454c1a38ea11c248c7ddce6cc87f48acc1d73993b24dc6\",\"scene_type\":\"before_start\",\"location_type\":\"training_area\",\"human_action\":\"prepare\",\"composition_type\":\"wide_full_body\",\"visual_role\":\"checking_readiness\",\"article_intent\":\"training_progress\",\"required_equipment\":[],\"subject_zone\":\"training_area\",\"article_specific_directive\":\"BODY-COMPOSITION-SCALE FRAMING (article: why the muscle-mass number on a body composition scale changes day to day): one adult customer stands upright on the real white body composition scale that is already on the wooden floor in the source photo, at the same spot, in front of the step up to the black-mat training floor. Both bare feet rest flat on the grey electrode pads of the scale, heels and toes fully on the scale, arms relaxed at the sides, head tilted slightly down, calmly looking at the round centre part of the scale as if checking today's reading. Full-body front three-quarter view from a slightly low camera; the customer is large in the frame (head near the top, feet and the whole scale visible near the bottom), dominant at roughly 60-70% of visual attention, face and calm expression readable at small card size. Clothing: a plain navy long-sleeve training top and plain light-grey jogger pants rolled just above the ankles (not a grey T-shirt with black leggings). Exactly one scale, same shape and colour as in the source (white rounded square, four grey pads, small round centre); do not add a screen with readable numbers, a second scale or any new equipment; do not move the scale onto the black training floor. Keep the rack, bench, dumbbells, windows and floor step exactly where they are, softly blurred as a recognizable secondary background. Natural hands with five fingers, natural bare feet with five toes, soft contact shadow under the scale and feet. No smartphone, no shoes on the scale, no logos or text on clothing, no trainer or staff.\",\"similarity\":{\"pass\":true,\"window\":12,\"compared\":12,\"unknown_count\":0,\"penalty\":0.8333333333333334,\"matches\":[{\"slug\":\"winter-personal-gym-clothes\",\"score\":0.5,\"equal\":[\"scene_type\",\"human_action\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"personal-gym-sweat-smell-worry\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"long-break-strength-training-soreness\",\"score\":0.16666666666666666,\"equal\":[\"location_type\"],\"hard_exclusion\":false},{\"slug\":\"personal-training-30-vs-60-minutes\",\"score\":0,\"equal\":[],\"hard_exclusion\":false},{\"slug\":\"winter-exercise-hydration-thirst\",\"score\":0.6666666666666666,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"year-end-cleaning-back-morning\",\"score\":0.8333333333333334,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"composition_type\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"night-leg-cramps-winter\",\"score\":0.5,\"equal\":[\"scene_type\",\"location_type\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"cold-hands-feet-normal-body-temperature\",\"score\":0.5,\"equal\":[\"scene_type\",\"human_action\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"stiff-shoulders-2-minute-band-exercise\",\"score\":0.3333333333333333,\"equal\":[\"scene_type\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"alcohol-strength-training-next-day\",\"score\":0.8333333333333334,\"equal\":[\"scene_type\",\"location_type\",\"human_action\",\"composition_type\",\"visual_role\"],\"hard_exclusion\":false},{\"slug\":\"exercise-immunity-cold-flu-return\",\"score\":0.5,\"equal\":[\"location_type\",\"composition_type\",\"article_intent\"],\"hard_exclusion\":false},{\"slug\":\"denba-health-gymnast-mat-the-rev\",\"score\":0,\"equal\":[],\"hard_exclusion\":false}]}}\nCANONICAL SOURCE INVENTORY (absolute spatial constraint): {\"version\":\"the-rev-source-scene-v1\",\"source_sha256\":\"898f8b9786615b298e454c1a38ea11c248c7ddce6cc87f48acc1d73993b24dc6\",\"primary_location\":\"training_area\",\"subject_zone\":\"training_area\",\"visible_equipment\":[{\"object\":\"training_rack\",\"zone\":\"training_area\"},{\"object\":\"cable_machine\",\"zone\":\"training_area\"},{\"object\":\"barbell\",\"zone\":\"training_area\"},{\"object\":\"weight_plates\",\"zone\":\"training_area\"},{\"object\":\"training_bench\",\"zone\":\"training_area\"},{\"object\":\"medical_device\",\"zone\":\"training_area\",\"note\":\"家庭用の体組成計（測定器）。観察の語彙に体組成計が無いため medical_device または unknown_equipment と記録されることがある。実写の手前の木目の床に置いてある実物\"},{\"object\":\"medical_device\",\"zone\":\"reception\",\"note\":\"同上（木目の床を受付側と見たときの記録）\"}],\"allowed_generated_actions\":[\"prepare\",\"rest\",\"observing_real_equipment\"],\"forbidden_generated_objects\":[\"unverified_training_equipment\"],\"suitable_article_intents\":[\"health_before_start\",\"readiness\",\"training_start\",\"training_progress\"],\"verification\":{\"method\":\"owner-provided real photo (2026-12-26) + source image visual inspection by the column AI\",\"verified_at\":\"2026-12-26\",\"note\":\"体組成計は手前の木目の床にある1台だけ。増やしたり、トレーニングフロアの上へ動かしたりしない。ラック・ベンチ・ダンベルの位置も動かさない。\"}}\nEquipment in a background zone must STAY in that zone. Never copy, move, enlarge or add a rack/cable/bench into reception or foreground.\nNo equipment absent from this inventory. Style references supply mood only, never objects or spatial layout.\nCustomer action MUST be prepare in training_area; visual role checking_readiness.\nBODY-COMPOSITION-SCALE FRAMING (article: why the muscle-mass number on a body composition scale changes day to day): one adult customer stands upright on the real white body composition scale that is already on the wooden floor in the source photo, at the same spot, in front of the step up to the black-mat training floor. Both bare feet rest flat on the grey electrode pads of the scale, heels and toes fully on the scale, arms relaxed at the sides, head tilted slightly down, calmly looking at the round centre part of the scale as if checking today's reading. Full-body front three-quarter view from a slightly low camera; the customer is large in the frame (head near the top, feet and the whole scale visible near the bottom), dominant at roughly 60-70% of visual attention, face and calm expression readable at small card size. Clothing: a plain navy long-sleeve training top and plain light-grey jogger pants rolled just above the ankles (not a grey T-shirt with black leggings). Exactly one scale, same shape and colour as in the source (white rounded square, four grey pads, small round centre); do not add a screen with readable numbers, a second scale or any new equipment; do not move the scale onto the black training floor. Keep the rack, bench, dumbbells, windows and floor step exactly where they are, softly blurred as a recognizable secondary background. Natural hands with five fingers, natural bare feet with five toes, soft contact shadow under the scale and feet. No smartphone, no shoes on the scale, no logos or text on clothing, no trainer or staff.\nFor observing_real_equipment: a customer studies the real equipment already present in the source from a safe distance, empty hands, no touching, adjusting, loading or operating. Do not invent a mat or any component not visible in the source.\nHandheld devices: do not put a smartphone or tablet in the customer's hands unless the article-specific directive explicitly asks for it. If a phone is explicitly asked for, its screen faces the customer and only its back or edge is visible to the camera.\nPreserve the room geometry, floor zones and furniture. Blur does not excuse moved/invented equipment.",
   "generated_customer_count": 1,
   "customer_presentation": "female",
-  "generated_scene_path": "assets/images/editorial-generated/body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-evolgear-20260922-3e873aa0-scene.png",
+  "generated_scene_path": "assets/images/editorial-generated/body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c-scene.png",
   "style_references": [
     "assets/images/blog/thumb-after-work-tired-strength-training-reference-v23-hybrid-4387-75.jpg",
     "assets/images/blog/thumb-no-time-for-gym-starting-friction-reference-v23-hybrid-3978-20.jpg"
   ],
   "render_version": "rev-column-reference-v2.3-hybrid",
   "image_strategy": "reference-v2-gpt-image-hybrid-drive-source",
-  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-3e873aa0",
-  "thumbnail": "assets/images/blog/thumb-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-evolgear-20260922-3e873aa0.jpg",
-  "og_image": "assets/images/blog/og/og-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-evolgear-20260922-3e873aa0.jpg",
-  "gbp_image": "assets/images/gbp/gbp-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-evolgear-20260922-3e873aa0.jpg",
+  "asset_version": "reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c",
+  "thumbnail": "assets/images/blog/thumb-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
+  "og_image": "assets/images/blog/og/og-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
+  "gbp_image": "assets/images/gbp/gbp-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
   "gbp_image_required": true,
   "gbp_image_width": 1200,
   "gbp_image_height": 900,
   "gbp_image_aspect_ratio": "4:3",
-  "qa_report_path": "editorial/image-qa/body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-evolgear-20260922-3e873aa0.json",
+  "qa_report_path": "editorial/image-qa/body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.json",
   "generation_model": "gpt-image-hybrid",
   "qa_model": "gpt-5.6-sol-visual-qc",
   "publish_requires_human_approval": true,
@@ -65,29 +65,29 @@
     "scene_plausibility_version": "the-rev-scene-plausibility-v1"
   },
   "background_source": {
-    "drive_file_id": "1aU-Rsx8blQv8qeJuqw51UimNORTVL9lB",
+    "drive_file_id": "10qQnIjKsoTW0-9c_xwyLiv5juo2HCjCV",
     "cached_frame_drive_file_id": "",
     "origin_video_file_id": "",
-    "origin_video_file_name": "AI_SOURCE_photo-evolgear_20260922.jpg",
+    "origin_video_file_name": "AI_SOURCE_photo-bodycomp-scale_20261226.jpg",
     "frame_position_ratio": null,
-    "selection_reason": "THE REV.実店舗のトレーニング空間で、身体知識・運動開始・一般トレーニング記事に最も広く適合する。Drive root内のAI_SOURCE_photo-evolgear_20260922.jpgとrepo_pathは同一bytesとして検証済み。",
+    "selection_reason": "2026-12-26 店長が撮影して提供し『体組成計の話をするならこの画像を元に作ってほしい』と指示した実写（IMG_2582）。体組成計・体重・測定の記事に使う。repo_pathとDriveのファイルは同一bytes（531907 bytes）。",
     "treatment": "real THE REV source preserved as spatial truth; scene-aware customer generation; crop/depth/light harmonization allowed"
   },
   "scene_plausibility_version": "the-rev-scene-plausibility-v1",
   "scene_grounding_version": "the-rev-source-scene-v1",
   "scene_plan": {
     "version": "the-rev-source-scene-v1",
-    "source_id": "the-rev-evolgear-20260922",
-    "source_sha256": "437836aedf2116c7f051276d30aefb73e295f5f4481c8aa0c3b165f57d52f8ea",
-    "scene_type": "exercise",
+    "source_id": "the-rev-bodycomp-scale-20261226",
+    "source_sha256": "898f8b9786615b298e454c1a38ea11c248c7ddce6cc87f48acc1d73993b24dc6",
+    "scene_type": "before_start",
     "location_type": "training_area",
-    "human_action": "strength_exercise",
-    "composition_type": "medium_three_quarter_portrait",
-    "visual_role": "movement_progress",
+    "human_action": "prepare",
+    "composition_type": "wide_full_body",
+    "visual_role": "checking_readiness",
     "article_intent": "training_progress",
     "required_equipment": [],
     "subject_zone": "training_area",
-    "article_specific_directive": "BODYWEIGHT-SQUAT FRAMING (article: the thigh muscles store sugar and water and use that sugar when you squat down and stand up): one beginner customer performs a slow, controlled bodyweight squat on the open floor in front of the real rack, about halfway down, hips pushed back, chest up, knees pointing the same way as the toes, both heels flat on the floor in indoor training shoes, both hands empty and lightly clasped in front of the chest, calm focused expression. Medium three-quarter portrait from a slight front angle, customer dominant at roughly 60-70% of visual attention, face readable at small card size. No barbell, dumbbell, cable handle, bench or any equipment in the hands; do not touch, load or operate equipment. Not a cable row, not a seated pose. Never add, move or enlarge equipment. Natural hands with five fingers, natural knee and ankle angles, soft contact shadow under both feet. No smartphone, no logos or text on clothing, no trainer or staff. Keep the verified background soft with natural shallow depth-of-field so the rack and weight plates read as a secondary anchor.",
+    "article_specific_directive": "BODY-COMPOSITION-SCALE FRAMING (article: why the muscle-mass number on a body composition scale changes day to day): one adult customer stands upright on the real white body composition scale that is already on the wooden floor in the source photo, at the same spot, in front of the step up to the black-mat training floor. Both bare feet rest flat on the grey electrode pads of the scale, heels and toes fully on the scale, arms relaxed at the sides, head tilted slightly down, calmly looking at the round centre part of the scale as if checking today's reading. Full-body front three-quarter view from a slightly low camera; the customer is large in the frame (head near the top, feet and the whole scale visible near the bottom), dominant at roughly 60-70% of visual attention, face and calm expression readable at small card size. Clothing: a plain navy long-sleeve training top and plain light-grey jogger pants rolled just above the ankles (not a grey T-shirt with black leggings). Exactly one scale, same shape and colour as in the source (white rounded square, four grey pads, small round centre); do not add a screen with readable numbers, a second scale or any new equipment; do not move the scale onto the black training floor. Keep the rack, bench, dumbbells, windows and floor step exactly where they are, softly blurred as a recognizable secondary background. Natural hands with five fingers, natural bare feet with five toes, soft contact shadow under the scale and feet. No smartphone, no shoes on the scale, no logos or text on clothing, no trainer or staff.",
     "similarity": {
       "pass": true,
       "window": 12,
@@ -97,24 +97,28 @@
       "matches": [
         {
           "slug": "winter-personal-gym-clothes",
-          "score": 0,
-          "equal": [],
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "visual_role"
+          ],
           "hard_exclusion": false
         },
         {
           "slug": "personal-gym-sweat-smell-worry",
-          "score": 0,
-          "equal": [],
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "visual_role"
+          ],
           "hard_exclusion": false
         },
         {
           "slug": "long-break-strength-training-soreness",
-          "score": 0.6666666666666666,
+          "score": 0.16666666666666666,
           "equal": [
-            "scene_type",
-            "location_type",
-            "human_action",
-            "composition_type"
+            "location_type"
           ],
           "hard_exclusion": false
         },
@@ -126,59 +130,74 @@
         },
         {
           "slug": "winter-exercise-hydration-thirst",
-          "score": 0.16666666666666666,
+          "score": 0.6666666666666666,
           "equal": [
-            "location_type"
+            "scene_type",
+            "location_type",
+            "human_action",
+            "visual_role"
           ],
           "hard_exclusion": false
         },
         {
           "slug": "year-end-cleaning-back-morning",
-          "score": 0.16666666666666666,
-          "equal": [
-            "location_type"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "night-leg-cramps-winter",
-          "score": 0.3333333333333333,
-          "equal": [
-            "location_type",
-            "composition_type"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "cold-hands-feet-normal-body-temperature",
-          "score": 0.16666666666666666,
-          "equal": [
-            "composition_type"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "stiff-shoulders-2-minute-band-exercise",
-          "score": 0,
-          "equal": [],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "alcohol-strength-training-next-day",
-          "score": 0.16666666666666666,
-          "equal": [
-            "location_type"
-          ],
-          "hard_exclusion": false
-        },
-        {
-          "slug": "exercise-immunity-cold-flu-return",
           "score": 0.8333333333333334,
           "equal": [
             "scene_type",
             "location_type",
             "human_action",
-            "visual_role",
+            "composition_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.5,
+          "equal": [
+            "scene_type",
+            "human_action",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0.3333333333333333,
+          "equal": [
+            "scene_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "composition_type",
+            "visual_role"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0.5,
+          "equal": [
+            "location_type",
+            "composition_type",
             "article_intent"
           ],
           "hard_exclusion": false
@@ -194,7 +213,7 @@
   },
   "source_scene_inventory": {
     "version": "the-rev-source-scene-v1",
-    "source_sha256": "437836aedf2116c7f051276d30aefb73e295f5f4481c8aa0c3b165f57d52f8ea",
+    "source_sha256": "898f8b9786615b298e454c1a38ea11c248c7ddce6cc87f48acc1d73993b24dc6",
     "primary_location": "training_area",
     "subject_zone": "training_area",
     "visible_equipment": [
@@ -217,35 +236,36 @@
       {
         "object": "training_bench",
         "zone": "training_area"
+      },
+      {
+        "object": "medical_device",
+        "zone": "training_area",
+        "note": "家庭用の体組成計（測定器）。観察の語彙に体組成計が無いため medical_device または unknown_equipment と記録されることがある。実写の手前の木目の床に置いてある実物"
+      },
+      {
+        "object": "medical_device",
+        "zone": "reception",
+        "note": "同上（木目の床を受付側と見たときの記録）"
       }
     ],
     "allowed_generated_actions": [
       "prepare",
       "rest",
-      "observing_real_equipment",
-      "rack_adjustment",
-      "cable_operation",
-      "barbell_operation",
-      "strength_exercise"
+      "observing_real_equipment"
     ],
     "forbidden_generated_objects": [
-      "medical_device",
       "unverified_training_equipment"
     ],
     "suitable_article_intents": [
-      "facility_selection",
       "health_before_start",
       "readiness",
       "training_start",
-      "training_execution",
-      "training_progress",
-      "recovery"
+      "training_progress"
     ],
     "verification": {
-      "method": "source image visual inspection + canonical scoped registry",
-      "verified_at": "2026-10-07",
-      "note": "Rack visible at the rear of lobby photos is not permission to move/duplicate it into reception. New assets require recognition plus canonical approval, not per-job hand entry.",
-      "night_recovery_evidence": "Oct21 R5 real source/scene observation confirms an ordinary customer resting in the actual training area, geometry preserved and no equipment relocation. No accepted asset or QC verdict is implied."
+      "method": "owner-provided real photo (2026-12-26) + source image visual inspection by the column AI",
+      "verified_at": "2026-12-26",
+      "note": "体組成計は手前の木目の床にある1台だけ。増やしたり、トレーニングフロアの上へ動かしたりしない。ラック・ベンチ・ダンベルの位置も動かさない。"
     }
   },
   "automation": {
@@ -254,8 +274,8 @@
     "production_recovery_version": "v0.8.2",
     "editorial_text_qc": null,
     "source_registry": "editorial/automated-image-sources.json",
-    "selected_source_id": "the-rev-evolgear-20260922",
-    "source_repo_path": "assets/images/photo-evolgear.jpg",
+    "selected_source_id": "the-rev-bodycomp-scale-20261226",
+    "source_repo_path": "assets/images/photo-bodycomp-scale-20261226.jpg",
     "recent_similarity_window": 4,
     "recent_articles": [
       {
