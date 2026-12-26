@@ -1,12 +1,12 @@
 {
   "content_id": "BLOG-20261226-body-composition-scale-muscle-mass-varies",
-  "status": "QC_PASSED_WAITING_OWNER_IMAGE_ADOPTION",
+  "status": "DRAFT_INSERTED_NOT_PUBLISHED",
   "final_qc": {
     "score": 77,
     "publish_ready": true,
     "reviewer": "最終品質チェック係（Opus サブエージェント）。画像込み",
     "sources_opened": true,
-    "body_sha256": "570e92f5a13ad48e6a7925172c65a2dfa8f806d2ad41e9a508ae12ee80411ff9",
+    "body_sha256": "bfb0fb2f0cfd866f6c57a9441acbeb51eaf1a354d219c26a148e557e29ac79dd",
     "breakdown": {
       "読みたくなる・発見": 23,
       "この店の人らしさ": 11,
@@ -32,10 +32,11 @@
   },
   "publish_ready": true,
   "image": {
-    "attempts": 1,
-    "max": 3,
-    "result": "1回目は自動判定で不合格（題名なしでは体組成計の話と推測しにくい: article_theme_inferable_without_title のみ）。手指・顔・接地・器具・文字の崩れは本体の目視と係の目視で見つからず、RULEBOOK §7 に従い作り直さず店長の採否待ち",
-    "rejected_artifact": "GitHub Actions run 51854485872 / editorial-rejected-image-evidence-51854485872"
+    "asset_version": "reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c",
+    "attempts": 2,
+    "auto_review": "pass",
+    "owner_note": "店長提供の体組成計の実写を素材に使用"
   },
-  "reason": "下書き投入は、店長が1回目の画像を採用するか（または作り直しを指示するか）の返事待ち"
+  "reason": "下書き投入は、店長が1回目の画像を採用するか（または作り直しを指示するか）の返事待ち",
+  "draft_id": "28dbfb5d-df71-4dd2-b4e1-39a57a758e34"
 }
