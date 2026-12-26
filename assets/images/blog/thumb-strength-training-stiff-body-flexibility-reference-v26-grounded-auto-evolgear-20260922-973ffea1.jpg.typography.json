@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "strength-training-stiff-body-flexibility",
+  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-973ffea1",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "体が硬いのは",
+        "筋トレのせい？"
+      ],
+      "text_preserved": true,
+      "font_size": 66,
+      "font_size_at_320": 17.6,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.8976798411667883,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        85.8085808580858,
+        66
+      ],
+      "focus_line": 0,
+      "focus_text": "体が硬いのは",
+      "focus_scale": 1.3001300130013,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9982141805136981,
+      "block_area_ratio": 0.12048583799658741,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.0078125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 229,
+          "right": 582.75,
+          "bottom": 353,
+          "width": 518.75
+        },
+        {
+          "left": 64,
+          "top": 346.109375,
+          "right": 530.625,
+          "bottom": 441.109375,
+          "width": 466.625
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1.jpg",
+      "asset_sha256": "5397bb28bf33dbd9202215a5ac0e0503dbcb29f2b22e7edc456c59fe67ac861c",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1-preview-320.jpg",
+          "sha256": "e1a61db5b70534a3f23f0f8af628e72fbdbb3177bbedb0fc7bebf5501d0b04ac"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1-preview-400.jpg",
+          "sha256": "37972eee2f256ad0579a1e6722904ba51327208c5ff55fed764ce14ee5fddccc"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "体が硬いのは",
+        "筋トレのせい？"
+      ],
+      "text_preserved": true,
+      "font_size": 66,
+      "font_size_at_320": 17.6,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.8976798411667883,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        85.8085808580858,
+        66
+      ],
+      "focus_line": 0,
+      "focus_text": "体が硬いのは",
+      "focus_scale": 1.3001300130013,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9982141805136981,
+      "block_area_ratio": 0.12909196928205793,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.0078125,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 207,
+          "right": 582.75,
+          "bottom": 331,
+          "width": 518.75
+        },
+        {
+          "left": 64,
+          "top": 324.109375,
+          "right": 530.625,
+          "bottom": 419.109375,
+          "width": 466.625
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1.jpg",
+      "asset_sha256": "41fa71b374424097d4bbd343c3325b4d29b497a3b0d1e95f951690d16b0cb031",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1-preview-320.jpg",
+          "sha256": "af3ad9c032da4d8aea7f473729076342c2764b2d5dff345fa033eace4f1238e7"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1-preview-400.jpg",
+          "sha256": "b2f7130d9acfcf7a358bcd9650872feffa19b2e64687abccf24845c600819bbd"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "体が硬いのは",
+        "筋トレのせい？"
+      ],
+      "text_preserved": true,
+      "font_size": 63,
+      "font_size_at_320": 16.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.8911184034929133,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        82.5082508250825,
+        63
+      ],
+      "focus_line": 0,
+      "focus_text": "体が硬いのは",
+      "focus_scale": 1.3096547750013094,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9982507030121958,
+      "block_area_ratio": 0.08455235446737414,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432.4765625,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9215686274509803,
+      "fade_start": 581,
+      "fade_end": 700,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.356830663826178,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 327,
+          "right": 558.78125,
+          "bottom": 446,
+          "width": 498.78125
+        },
+        {
+          "left": 60,
+          "top": 442.40625,
+          "right": 505.421875,
+          "bottom": 533.40625,
+          "width": 445.421875
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1.jpg",
+      "asset_sha256": "78cfc7e1a6c6e1628d12796e1cb3ae92fb84edf293097ea14f5317fe329a22d0",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1-preview-320.jpg",
+          "sha256": "c89f4e47d72ce07a511976a0317a74cd704ef232a3dcf78b5c9599e4d7eb798e"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-973ffea1-preview-400.jpg",
+          "sha256": "4dfa0ac098bd30bc21a617c23391fd7e98fc85326033c1931842e0bf05db2b7a"
+        }
+      }
+    }
+  }
+}
