@@ -24,5 +24,16 @@
   "article_type": "STANDARD",
   "primary_query": "筋トレ 体 硬くなる",
   "image_headline_short": "柔軟性は\n筋トレで落ちる？",
-  "body_path": "editorial/prepublication/2026-12-27-stiff-body/article-body.md"
+  "body_path": "editorial/prepublication/2026-12-27-stiff-body/article-body.md",
+  "editorial_text_qc": {
+    "schema": "editorial-text-qc-v1",
+    "content_id": "BLOG-20261227-strength-training-stiff-body-flexibility",
+    "body_sha256": "dbcac09b48267ad616bdad7d00214b47e99fc7bf27043cf2e45085f489b83d04",
+    "evidence_sha256": "251ed4d577634177883fd9a6dd453b1ca2c3e0cbda27bc51dfec497418479ddf",
+    "pass": true,
+    "source_unverified": false,
+    "total": null,
+    "reviewer": "本体の自己点検（RULEBOOK §6.2）。最終品質チェック係の前の仮の記録",
+    "issues": []
+  }
 }
