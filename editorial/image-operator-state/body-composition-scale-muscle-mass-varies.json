@@ -10,5 +10,7 @@
   "gbp_image": "assets/images/gbp/gbp-body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.jpg",
   "qa_report_path": "editorial/image-qa/body-composition-scale-muscle-mass-varies-reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c.json",
   "asset_version": "reference-v26-grounded-auto-bodycomp-scale-20261226-6610f82c",
-  "updated_at": "2026-12-26T00:50:01.445Z"
+  "updated_at": "2026-12-26T00:50:01.445Z",
+  "xserver_verified": true,
+  "xserver_verified_at": "2026-12-26T00:50:16Z"
 }
