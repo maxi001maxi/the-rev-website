@@ -212,6 +212,13 @@
       "image_generation_calls": [],
       "completed_at": "2026-12-26T00:49:38.302Z",
       "estimated_cost_jpy": null
+    },
+    {
+      "sequence": 3,
+      "kind": "qc",
+      "status": "STARTED",
+      "at": "2026-12-26T00:49:39.608Z",
+      "confirmed_cost": null
     }
   ],
   "confirmed_cost": null
