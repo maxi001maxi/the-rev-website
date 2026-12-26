@@ -66,7 +66,7 @@ console.log('OK: 管理画面の画像Review Gateと同じ判定に通りまし�
 
 // 研究の紹介文になっている本文は、下書き投入SQLを作らない。
 const unreadable = columnReadabilityErrors({ title: article.title, description: article.description, body: article.body_markdown });
-if (unreadable.length) { console.log('NG: 本文の書き方（COLUMN_WRITING_GUIDE_V1）に通りません。'); for (const e of unreadable) console.log(` - ${e}`); process.exit(1); }
+if (unreadable.length) { console.log('NG: 本文の書き方（COLUMN_RULEBOOK §5）に通りません。'); for (const e of unreadable) console.log(` - ${e}`); process.exit(1); }
 
 // 記事JSONに無い管理用の値は、文章チェックの記録と公開日から決める
 const contentId = article.editorial_content_id || article.editorial_text_qc?.content_id;

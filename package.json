@@ -46,7 +46,8 @@
     "test:public-site-browser": "node scripts/qa-unified-site.mjs",
     "test:technical-site": "node scripts/test-technical-site.mjs",
     "test:technical-browser": "node scripts/qa-technical-site.mjs",
-    "test:production-recovery": "node --test scripts/test-editorial-production-recovery.mjs && EDITORIAL_E2E_REPORT=editorial/production-recovery/2026-10-20/DRY_RUN_RESULT.json node --test scripts/test-editorial-recovery-e2e.mjs"
+    "test:production-recovery": "node --test scripts/test-editorial-production-recovery.mjs && EDITORIAL_E2E_REPORT=editorial/production-recovery/2026-10-20/DRY_RUN_RESULT.json node --test scripts/test-editorial-recovery-e2e.mjs",
+    "test:column-qc-gate": "node --test editorial/column-llmo/qc-gate.test.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.4",
