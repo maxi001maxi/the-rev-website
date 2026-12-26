@@ -1,0 +1,248 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "筋トレ 柔軟性",
+      "period": "2026-12-27",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E7%AD%8B%E3%83%88%E3%83%AC%20%E6%9F%94%E8%BB%9F%E6%80%A7",
+      "note": "Googleの入力候補"
+    },
+    {
+      "type": "suggest",
+      "query": "筋トレ 硬くなる",
+      "period": "2026-12-27",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E7%AD%8B%E3%83%88%E3%83%AC%20%E7%A1%AC%E3%81%8F%E3%81%AA%E3%82%8B",
+      "note": "Googleの入力候補"
+    },
+    {
+      "type": "suggest",
+      "query": "筋トレ 体 硬く",
+      "period": "2026-12-27",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E7%AD%8B%E3%83%88%E3%83%AC%20%E4%BD%93%20%E7%A1%AC%E3%81%8F",
+      "note": "Googleの入力候補"
+    },
+    {
+      "type": "suggest",
+      "query": "可動域 筋トレ",
+      "period": "2026-12-27",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E5%8F%AF%E5%8B%95%E5%9F%9F%20%E7%AD%8B%E3%83%88%E3%83%AC",
+      "note": "Googleの入力候補"
+    }
+  ],
+  "search_console_status": "取得せず（RULEBOOK §4.4 C2: 当サイトの Search Console は需要の根拠にしない）",
+  "lead_answer": "それでも、筋トレで体が硬くなるわけではありません。",
+  "claims": [
+    {
+      "text": "筋トレで体が硬くなった？",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/36622555/"
+    },
+    {
+      "text": "筋力と柔らかさを一緒に育てる「下ろす深さ」",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "筋トレの翌日に体が硬く感じるのは、筋肉痛の時期の張りで、伸ばせる範囲が一時的に狭くなっているからです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12617692/"
+    },
+    {
+      "text": "長い目で柔らかさを左右するのは重さより、どこまで下ろしたか。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "床で止まる動きだけで終わらせない工夫と、筋力と一緒に柔らかさを育てる始め方をまとめました。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "筋トレの翌日、前屈で手が床から遠い。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "太ももを触ると、ぱんと張っている。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "それでも、筋トレで体が硬くなるわけではありません。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/36622555/"
+    },
+    {
+      "text": "動かし方しだいで、むしろ柔らかくなりやすい運動です。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/36622555/"
+    },
+    {
+      "text": "翌日の硬さの正体は、筋肉痛の時期の張りです。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12617692/"
+    },
+    {
+      "text": "この間は、伸ばせる範囲が一時的に狭くなります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12617692/"
+    },
+    {
+      "text": "張りが引けば戻ります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12617692/"
+    },
+    {
+      "text": "その間の過ごし方は[筋肉痛があるとき、筋トレは休むべき？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/muscle-soreness-should-i-train/)に書いています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "柔らかさを左右するのは、重さより「下ろす深さ」",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "スクワットでしゃがんでいくとき、太ももの前とお尻の筋肉は、伸ばされながら体を支えています。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "ベンチでバーを胸まで下ろすときの胸の筋肉も同じです。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "この「伸ばされながら力を出す」時間が、柔らかさを育てます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "伸びた所で力を出す経験を重ねるうちに、体はその深さを「ここまでは大丈夫」と受け入れやすくなります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "筋肉の線維の束が長くなる、という報告もあります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "裏を返すと、毎回浅い所で止めていると、その先は育ちにくいままです。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "重すぎて半分までしかしゃがめないやり方が続くと、「筋トレで硬くなった」と感じやすくなります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "床で止まる種目だけだと、奥まで届きにくい",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "腕立て伏せは、胸が床に着いた所で止まります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "55の研究をまとめた報告でも、自分の体重だけで行う筋トレでは関節の動く範囲の広がりがはっきりせず、床で止まって奥まで届きにくいことが理由のひとつと考えられています。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "自重がだめなのではありません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "自重のスクワットは深くしゃがめます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "床で止まる種目だけで終わらせず、バーやダンベルで一番下まで下ろせる種目も入れると、奥まで動かす時間がつくれます💪",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "張りが引いた日に、軽い重さで深く",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋肉痛の張りが残る日は、深さを欲張らない",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "張りが引いたら、軽い重さで、痛みのない範囲の一番下まで",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "深さが出ないときは、先に重さを下げる",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "下ろす動きを急がない",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "重さの決め方は[筋トレは追い込まないと意味がない？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/training-how-hard-to-push/)も参考にしてください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "膝や腰に痛みがある人、治療中の病気がある人は、深くしゃがむ前に医師に相談してください。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "動かして鋭い痛みが出たら、そこで止めます。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "参考：[Alizadeh ほか「Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis」（2023）](https://pubmed.ncbi.nlm.nih.gov/36622555/)／[Cheung ほか「Delayed onset muscle soreness: treatment strategies and performance factors」（2003）](https://pubmed.ncbi.nlm.nih.gov/12617692/)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "新大宮のジムから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}では、{{fact:equipment.rack}}。",
+      "source": "[facts.md] name.short, equipment.rack"
+    },
+    {
+      "text": "ラックでは、{{fact:equipment.rack_use}}、バーを下ろしていく種目ができます。",
+      "source": "[facts.md] equipment.rack_use"
+    },
+    {
+      "text": "{{fact:session.posture_check}}。",
+      "source": "[facts.md] session.posture_check"
+    },
+    {
+      "text": "初回体験は、{{fact:service.training}}が{{fact:trial.training_minutes}}で{{fact:trial.price}}です。",
+      "source": "[facts.md] service.training, trial.training_minutes, trial.price"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_stiffbody)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:address.store}}／{{fact:access.station}}／{{fact:access.parking}}",
+      "source": "[facts.md] address.store, access.station, access.parking"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "柔軟性は",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋トレで落ちる？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "そんなときは、筋肉痛の時期の張りで、伸ばせる範囲が一時的に狭くなっていることがあります。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/12617692/"
+    },
+    {
+      "text": "長い目で柔らかさを左右するのは、重さより「どこまで下ろしたか」。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/"
+    },
+    {
+      "text": "張りが引いた日に、軽い重さで、痛みのない範囲の一番下まで下ろしてみてください🏋️",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}
