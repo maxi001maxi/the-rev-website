@@ -1,0 +1,141 @@
+{
+  "schema": "editorial-image-api-ledger-v1",
+  "slug": "strength-training-stiff-body-flexibility",
+  "asset_version": "reference-v26-grounded-auto-evolgear-20260922-f037745c",
+  "source_sha256": "437836aedf2116c7f051276d30aefb73e295f5f4481c8aa0c3b165f57d52f8ea",
+  "scene_plan": {
+    "version": "the-rev-source-scene-v1",
+    "source_id": "the-rev-evolgear-20260922",
+    "source_sha256": "437836aedf2116c7f051276d30aefb73e295f5f4481c8aa0c3b165f57d52f8ea",
+    "scene_type": "exercise",
+    "location_type": "training_area",
+    "human_action": "strength_exercise",
+    "composition_type": "medium_three_quarter_portrait",
+    "visual_role": "movement_progress",
+    "article_intent": "training_progress",
+    "required_equipment": [],
+    "subject_zone": "training_area",
+    "article_specific_directive": "DEEP-SQUAT FRAMING (article: strength training does not make the body stiff; flexibility depends on how deep you lower, e.g. the bottom of a squat): one adult customer performs a slow, controlled bodyweight squat and is shown near the bottom position: hips lowered to about knee height or slightly below, thighs roughly parallel to the floor, torso leaning slightly forward with a long straight back, both arms extended straight forward at shoulder height for balance with empty open hands, both feet flat on the dark floor tiles about shoulder-width apart with toes turned slightly out, heels down, knees pointing the same direction as the toes. Calm, focused expression as if feeling the stretch at the bottom. Landscape medium three-quarter portrait from a slightly low camera. IMPORTANT PLACEMENT: the customer is on the RIGHT HALF of the frame (head and body centered at roughly 62-70% of the frame width), on the open floor in front of the real EVOLGEAR rack, facing toward the left side of the frame; keep the LEFT 40% of the frame as calm, softly blurred background (rack, plates, wall) with no part of the face, head or arms in it, because headline text will be placed there. The customer dominates roughly 60-70% of visual attention, face readable at small card size. Clothing: a plain dark-green short-sleeve T-shirt, plain black training shorts over black leggings, light-grey indoor training shoes. Keep the EVOLGEAR rack, plates with their real logos, cable stack, bench, window and ceiling exactly as in the source, softly blurred as a recognizable secondary background; do not add, move or enlarge any equipment; no dumbbells, no barbell on the shoulders. Natural hands with five fingers, both feet grounded with soft contact shadows, correct scale against the rack. No smartphone, no logos or text on clothing, no trainer, staff or any second person, no mirror reflection of a person.",
+    "similarity": {
+      "pass": true,
+      "window": 12,
+      "compared": 12,
+      "unknown_count": 0,
+      "penalty": 0.8333333333333334,
+      "matches": [
+        {
+          "slug": "body-composition-scale-muscle-mass-varies",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-personal-gym-clothes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-gym-sweat-smell-worry",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "long-break-strength-training-soreness",
+          "score": 0.6666666666666666,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "personal-training-30-vs-60-minutes",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "winter-exercise-hydration-thirst",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "year-end-cleaning-back-morning",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "night-leg-cramps-winter",
+          "score": 0.3333333333333333,
+          "equal": [
+            "location_type",
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "cold-hands-feet-normal-body-temperature",
+          "score": 0.16666666666666666,
+          "equal": [
+            "composition_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "stiff-shoulders-2-minute-band-exercise",
+          "score": 0,
+          "equal": [],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "alcohol-strength-training-next-day",
+          "score": 0.16666666666666666,
+          "equal": [
+            "location_type"
+          ],
+          "hard_exclusion": false
+        },
+        {
+          "slug": "exercise-immunity-cold-flu-return",
+          "score": 0.8333333333333334,
+          "equal": [
+            "scene_type",
+            "location_type",
+            "human_action",
+            "visual_role",
+            "article_intent"
+          ],
+          "hard_exclusion": false
+        }
+      ]
+    }
+  },
+  "headline": "柔軟性は\n筋トレで落ちる？",
+  "thumbnail": "assets/images/blog/thumb-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-f037745c.jpg",
+  "og": "assets/images/blog/og/og-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-f037745c.jpg",
+  "gbp": "assets/images/gbp/gbp-strength-training-stiff-body-flexibility-reference-v26-grounded-auto-evolgear-20260922-f037745c.jpg",
+  "contract_sha256": "825b67c331d787e748a2e099fe8094a5998dac35ac9d286301436c176fe4a176",
+  "calls": [
+    {
+      "sequence": 1,
+      "kind": "generation",
+      "status": "STARTED",
+      "at": "2026-12-26T22:10:49.227Z",
+      "confirmed_cost": null
+    }
+  ],
+  "confirmed_cost": null
+}
