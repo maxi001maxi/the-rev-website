@@ -8,7 +8,7 @@ Editorial / Websiteの実行ロジックやPublish Gateは、このリポジト�
 
 ## コラム生成・PDCA（新しいセッションは最初に読む）
 
-コラムの作成・サムネイル・毎週の改善（Search Console → 分類 → 最大3本）・費用の扱い・モデルの使い分けは `docs/operations/COLUMN_PDCA_PROTOCOL_V1.md` に従う。作業の前に必ず読む。
+コラム制作のルールは `docs/operations/COLUMN_RULEBOOK.md` の1冊だけ（2026-12-16 統合）。作業の前に、`docs/operations/COLUMN_FEEDBACK_LOG.md`（店長の指摘）→ RULEBOOK → `the-rev-ops/docs/llmo/facts.md`（店の事実）の順に読む。旧 `COLUMN_PDCA_PROTOCOL_V1.md` などは経緯の記録で、食い違えば RULEBOOK が勝つ。下の Daily Editorial の節とコラムのテーマ選び・実行時刻が食い違う点は `COLUMN_RULEBOOK_CONFLICTS.md` を参照。
 記事別の実績と改善記録はマスターシートの `42_BLOG_PERFORMANCE` / `43_BLOG_IMPROVEMENT_LOG`。
 
 ## Vercel Release / Deployment Budget
