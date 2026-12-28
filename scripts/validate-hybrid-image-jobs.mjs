@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { sceneGroundingRequired,sceneGroundingPass } from '../lib/editorialSceneGrounding.mjs';
+import { sceneGroundingRequired,sceneGroundingPass,ownerAdoptedView } from '../lib/editorialSceneGrounding.mjs';
 import {
   HYBRID_IMAGE_FORMAT,
   hybridQaReady,
@@ -231,7 +231,7 @@ function validateJob(jobPath) {
     assertEqual(gbpSize.height, HYBRID_IMAGE_FORMAT.output.gbp.height, `${name}: GBP height mismatch`);
   }
 
-  const qa = readJson(qaPath);
+  const qa = ownerAdoptedView(readJson(qaPath));
   if (sceneGroundingRequired({...qa,asset_version:job.asset_version})) {
     assertTrue(sceneGroundingPass(qa),`${name}: source/scene evidence rejected`);
     for (const [key,p] of Object.entries({source:job.automation.source_repo_path,scene:job.generated_scene_path,thumbnail:job.thumbnail,og:job.og_image,gbp:job.gbp_image})) {
