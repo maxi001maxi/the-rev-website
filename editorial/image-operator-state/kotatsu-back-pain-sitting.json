@@ -1,0 +1,14 @@
+{
+  "slug": "kotatsu-back-pain-sitting",
+  "status": "READY_CANDIDATE",
+  "attempts_total": 1,
+  "max_attempts": 1,
+  "job_path": "editorial/hybrid-image-jobs/kotatsu-back-pain-sitting.json",
+  "generated_scene_path": "assets/images/editorial-generated/kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae-scene.png",
+  "thumbnail": "assets/images/blog/thumb-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae.jpg",
+  "og_image": "assets/images/blog/og/og-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae.jpg",
+  "gbp_image": "assets/images/gbp/gbp-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae.jpg",
+  "qa_report_path": "editorial/image-qa/kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae.json",
+  "asset_version": "reference-v26-grounded-auto-4387-75-1ba33dae",
+  "updated_at": "2026-12-28T22:10:08.481Z"
+}

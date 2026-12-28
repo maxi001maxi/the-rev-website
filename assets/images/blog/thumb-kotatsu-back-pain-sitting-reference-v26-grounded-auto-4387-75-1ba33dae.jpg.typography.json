@@ -1,0 +1,209 @@
+{
+  "revision": "thumbnail-golden-typography-v1",
+  "slug": "kotatsu-back-pain-sitting",
+  "asset_version": "reference-v26-grounded-auto-4387-75-1ba33dae",
+  "pass": true,
+  "variants": {
+    "thumbnail": {
+      "pass": true,
+      "lines": [
+        "こたつの腰痛",
+        "お尻を高く"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9093155063759711,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        78,
+        102.97029702970298
+      ],
+      "focus_line": 1,
+      "focus_text": "お尻を高く",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9980043398180901,
+      "block_area_ratio": 0.14138317807581907,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 337.3359375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8862745098039215,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.933147579685566,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 214,
+          "right": 536.6875,
+          "bottom": 326,
+          "width": 472.6875
+        },
+        {
+          "left": 64,
+          "top": 315.359375,
+          "right": 582.75,
+          "bottom": 463.359375,
+          "width": 518.75
+        }
+      ],
+      "asset_path": "assets/images/blog/thumb-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae.jpg",
+      "asset_sha256": "fae816cfc28d553db1b8b4b0cef7c16b013e46574bd6e7b0e9ebf64f10a01d20",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/thumb-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae-preview-320.jpg",
+          "sha256": "8164f0ad0a1b1edd8bb959fc1c4cd94432b566bbce802ae528f79ced68bc298f"
+        },
+        "400": {
+          "path": "assets/images/blog/thumb-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae-preview-400.jpg",
+          "sha256": "f598c36c3b63056146741ee81a17da5915d049c59533c595f7f10cc7947ac037"
+        }
+      }
+    },
+    "og": {
+      "pass": true,
+      "lines": [
+        "こたつの腰痛",
+        "お尻を高く"
+      ],
+      "text_preserved": true,
+      "font_size": 78,
+      "font_size_at_320": 20.8,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9093155063759711,
+      "layout_rule": "golden-wide-v1",
+      "line_font_sizes": [
+        78,
+        102.97029702970298
+      ],
+      "focus_line": 1,
+      "focus_text": "お尻を高く",
+      "focus_scale": 1.3201320132013201,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9980043398180901,
+      "block_area_ratio": 0.15148197650980616,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 315.3359375,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.8862745098039215,
+      "fade_start": 605,
+      "fade_end": 742,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 4.933147579685566,
+      "line_rects": [
+        {
+          "left": 64,
+          "top": 192,
+          "right": 536.6875,
+          "bottom": 304,
+          "width": 472.6875
+        },
+        {
+          "left": 64,
+          "top": 293.359375,
+          "right": 582.75,
+          "bottom": 441.359375,
+          "width": 518.75
+        }
+      ],
+      "asset_path": "assets/images/blog/og/og-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae.jpg",
+      "asset_sha256": "3b46466afe54ca253d0759618d1bd331b4a90fc9c018e03221e74e27c498fb10",
+      "previews": {
+        "320": {
+          "path": "assets/images/blog/og/og-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae-preview-320.jpg",
+          "sha256": "60008882cdf6fa7434e29ac28affdbd3f28da51313a6ddd29da3ff42a1eb2375"
+        },
+        "400": {
+          "path": "assets/images/blog/og/og-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae-preview-400.jpg",
+          "sha256": "1e5c6dc0953efbf66bfc821ebf61f4b29f8543b3c6bda40293aacb9521d7ff80"
+        }
+      }
+    },
+    "gbp": {
+      "pass": true,
+      "lines": [
+        "こたつの腰痛",
+        "お尻を高く"
+      ],
+      "text_preserved": true,
+      "font_size": 67,
+      "font_size_at_320": 17.866666666666667,
+      "line_count": 2,
+      "line_height": 1.12,
+      "line_balance": 0.9232804314561425,
+      "layout_rule": "golden-gbp-v1",
+      "line_font_sizes": [
+        67,
+        87.12871287128714
+      ],
+      "focus_line": 1,
+      "focus_text": "お尻を高く",
+      "focus_scale": 1.3004285503177184,
+      "hierarchy_kind": "lines",
+      "hierarchy_pass": true,
+      "label_subordinate": true,
+      "label_removed": true,
+      "bottom_mark_removed": true,
+      "width_occupancy": 0.9977994985777874,
+      "block_area_ratio": 0.0782978116948219,
+      "safe_area_pass": true,
+      "fade_contains_text": true,
+      "layout_balance_revision": "centered-organic-v1",
+      "headline_center_y": 432.3046875,
+      "paper_profile": "local-curved-veil",
+      "veil_profile": "canonical-bezier-v1",
+      "paper_opacity_floor": 0.9176470588235294,
+      "fade_start": 521,
+      "fade_end": 640,
+      "fade_vertical_tail": 125,
+      "contrast_floor": 5.308677408263676,
+      "line_rects": [
+        {
+          "left": 60,
+          "top": 325,
+          "right": 466.03125,
+          "bottom": 421,
+          "width": 406.03125
+        },
+        {
+          "left": 60,
+          "top": 417.03125,
+          "right": 498.90625,
+          "bottom": 542.03125,
+          "width": 438.90625
+        }
+      ],
+      "asset_path": "assets/images/gbp/gbp-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae.jpg",
+      "asset_sha256": "28153fc4881a052796ea9e7f8316d8bfe93ea07f07ae24c16ac3a133883f76da",
+      "previews": {
+        "320": {
+          "path": "assets/images/gbp/gbp-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae-preview-320.jpg",
+          "sha256": "6b645829d2b1e5616089990ea55dfd0cb4b6ab92484d0cd00686eed36dad9a9b"
+        },
+        "400": {
+          "path": "assets/images/gbp/gbp-kotatsu-back-pain-sitting-reference-v26-grounded-auto-4387-75-1ba33dae-preview-400.jpg",
+          "sha256": "2325acac4190ba83d1c9891f3421df780aa13cebb4df12a979920665d1c30df8"
+        }
+      }
+    }
+  }
+}
