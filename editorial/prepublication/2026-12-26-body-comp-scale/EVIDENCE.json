@@ -66,8 +66,8 @@
       "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
     },
     {
-      "text": "比べるなら、毎回同じ条件で測った数字どうしです。",
-      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+      "text": "数字を見比べるなら、まず測る時間と食事のタイミングをそろえます。",
+      "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
     },
     {
       "text": "電気は、水の多い筋肉を通っていく",
@@ -94,7 +94,7 @@
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25911631/"
     },
     {
-      "text": "ごはんやお餅をたくさん食べた翌日は、筋肉の糖と水が増えます。",
+      "text": "ごはんやお餅をたくさん食べた翌日は、筋肉の糖と水が増えやすくなります。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/28410328/"
     },
     {
@@ -102,7 +102,7 @@
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/11566645/"
     },
     {
-      "text": "X線で体の中身を測る機械でも、2日間、糖質をかなり多めにとって筋肉に糖をためただけで、筋肉などの量が2〜3%多く出たという報告があります。",
+      "text": "X線で体の中身を測る機械でも、2日間、糖質をかなり多めにとって筋肉に糖をためただけで、筋肉などの量が2%ほど多く出たという報告があります。",
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/28410328/"
     },
     {
@@ -110,7 +110,7 @@
       "source": "[一次情報URL] https://pubmed.ncbi.nlm.nih.gov/25911631/"
     },
     {
-      "text": "運動の直後や、汗をかいたあとに測ると、低めに出やすくなります。",
+      "text": "運動の直後や、汗をかいたあとに測ると、筋肉量は低めに出やすくなります。",
       "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
     },
     {
@@ -154,16 +154,8 @@
       "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
     },
     {
-      "text": "前の週の、同じ条件で測った数字と並べて見てください📝 体の変化を数字以外で見る方法は[筋肉量が増えない＝筋トレは無駄？",
+      "text": "前の週に同じ条件で測った数字と並べて、流れで見ます⚖️",
       "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
-    },
-    {
-      "text": "](/blog/muscle-mass-not-increasing-progress-signs/)に、食事と運動の間のとり方は[食後すぐに筋トレしていい？",
-      "source": "[事実なし]"
-    },
-    {
-      "text": "](/blog/workout-after-meal-timing/)にまとめています。",
-      "source": "[事実なし]"
     },
     {
       "text": "心臓ペースメーカーなど、体の中に電気で動く医療機器を入れている人は、体組成計を使わないでください。",
@@ -175,7 +167,7 @@
     },
     {
       "text": "参考：[体脂肪の測定方法と体脂肪計（健康長寿ネット）](https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html)／[Fernández-Elías ほか「Relationship between muscle water and glycogen recovery after prolonged exercise in the heat in humans」（2015）](https://pubmed.ncbi.nlm.nih.gov/25911631/)／[Bone ほか「Manipulation of Muscle Creatine and Glycogen Changes Dual X-ray Absorptiometry Estimates of Body Composition」（2017）](https://pubmed.ncbi.nlm.nih.gov/28410328/)／[Slinde & Rossander-Hulthén「Bioelectrical impedance: effect of 3 identical meals on diurnal impedance variation and calculation of body composition」（2001）](https://pubmed.ncbi.nlm.nih.gov/11566645/)",
-      "source": "[事実なし]"
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
     },
     {
       "text": "新大宮のジムから",
@@ -251,6 +243,26 @@
     },
     {
       "text": "体組成計",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体組成計の筋肉量は、体の水を通る電気から計算しています⚖️",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "見比べるときは、朝の食事前など同じ条件で測った数字を並べてください。",
+      "source": "[一次情報URL] https://www.tyojyu.or.jp/net/kenkou-tyoju/tairyoku-kiki/himando-taishibou.html"
+    },
+    {
+      "text": "筋肉量の数字が伸びないときの見方は[筋肉量が増えない＝筋トレは無駄？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/muscle-mass-not-increasing-progress-signs/)、食事との間隔は[食後すぐに筋トレしていい？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/workout-after-meal-timing/)に書いています。",
       "source": "[事実なし]"
     }
   ]
