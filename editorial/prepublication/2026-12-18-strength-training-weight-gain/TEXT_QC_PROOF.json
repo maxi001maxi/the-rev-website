@@ -1,0 +1,15 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261218-weightgain",
+  "body_sha256": "44a967a912026069f50d118d7f8bdf2c12295da29448aa3511f6a8236a0203ea",
+  "evidence_sha256": "f8bea515940682c1d6ddcde309b15fe20ada0ead63e565465914315234afcdf8",
+  "pass": false,
+  "source_unverified": true,
+  "issues": [
+    "最終品質チェック係（関所2）がまだ。合格するまで下書きに入れない"
+  ],
+  "total": 0,
+  "reviewer": "未実施（関所2の前）",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-17T21:57:51.795740Z"
+}
