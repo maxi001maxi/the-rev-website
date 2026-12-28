@@ -1,0 +1,277 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "タンパク質 体重",
+      "period": "2026-12-19",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA%20%E4%BD%93%E9%87%8D",
+      "note": "入力候補に『体重の何倍』『体重の2倍』『体重×1.6』『体重の2倍 いらない』など10件"
+    },
+    {
+      "type": "muse",
+      "query": "たんぱく質は体重1kgあたり何g",
+      "period": "2026-11〜12",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12333095722",
+      "note": "MUSE 12/12 Q4（テーマの根拠のみ。本文の根拠にしない）。Q5 も同じ問い"
+    },
+    {
+      "type": "muse",
+      "query": "タンパク質 体重の何倍",
+      "period": "2026-12-19",
+      "url": "https://www.lifehacker.jp/article/how-much-protein-you-need/",
+      "note": "上位は1.2〜2.0gの幅で答え、1回の量や『2倍はいらない』の理由は書いていない（Oggi・東洋経済も同様）"
+    }
+  ],
+  "search_console_status": "取得していない（当サイトの Search Console はテーマの根拠にしない決まりのため）",
+  "lead_answer": "筋トレをしているなら、1日に体重×1.6g（体重60kgなら約96g）が目安です。",
+  "claims": [
+    {
+      "text": "タンパク質は体重の何倍？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋トレ中は1.6倍が目安、2倍にしなくていい理由",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "筋トレ中の1日の目安は体重×1.6g、国の推奨量は一般の大人で男性65g・女性50g。",
+      "source": "[一次情報URL] https://h-crisis.niph.go.jp/wp-content/uploads/2025/02/001396865.pdf"
+    },
+    {
+      "text": "体重の2倍まで増やさなくていい理由と、1回の食事で体重×0.4gを数える方法、2倍が要らないと言い切れない人をまとめました。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "タンパク質は体重の何倍とればいいか。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋トレをしているなら、1日に体重×1.6g（体重60kgなら約96g）が目安です。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "よく聞く「体重の2倍」まで増やさなくても、多くの人は大丈夫。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "増やす前に、1回の食事に体重×0.4gあるかを数えてみてください。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "筋トレをしている人：1日に体重×1.6g。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "1回の食事なら体重×0.4g（60kgで24g）",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "一般の大人（国の推奨量）：1日に男性65g、女性50g（18〜64歳）",
+      "source": "[一次情報URL] https://h-crisis.niph.go.jp/wp-content/uploads/2025/02/001396865.pdf"
+    },
+    {
+      "text": "食事を減らしている時期の人と、体重が多めの人は、この計算に少し注意がいります。",
+      "source": "[一次情報URL] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295067/"
+    },
+    {
+      "text": "腎臓の病気がある人や、健診で腎臓の数値を指摘された人は、増やす前に医師に相談を。",
+      "source": "[一次情報URL] https://h-crisis.niph.go.jp/wp-content/uploads/2025/02/001396865.pdf"
+    },
+    {
+      "text": "体重の2倍まで増やしても、筋肉の伸びは頭打ち",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "筋トレを続けた人を比べた49の試験をまとめると、たんぱく質を体重×1.6gより増やしても、筋肉の増え方はほとんど上乗せされませんでした。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "1.6gは真ん中の目安で、人によって上にも下にも幅があります。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "体の中では、一度にたくさん入ってきたたんぱく質ほど、筋肉の材料になりきらず、エネルギーとして燃やされる分が増えます。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "全部が無駄になるわけではありません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "でも、量を倍にしても、筋肉が倍の速さで育つわけではないのです。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "工事現場に資材を2倍運んでも、大工さんの人数が同じなら、家は2倍の速さでは建ちません。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "それと似ています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "1日の合計より、「1回の量」を数える",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "数えやすいのは、1回の食事で体重×0.4g。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "体重60kgなら1回24gを、1日に4回です。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "3食の人は、間食の時間にもう1回。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "たとえば卵は、100gあたりたんぱく質12.2g。",
+      "source": "[一次情報URL] https://www.jpa.or.jp/keiran_root/pdf/20201225_01.pdf"
+    },
+    {
+      "text": "1回の24gを卵だけでとるなら、約200g分になります🥚 1品で届かせようとせず、卵に納豆、魚や肉、牛乳などを組み合わせるほうが現実的です。",
+      "source": "[一次情報URL] https://www.jpa.or.jp/keiran_root/pdf/20201225_01.pdf"
+    },
+    {
+      "text": "まずは、たんぱく質のおかずが少ない回を見つけて、そこに1品足す。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "プロテインは、食事で足りない回の助っ人くらいで十分です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "「2倍はいらない」と言い切れない人",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "食事を減らしている時期の人：体重×1.6gは、食事を減らしていない人のデータから出た目安です。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "減量中にそのまま当てはめないでください",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "体重が多めの人：体重にそのまま掛けると、脂肪の分まで数えることになります。",
+      "source": "[一次情報URL] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295067/"
+    },
+    {
+      "text": "脂肪を除いた体の重さで考えるほうが合う、という見方があります",
+      "source": "[一次情報URL] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295067/"
+    },
+    {
+      "text": "国の基準では、とりすぎの上限は決められていません。",
+      "source": "[一次情報URL] https://h-crisis.niph.go.jp/wp-content/uploads/2025/02/001396865.pdf"
+    },
+    {
+      "text": "腎臓への影響を決める根拠がまだ足りないためです。",
+      "source": "[一次情報URL] https://h-crisis.niph.go.jp/wp-content/uploads/2025/02/001396865.pdf"
+    },
+    {
+      "text": "だからこそ、腎臓に不安がある人は、自分の判断で増やさず、先に医師に相談してください。",
+      "source": "[一次情報URL] https://h-crisis.niph.go.jp/wp-content/uploads/2025/02/001396865.pdf"
+    },
+    {
+      "text": "参考：[たんぱく質の推奨量と上限（日本人の食事摂取基準2025年版の策定ポイント・厚生労働省）](https://h-crisis.niph.go.jp/wp-content/uploads/2025/02/001396865.pdf)／[1.6gで頭打ち（Mortonほか、Br J Sports Med）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/)／[1回0.4g・1日4回（Schoenfeld・Aragon、J Int Soc Sports Nutr）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/)／[体重で一律に掛ける計算の限界（Geislerほか、Nutrients）](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295067/)／[鶏卵のたんぱく質（日本食品標準成分表2020年版（八訂）・日本養鶏協会）](https://www.jpa.or.jp/keiran_root/pdf/20201225_01.pdf)",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "新大宮のジムから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}では、{{fact:join.first_measure}}。",
+      "source": "[facts.md] name.short, join.first_measure"
+    },
+    {
+      "text": "体重にそのまま掛けてよいか迷う人も、減量中で食事の量に迷う人も、測った数字を見ながら一緒に考えましょう💪",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "{{fact:service.meal}}は、{{fact:meal.monthly}}。",
+      "source": "[facts.md] service.meal, meal.monthly"
+    },
+    {
+      "text": "「1回24gって、うちの朝ごはんだと何を足せばいい？",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "」くらいの相談から大丈夫です。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "食べる時間の考え方は[食後すぐに筋トレしていい？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/workout-after-meal-timing/)に、体重以外で見る変化は[数字に出ない3つの進歩](/blog/muscle-mass-not-increasing-progress-signs/)にまとめています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "初回体験は、{{fact:service.training}}が{{fact:trial.training_minutes}} {{fact:trial.price}}。",
+      "source": "[facts.md] service.training, trial.training_minutes, trial.price"
+    },
+    {
+      "text": "{{fact:access.station}}、{{fact:access.parking}}です。",
+      "source": "[facts.md] access.station, access.parking"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_protein)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "タンパク質は",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "体重の何倍？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "タンパク質、体重の何倍とる？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "「タンパク質は体重の2倍」と聞いて、プロテインを買い足そうか迷っていませんか？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "筋トレ中の1日の目安は、体重×1.6g。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "体重60kgなら約96gです。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "それより増やしても、筋肉の伸びはほとんど上乗せされません。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+    },
+    {
+      "text": "60kgなら1回24gです。",
+      "source": "[一次情報URL] https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/"
+    },
+    {
+      "text": "卵だけなら約200g分なので、納豆や魚、牛乳と組み合わせて、たんぱく質のおかずが少ない回に1品足すところから🥚",
+      "source": "[一次情報URL] https://www.jpa.or.jp/keiran_root/pdf/20201225_01.pdf"
+    },
+    {
+      "text": "食事を減らしている時期の人、体重が多めの人、腎臓の数値を健診で指摘された人の注意点も、コラムにまとめました📖",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}
