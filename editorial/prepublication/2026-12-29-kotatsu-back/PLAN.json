@@ -175,5 +175,30 @@
  "self_check": [
   "FEEDBACK_LOG NG 照合（16件）: 検索の意図（冒頭2文で原因と直し方）／仕組み→スクワット・デッドリフトの下ろす所→だからこうする／なだめる一文なし／絵文字は本文1つ・顔なし／店名は題名に入れない／研究の文は1文",
   "効果の約束なし、受診の目安あり（日本整形外科学会）"
- ]
+ ],
+ "image_notes": "training_start・training_execution・training_progress は直近12本と重なり候補0（§12）。題名と説明文に『疲れ』を入れて readiness（座って休む場面）にし、記事の主題『座り方』と合わせた。背景は the-rev-frame-4387-75（12/17 以来、直近4本と重ならない）。見出し『こたつで／腰が痛い？』は直近25件と近似で止まったため『こたつの腰痛／お尻を高く』。場面の指示: 女性の顧客役がベンチに背すじを立てて座る・右半分に置く（GBP版のぼかし対策）",
+ "image_attempts": [
+  {
+   "n": 1,
+   "source": "the-rev-frame-4387-75",
+   "asset_version": "reference-v26-grounded-auto-4387-75-1ba33dae",
+   "result": "合格（READY_CANDIDATE、Xserver検証済み）。本体の目視で手指・接地・文字の崩れなし。GBP版もぼかしが人物にかからない"
+  }
+ ],
+ "gate2": {
+  "reviewer": "最終品質チェック係（別の Opus サブエージェント・1回）",
+  "score": 84,
+  "publish_ready": true,
+  "major_rewrite": false
+ },
+ "draft": {
+  "table": "admin_article_drafts",
+  "id": "ff8d59f8-3a96-4807-ba7e-09c8d01bd4b1",
+  "publish_status": "NOT_PUBLISHED",
+  "source_path": "",
+  "body_sha_trimmed": "44d0332f95db6b5ec864cbfde785afe43335e21fde2376acecfd1ee60d9c31c1",
+  "checked_at": "2026-12-29",
+  "prod_images_match_github": true,
+  "gbp_sheet_row": "22_GBP_POST 51行目（読み戻し済み）"
+ }
 }
