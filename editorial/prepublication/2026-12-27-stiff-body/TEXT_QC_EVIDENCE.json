@@ -1,0 +1,56 @@
+{
+  "content_id": "BLOG-20261227-strength-training-stiff-body-flexibility",
+  "status": "DRAFT_INSERTED_NOT_PUBLISHED",
+  "final_qc": {
+    "score": 81,
+    "publish_ready": true,
+    "reviewer": "最終品質チェック係（Opus サブエージェント）。画像込み",
+    "sources_opened": true,
+    "body_sha256": "0fef5bad003f4e86858e2069aabfd9105243764dececa0c76001cd005fe0334b",
+    "breakdown": {
+      "読みたくなる・発見": 23,
+      "この店の人らしさ": 10,
+      "冒頭の答え・SEO/LLMO/GEO": 18,
+      "事実と出典": 18,
+      "画像・GBP・ストーリー": 12
+    },
+    "score_before": 72,
+    "fixed": [
+      "『伸ばされながら力を出す時間が柔らかさを育てます』の言い切りを『重りを持った大きなストレッチのようなもの』＋『と考えられています』に（論文は収縮の種類で差なし）",
+      "出典の無い『重すぎると硬くなったと感じやすい』を『重さを見直す合図』の行動の文に",
+      "冒頭に『これまで運動してこなかった人ほど広がりやすい』を追加（抄録どおり）",
+      "『翌日の硬さの正体は』を『多くは』に弱めた",
+      "店の節をラックと姿勢チェックが記事の主題（下ろす深さ）につながる形に",
+      "説明文の先頭に答えを置いた",
+      "GBP文を冒頭で答える形に",
+      "ストーリーの白い枠を見出しに答える一文から"
+    ],
+    "remaining": [
+      "GBP画像で左の白いぼかしが人物の手先と前腕にかかる（12/22の店長の指摘と同じ種類。画像は3回目で作り直せない）",
+      "店らしさは設備と姿勢チェックの事実どまり（店長の言葉・現場の場面は無い）",
+      "説明文が長め",
+      "GBP文の絵文字🏋️は人物の形（顔の表情は無い）"
+    ],
+    "sources_note": "PMC全文はWebFetch、PubMed抄録2本はFirecrawlで取得して照合",
+    "checked_body_sha256": "5674f4c9643199774a1d3fa67408328b9c8d5763638020a971c86fe3a7983dfe",
+    "sha_note": "body_sha256 は ARTICLE.json（差し込み前）、checked_body_sha256 は checked/ARTICLE.json（差し込み後・editorial_text_qc と同じ）。どちらも係が直して合格とした版のまま"
+  },
+  "publish_ready": true,
+  "image": {
+    "asset_version": "reference-v26-grounded-auto-evolgear-20260922-973ffea1",
+    "attempts": 3,
+    "auto_review": "pass",
+    "notes": "1回目: GBP版で文字とぼかしが人物にかかり不合格。2回目: 写真は良いが強調語の指定ミスで文字が組めず停止。3回目: 合格・Xserver確認済み"
+  },
+  "draft_id": "d77c0e59-de2f-459b-a3fd-8f82d9a86dd7",
+  "draft_checks": {
+    "publish_status": "NOT_PUBLISHED",
+    "source_path": null,
+    "body_sha256_db": "5674f4c9643199774a1d3fa67408328b9c8d5763638020a971c86fe3a7983dfe",
+    "production_images_identical": [
+      "thumb",
+      "gbp"
+    ],
+    "note": "投入直後は本文末尾の改行1つでDBの指紋がずれたため、末尾の空白だけ取り除いて一致させた（publish_* は触っていない）"
+  }
+}
