@@ -1,0 +1,13 @@
+{
+  "schema": "editorial-text-qc-v1",
+  "content_id": "BLOG-20261220-oxygen-ear",
+  "body_sha256": "17217db8c93ce957400ccb779334bb515600702c46af08c46a2200a51a62354c",
+  "pass": true,
+  "source_unverified": false,
+  "issues": [],
+  "total": 81,
+  "reviewer": "最終品質チェック係（Opus サブエージェント）",
+  "external_ai_api_calls": 0,
+  "checked_at": "2026-12-19T22:05:56.663955+00:00",
+  "evidence_sha256": "3b5c5def7c3cd03e4a9615609365133e759e9e9b09c8fae12091cdb6e2805732"
+}

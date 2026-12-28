@@ -1,0 +1,290 @@
+{
+  "theme_basis": [
+    {
+      "type": "suggest",
+      "query": "酸素カプセル 耳",
+      "period": "2026-12-20",
+      "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ja&q=%E9%85%B8%E7%B4%A0%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%20%E8%80%B3",
+      "note": "入力候補10件（耳抜き／耳痛い／耳抜き できない／できないとどうなる／耳鳴り／耳栓／耳管開放症／しないとどうなる／やり方）"
+    },
+    {
+      "type": "muse",
+      "query": "酸素カプセルは中に入って寝るものか、どう過ごすか",
+      "period": "2026-12-12",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12331563862",
+      "note": "MUSE 12/12 Q11（テーマの根拠のみ）。耳の質問は知恵袋 q10170052525 も確認"
+    }
+  ],
+  "search_console_status": "取得していない（当サイトの Search Console はテーマの根拠にしない決まりのため）",
+  "lead_answer": "酸素カプセルや酸素ルームで耳が痛くなるのは、気圧が上がっていくあいだに、鼓膜の奥の圧が外に追いつかないからです。",
+  "claims": [
+    {
+      "text": "酸素カプセルで耳が痛くなるのはなぜ？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "耳抜きができない人が、痛くなる前にすること",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "酸素カプセルや酸素ルームで耳が痛くなるのは、気圧が上がるあいだに鼓膜の奥の圧が追いつかないから。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "耳の管は空気を「入れる」のが苦手なので、加圧が始まったらすぐ飲み込むのがコツです。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "耳抜きができないとどうなるか、鼻がつまっている日の考え方もまとめました。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "酸素カプセルや酸素ルームで耳が痛くなるのは、気圧が上がっていくあいだに、鼓膜の奥の圧が外に追いつかないからです。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "詰まりやすいのは、圧を上げていく始まりの時間。",
+      "source": "[facts.md] oxygen.pressurize"
+    },
+    {
+      "text": "耳抜きが苦手な人ほど、痛くなる前からつばを飲み込んでおくのがコツです。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "始まったら：痛くなる前から、つばを飲む・あくびをする",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "詰まったら：我慢せず、すぐスタッフへ。",
+      "source": "[facts.md] oxygen.ear_stop"
+    },
+    {
+      "text": "圧を調整してもらうか、途中で終える",
+      "source": "[facts.md] oxygen.ear_stop"
+    },
+    {
+      "text": "鼻がつまっている日：予約を変えるのが、いちばん確実な耳抜き",
+      "source": "[facts.md] oxygen.skip_conditions"
+    },
+    {
+      "text": "なぜ加圧で耳が痛くなる？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "耳の管は「入れる」が苦手",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "鼓膜の奥には、小さな空気の部屋（中耳）があります。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "鼻の奥とは細い管（耳管）でつながっていて、この管はふだん閉じています。",
+      "source": "[一次情報URL] https://www.inoue-ent-cl.jp/blog/7059/"
+    },
+    {
+      "text": "開くのは、つばを飲み込んだり、あくびをしたりしたときです。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "周りの気圧が上がると、鼓膜は外から内側へ押されます。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "奥の部屋に空気を足さないかぎり、押されたまま。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "これが、耳の詰まりや痛みの正体です。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "部屋の空気を外へ逃がすのは、わりと自然にできます。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "でも、外から部屋へ空気を入れるには、飲み込んで管を開けてやらないといけません。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "飛行機なら着陸に向けて降りていくとき、海なら潜っていくとき。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "酸素カプセルの加圧は、それと同じ向きです✈️",
+      "source": "[一次情報URL] https://www.inoue-ent-cl.jp/blog/7059/"
+    },
+    {
+      "text": "だから、詰まりを感じてから慌てるより、始まったらすぐ飲み込みます。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "耳抜きができないと、どうなる？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "耳が詰まっても、多くは自然におさまります。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "ただ、詰まったまま圧を上げ続けると、鼓膜の奥に炎症や出血が起きることがあります。",
+      "source": "[一次情報URL] https://www.inoue-ent-cl.jp/blog/7059/"
+    },
+    {
+      "text": "飛行機で起きる「航空性中耳炎」と同じ状態です。",
+      "source": "[一次情報URL] https://www.inoue-ent-cl.jp/blog/7059/"
+    },
+    {
+      "text": "うまく抜けないときは、耳抜きをがんばるより、圧を止めてもらうほうが先です。",
+      "source": "[facts.md] oxygen.ear_stop"
+    },
+    {
+      "text": "鼻をつまんで口を閉じ、鼻から息を出す方法もあります。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "やるなら、強くいきまず、そっと。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "風邪や鼻炎で鼻の奥が腫れていると、管が開きにくくなります。",
+      "source": "[一次情報URL] https://www.inoue-ent-cl.jp/blog/7059/"
+    },
+    {
+      "text": "前は平気だった人でも、その日は詰まることがあります👂",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "使い終わっても、耳の痛み・聞こえにくさ・耳鳴り・めまいが残るときは、次の利用を控えて、耳鼻咽喉科に相談してください。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "参考：[耳の圧外傷（MSDマニュアル家庭版）](https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7)／[耳および副鼻腔の圧外傷（MSDマニュアル プロフェッショナル版）](https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7)／[酸素カプセルの中耳炎（いのうえ耳鼻咽喉科）](https://www.inoue-ent-cl.jp/blog/7059/)",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "耳が心配な人へ、新大宮のジムから",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "奈良・新大宮の{{fact:name.short}}にあるのは、カプセル型ではなく{{fact:oxygen.name}}です。",
+      "source": "[facts.md] name.short, oxygen.name"
+    },
+    {
+      "text": "形は違っても、加圧で耳に起きることは同じです。",
+      "source": "[facts.md] oxygen.pressurize"
+    },
+    {
+      "text": "{{fact:oxygen.start_low}}。",
+      "source": "[facts.md] oxygen.start_low"
+    },
+    {
+      "text": "{{fact:oxygen.ear_guide}}。",
+      "source": "[facts.md] oxygen.ear_guide"
+    },
+    {
+      "text": "{{fact:oxygen.ear_stop}}。",
+      "source": "[facts.md] oxygen.ear_stop"
+    },
+    {
+      "text": "{{fact:oxygen.skip_conditions}}。",
+      "source": "[facts.md] oxygen.skip_conditions"
+    },
+    {
+      "text": "鼻がつまっている日は、遠慮なく予約を変えてください。",
+      "source": "[facts.md] oxygen.skip_conditions"
+    },
+    {
+      "text": "{{fact:recovery.not_medical}}。",
+      "source": "[facts.md] recovery.not_medical"
+    },
+    {
+      "text": "中での過ごし方は[酸素ルームの中では何をする？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/oxygen-room-how-to-spend-time/)に、カプセルとの違いは[酸素カプセルと酸素ルームは何が違う？",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "](/blog/oxygen-capsule-vs-room/)にまとめています。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "初回体験は、{{fact:service.recovery}}が{{fact:trial.recovery_minutes}}で{{fact:trial.price}}。",
+      "source": "[facts.md] service.recovery, trial.recovery_minutes, trial.price"
+    },
+    {
+      "text": "{{fact:access.station}}、{{fact:access.parking}}です。",
+      "source": "[facts.md] access.station, access.parking"
+    },
+    {
+      "text": "[初回の空き日時を見る（予約サイト）](https://cl.gyms.jp/t/CC2237480443/?",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "utm_source=website&utm_medium=referral&utm_campaign=trial&utm_content=column_oxygen_ear)",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "※ご予約の変更やキャンセルは、{{fact:cancel.deadline}}に{{fact:cancel.channel}}へお知らせください。",
+      "source": "[facts.md] cancel.deadline, cancel.channel"
+    },
+    {
+      "text": "{{fact:cancel.trial_fee}}。",
+      "source": "[facts.md] cancel.trial_fee"
+    },
+    {
+      "text": "耳抜きは",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "痛くなる前に",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "酸素カプセル、耳が痛くなるのはなぜ？",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "酸素カプセルや酸素ルーム、耳が痛くならないか気になっている方へ。",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "耳が詰まりやすいのは、気圧を上げていく始まりの時間です。",
+      "source": "[facts.md] oxygen.pressurize"
+    },
+    {
+      "text": "耳と鼻をつなぐ管は、空気を外へ出すのは自然にできても、中へ入れるのは苦手。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E6%BD%9C%E6%B0%B4%E4%B8%AD%E3%81%BE%E3%81%9F%E3%81%AF%E5%9C%A7%E7%B8%AE%E7%A9%BA%E6%B0%97%E4%B8%8B%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AE%E9%9A%9C%E5%AE%B3/%E8%80%B3%E3%81%8A%E3%82%88%E3%81%B3%E5%89%AF%E9%BC%BB%E8%85%94%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "飛行機が着陸に向けて降りていくときと同じ向きなんです✈️",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "だから、痛くなる前から、つばを飲む・あくびをする。",
+      "source": "[一次情報URL] https://www.msdmanuals.com/ja-jp/home/19-%E8%80%B3-%E9%BC%BB-%E3%81%AE%E3%81%A9%E3%81%AE%E7%97%85%E6%B0%97/%E4%B8%AD%E8%80%B3%E3%81%AE%E7%97%85%E6%B0%97/%E8%80%B3%E3%81%AE%E5%9C%A7%E5%A4%96%E5%82%B7"
+    },
+    {
+      "text": "詰まったら我慢せず、すぐスタッフに伝えてください。",
+      "source": "[facts.md] oxygen.ear_stop"
+    },
+    {
+      "text": "鼻がつまっている日は、予約を変えるのがいちばん確実です。",
+      "source": "[facts.md] oxygen.skip_conditions"
+    },
+    {
+      "text": "当店の{{fact:oxygen.name}}は、{{fact:oxygen.start_low}}。",
+      "source": "[facts.md] oxygen.name, oxygen.start_low"
+    },
+    {
+      "text": "耳抜きができないとどうなるか、使ったあとに耳の違和感が残ったときの目安も、コラムにまとめました📖",
+      "source": "[事実なし]"
+    },
+    {
+      "text": "[BLOG_URL]",
+      "source": "[事実なし]"
+    }
+  ]
+}
